@@ -110,7 +110,7 @@ namespace BetterTradersGuild
                 vanilla: traderRotationIntervalDays == 30,
                 isDefault: traderRotationIntervalDays == 30);
             LabelWithTooltip(listing, intervalLabel,
-                "BTG_Settings_TraderRotationDesc1".Translate() + "\n" + "BTG_Settings_TraderRotationDesc2".Translate());
+                "BTG_Settings_TraderRotationDesc".Translate());
 
             float sliderValue = listing.Slider(traderRotationIntervalDays, 5f, 60f);
             traderRotationIntervalDays = (int)(System.Math.Round(sliderValue / 5f) * 5f);

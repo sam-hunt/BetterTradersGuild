@@ -51,18 +51,18 @@
   <!-- ========== MOD SETTINGS: CARGO VAULT ========== -->
   <!-- EN: Enable cargo vault access -->
   <BTG_Settings_EnableCargoVault>啟用貨物保險庫存取</BTG_Settings_EnableCargoVault>
-  <!-- EN: When enabled, each settlement's cargo vault hatch can be hacked to access trade inventory.\nWhen disabled, cargo vaults spawn sealed and inaccessible.\nOnly affects newly generated settlements, and requires the custom settlement map generator.\nThe smuggler's den vault is controlled by its quest reward instead of this setting. -->
-  <BTG_Settings_EnableCargoVaultDesc>啟用後，每個據點的貨物保險庫艙門都可以破解，以取用貿易庫存。\n關閉後，貨物保險庫會以密封狀態生成，無法進入。\n只影響新生成的據點，並需要自訂據點地圖生成器。\n走私巢穴的保險庫由其任務獎勵控制，不受此設定影響。</BTG_Settings_EnableCargoVaultDesc>
+  <!-- EN: When enabled, each settlement's cargo vault hatch can be hacked to access trade inventory. When disabled, cargo vaults spawn sealed and inaccessible. Only affects newly generated settlements, and requires the custom settlement map generator. -->
+  <BTG_Settings_EnableCargoVaultDesc>啟用後，每個據點的貨物保險庫艙門都可以破解，以取用貿易庫存。關閉後，貨物保險庫會以密封狀態生成，無法進入。只影響新生成的據點，並需要自訂據點地圖生成器。</BTG_Settings_EnableCargoVaultDesc>
   <!-- EN: Cargo vault stack limit: {0} -->
   <BTG_Settings_CargoVaultMaxStacks>貨物保險庫堆疊上限：{0}</BTG_Settings_CargoVaultMaxStacks>
-  <!-- EN: The maximum number of item stacks a cargo vault will contain when it is hacked open. The rest will stay in the settlement's trade inventory.\nLower this if a modded trader's vault slows or crashes the game. Slide fully right for no limit. -->
-  <BTG_Settings_CargoVaultMaxStacksDesc>貨物保險庫被破解開啟時，最多可包含的物品堆疊數。其餘的會留在據點的貿易庫存中。\n如果模組商人的保險庫讓遊戲變慢或當機，可以調低這個數值。把滑桿拉到最右邊則不設上限。</BTG_Settings_CargoVaultMaxStacksDesc>
+  <!-- EN: The maximum number of item stacks a cargo vault will contain when it is hacked open. The rest will stay in the settlement's trade inventory.\n\nLower this if a modded trader's vault slows or crashes the game. Slide fully right for no limit. -->
+  <BTG_Settings_CargoVaultMaxStacksDesc>貨物保險庫被破解開啟時，最多可包含的物品堆疊數。其餘的會留在據點的貿易庫存中。\n\n如果模組商人的保險庫讓遊戲變慢或當機，可以調低這個數值。把滑桿拉到最右邊則不設上限。</BTG_Settings_CargoVaultMaxStacksDesc>
   <!-- EN: Cargo vault wealth limit: {0} -->
   <BTG_Settings_CargoVaultMaxWealth>貨物保險庫財富上限：{0}</BTG_Settings_CargoVaultMaxWealth>
   <!-- EN: {0} silver -->
   <BTG_Settings_CargoVaultMaxWealthValue>{0}白銀</BTG_Settings_CargoVaultMaxWealthValue>
-  <!-- EN: The maximum market value of the items a cargo vault will contain when it is hacked open. The rest will stay in the settlement's trade inventory.\nSlide fully right for no limit. -->
-  <BTG_Settings_CargoVaultMaxWealthDesc>貨物保險庫被破解開啟時，裡面物品的市場價格上限。其餘的會留在據點的貿易庫存中。\n把滑桿拉到最右邊則不設上限。</BTG_Settings_CargoVaultMaxWealthDesc>
+  <!-- EN: The maximum market value of the items a cargo vault will contain when it is hacked open. The rest will stay in the settlement's trade inventory. Slide fully right for no limit. -->
+  <BTG_Settings_CargoVaultMaxWealthDesc>貨物保險庫被破解開啟時，裡面物品的市場價格上限。其餘的會留在據點的貿易庫存中。把滑桿拉到最右邊則不設上限。</BTG_Settings_CargoVaultMaxWealthDesc>
   <!-- EN: Unlimited -->
   <BTG_Settings_Unlimited>無限制</BTG_Settings_Unlimited>
 
@@ -76,16 +76,14 @@
   <!-- EN: (default) -->
   <BTG_Settings_Default>(預設)</BTG_Settings_Default>
   <!-- 商人公會 is Odyssey zh-Hant TradersGuild.label; 軌道商人 is from its description. -->
-  <!-- EN: How often orbital traders rotate at Traders Guild settlements. -->
-  <BTG_Settings_TraderRotationDesc1>商人公會據點的軌道商人多久輪替一次。</BTG_Settings_TraderRotationDesc1>
-  <!-- EN: Lower values will give more variety, but less time to reach distant settlements. -->
-  <BTG_Settings_TraderRotationDesc2>數值越低，商人種類會越多樣，但前往遠方據點的時間也會越少。</BTG_Settings_TraderRotationDesc2>
+  <!-- EN: How often orbital traders rotate at Traders Guild settlements. Lower values will give more variety, but less time to reach distant settlements. -->
+  <BTG_Settings_TraderRotationDesc>商人公會據點的軌道商人多久輪替一次。數值越低，商人種類會越多樣，但前往遠方據點的時間也會越少。</BTG_Settings_TraderRotationDesc>
 
   <!-- ========== MOD SETTINGS: CUSTOM LAYOUTS ========== -->
   <!-- EN: Use custom settlement map generator -->
   <BTG_Settings_UseCustomLayouts>使用自訂據點地圖生成器</BTG_Settings_UseCustomLayouts>
-  <!-- EN: When enabled, Traders Guild settlements will generate with furnished, lived-in interiors. When disabled, they will use the vanilla layouts, or allow other mods' map generation to run.\nThe smuggler's den always uses its own map generator. -->
-  <BTG_Settings_UseCustomLayoutsDesc>啟用時，商人公會據點生成時會有家具齊全、有人居住感的內部。停用時，將使用原版佈局，或讓其他模組的地圖生成運作。\n走私巢穴一律使用它自己的地圖生成器。</BTG_Settings_UseCustomLayoutsDesc>
+  <!-- EN: When enabled, Traders Guild settlements will generate with furnished, lived-in interiors. When disabled, they will use the vanilla layouts, or allow other mods' map generation to run. -->
+  <BTG_Settings_UseCustomLayoutsDesc>啟用時，商人公會據點生成時會有家具齊全、有人居住感的內部。停用時，將使用原版佈局，或讓其他模組的地圖生成運作。</BTG_Settings_UseCustomLayoutsDesc>
   <!-- EN: Vanilla Gravship Expanded - Chapter 2 is active: its Traders Guild station is generated instead, with some of this mod's additions layered on top. -->
   <BTG_Settings_UseCustomLayoutsVGE2Note>Vanilla Gravship Expanded - Chapter 2 已啟用：改為生成其商人公會據點，並在其上疊加本模組的部分附加內容。</BTG_Settings_UseCustomLayoutsVGE2Note>
   <!-- EN: Vanilla Gravship Expanded - Chapter 2 is active: the settings below currently only affect the smuggler's den. Its Traders Guild stations keep vanilla garrisons and defeat rules for now. -->
@@ -101,8 +99,8 @@
   <!-- ========== MOD SETTINGS: DEFENDER GEAR ========== -->
   <!-- EN: Spacer-tech defenders (requires restart) -->
   <BTG_Settings_SpacerTierDefenders>太空科技守衛(需要重新啟動)</BTG_Settings_SpacerTierDefenders>
-  <!-- EN: When enabled, Traders Guild defenders will carry spacer-tech weapons, armor and implants of better quality, and garrisons will include more elite fighters. When disabled, they will use vanilla equipment and the vanilla garrison mix.\nCitizens and children will have vacuum protection either way. -->
-  <BTG_Settings_SpacerTierDefendersDesc>啟用時，商人公會守衛會配備品質更好的太空科技武器、護甲與植入物，駐軍也會有更多精英戰士。停用時，他們將使用原版裝備與原版駐軍組成。\n無論如何，平民與兒童都會有真空防護。</BTG_Settings_SpacerTierDefendersDesc>
+  <!-- EN: When enabled, Traders Guild defenders will carry spacer-tech weapons, armor and implants of better quality, and garrisons will include more elite fighters. When disabled, they will use vanilla equipment and the vanilla garrison mix. -->
+  <BTG_Settings_SpacerTierDefendersDesc>啟用時，商人公會守衛會配備品質更好的太空科技武器、護甲與植入物，駐軍也會有更多精英戰士。停用時，他們將使用原版裝備與原版駐軍組成。</BTG_Settings_SpacerTierDefendersDesc>
 
   <!-- ========== MOD SETTINGS: DEFENDER AI ========== -->
   <!-- AI is set solid in zh-Hant values (Core ChooseAIStoryteller = 選擇AI故事敘述者),
@@ -110,43 +108,43 @@
   <!-- EN: Entrenched defender AI -->
   <BTG_Settings_EntrenchedDefenders>固守型守衛AI</BTG_Settings_EntrenchedDefenders>
   <!-- EN: When enabled, defenders will stay inside their base to eat and rest, and will never assault or chase intruders into vacuum. When disabled, they will defend the base and then assault, as in vanilla.\nSettlement garrisons need the custom settlement map generator for this. The smuggler's den garrison does not.\nThis is decided when a map is generated, so it will only affect maps you enter afterwards. -->
-  <BTG_Settings_EntrenchedDefendersDesc>啟用時，守衛會留在基地內進食與休息，絕不會突擊或追擊入侵者進入真空。停用時，他們會像原版一樣先防守基地，之後發起突擊。\n只有使用自訂據點地圖生成器時，據點駐軍才適用。走私巢穴駐軍則不受此限。\n這會在地圖生成時決定，因此只會影響之後進入的地圖。</BTG_Settings_EntrenchedDefendersDesc>
+  <BTG_Settings_EntrenchedDefendersDesc>啟用時，守衛會留在基地內進食與休息，絕不會突擊或追擊入侵者進入真空。停用時，他們會像原版一樣先防守基地，之後發起突擊。\n\n只有使用自訂據點地圖生成器時，據點駐軍才適用。走私巢穴駐軍則不受此限。這會在地圖生成時決定，因此只會影響之後進入的地圖。</BTG_Settings_EntrenchedDefendersDesc>
 
   <!-- ========== MOD SETTINGS: DEFENDER THREAT POINTS ========== -->
   <!-- EN: Scale defenders to colony threat level -->
   <BTG_Settings_ScaleDefenders>守衛強度隨殖民地威脅等級調整</BTG_Settings_ScaleDefenders>
-  <!-- EN: When enabled, a settlement's starting garrison will grow with your colony's wealth and the difficulty, like raids do. It will never be weaker than the vanilla garrison. When disabled, every settlement will have a similar garrison no matter how far you have progressed.\nThe smuggler's den garrison is sized by its quest instead. -->
-  <BTG_Settings_ScaleDefendersDesc>啟用時，據點的初始駐軍會像襲擊一樣，隨你殖民地的財富與難度增強，但絕不會比原版駐軍弱。停用時，無論你進展到哪裡，每個據點的駐軍都差不多。\n走私巢穴的駐軍規模改由其任務決定。</BTG_Settings_ScaleDefendersDesc>
+  <!-- EN: When enabled, a settlement's starting garrison will grow with your colony's wealth and the difficulty, like raids do. It will never be weaker than the vanilla garrison. When disabled, every settlement will have a similar garrison no matter how far you have progressed. -->
+  <BTG_Settings_ScaleDefendersDesc>啟用時，據點的初始駐軍會像襲擊一樣，隨你殖民地的財富與難度增強，但絕不會比原版駐軍弱。停用時，無論你進展到哪裡，每個據點的駐軍都差不多。</BTG_Settings_ScaleDefendersDesc>
   <!-- EN: Defender strength multiplier: {0}x -->
   <BTG_Settings_ThreatMultiplier>守衛強度倍率：{0}x</BTG_Settings_ThreatMultiplier>
-  <!-- EN: Higher values will give settlements more and stronger defenders when you first enter them.\nThe smuggler's den garrison is sized by its quest instead. -->
-  <BTG_Settings_ThreatMultiplierDesc>數值越高，你首次進入據點時，守衛會越多、越強。\n走私巢穴的駐軍規模改由其任務決定。</BTG_Settings_ThreatMultiplierDesc>
+  <!-- EN: Higher values will give settlements more and stronger defenders when you first enter them. -->
+  <BTG_Settings_ThreatMultiplierDesc>數值越高，你首次進入據點時，守衛會越多、越強。</BTG_Settings_ThreatMultiplierDesc>
 
   <!-- ========== MOD SETTINGS: GARRISON DEFEAT ========== -->
   <!-- 倒地 is Core zh-Hant "downed"; 砲塔 and 機械族 are Core turret/mechanoid vocabulary. -->
   <!-- {0} = percentage -->
   <!-- EN: Garrison defeat threshold: {0}% -->
   <BTG_Settings_SecurityDefeatThreshold>駐軍戰敗門檻：{0}%</BTG_Settings_SecurityDefeatThreshold>
-  <!-- EN: The share of the original defenders that must be downed before the faction gives up a settlement or the smuggler's den.\nGuards and patrolling sentry drones count. Turrets and worker mechs do not.\nAt 100% they will fight to the last defender. -->
-  <BTG_Settings_SecurityDefeatThresholdDesc>原始守衛中必須有多少比例倒地，派系才會放棄據點或走私巢穴。\n守衛與巡邏的哨衛無人機會計入，砲塔與工作機械族不會。\n設為100%時，他們會戰到最後一名守衛。</BTG_Settings_SecurityDefeatThresholdDesc>
+  <!-- EN: The share of the original defenders that must be downed before the faction gives up a settlement or the smuggler's den. Guards and patrolling sentry drones count. Turrets and worker mechs do not. -->
+  <BTG_Settings_SecurityDefeatThresholdDesc>原始守衛中必須有多少比例倒地，派系才會放棄據點或走私巢穴。守衛與巡邏的哨衛無人機會計入，砲塔與工作機械族不會。</BTG_Settings_SecurityDefeatThresholdDesc>
 
   <!-- ========== MOD SETTINGS: LIFE SUPPORT ========== -->
   <!-- 生命維持單位 is Odyssey zh-Hant LifeSupportUnit.label. -->
   <!-- EN: Life support unit power output: {0}W -->
   <BTG_Settings_LifeSupportPower>生命維持單位電力輸出：{0}W</BTG_Settings_LifeSupportPower>
-  <!-- EN: The power produced by each life support unit.\nThis changes every life support unit, so it will affect all orbital platforms, not only Traders Guild settlements. -->
-  <BTG_Settings_LifeSupportDesc>每個生命維持單位產生的電力。\n這會改變所有生命維持單位，因此會影響所有軌道平台，而不只是商人公會據點。</BTG_Settings_LifeSupportDesc>
+  <!-- EN: The power produced by each life support unit. This changes every life support unit, so it will affect all orbital platforms, not only Traders Guild settlements. -->
+  <BTG_Settings_LifeSupportDesc>每個生命維持單位產生的電力。這會改變所有生命維持單位，因此會影響所有軌道平台，而不只是商人公會據點。</BTG_Settings_LifeSupportDesc>
 
   <!-- ========== MOD SETTINGS: QUEST WEIGHTS ========== -->
   <!-- 交易請求 is Core zh-Hant TradeRequestWarning; 故事敘述者 is Core Storyteller. -->
   <!-- EN: Trade request quest weight: {0} -->
   <BTG_Settings_TradeRequestQuestWeight>交易請求任務權重：{0}</BTG_Settings_TradeRequestQuestWeight>
-  <!-- EN: How often the storyteller offers the guild's shuttle trade request quest, weighed against every other quest it could pick.\nSet to 0 to stop the quest being offered at all. -->
-  <BTG_Settings_TradeRequestQuestWeightDesc>故事敘述者提供公會太空梭交易請求任務的頻率，會與它可能挑選的其他所有任務一起加權比較。\n設為0可讓此任務完全不再出現。</BTG_Settings_TradeRequestQuestWeightDesc>
+  <!-- EN: How often the storyteller offers the guild's shuttle trade request quest, weighed against every other quest it could pick. Set to 0 to stop the quest being offered at all. -->
+  <BTG_Settings_TradeRequestQuestWeightDesc>故事敘述者提供公會太空梭交易請求任務的頻率，會與它可能挑選的其他所有任務一起加權比較。設為0可讓此任務完全不再出現。</BTG_Settings_TradeRequestQuestWeightDesc>
   <!-- EN: Smuggler's den quest weight: {0} -->
   <BTG_Settings_SmugglersDenQuestWeight>走私巢穴任務權重：{0}</BTG_Settings_SmugglersDenQuestWeight>
-  <!-- EN: How often the storyteller offers the smuggler's den quest, weighed against every other quest it could pick.\nSet to 0 to stop the quest being offered at all. -->
-  <BTG_Settings_SmugglersDenQuestWeightDesc>故事敘述者提供走私巢穴任務的頻率，會與它可能挑選的其他所有任務一起加權比較。\n設為0可讓此任務完全不再出現。</BTG_Settings_SmugglersDenQuestWeightDesc>
+  <!-- EN: How often the storyteller offers the smuggler's den quest, weighed against every other quest it could pick. Set to 0 to stop the quest being offered at all. -->
+  <BTG_Settings_SmugglersDenQuestWeightDesc>故事敘述者提供走私巢穴任務的頻率，會與它可能挑選的其他所有任務一起加權比較。設為0可讓此任務完全不再出現。</BTG_Settings_SmugglersDenQuestWeightDesc>
 
   <!-- ========== MOD SETTINGS: MOD NAME ========== -->
   <!-- Also the localized Steam Workshop title - keep in sync with
@@ -163,8 +161,8 @@
        貨艙 = Core cargo pod (LetterLabelCargoPodCrash). -->
   <!-- EN: Resupply meals per defender: {0} -->
   <BTG_Settings_ResupplyMealsPerDefender>每名守衛的補給食物份數：{0}</BTG_Settings_ResupplyMealsPerDefender>
-  <!-- EN: The number of packaged survival meals delivered for each surviving defender when a starving garrison calls for resupply. Defenders will use a comms console to make the call once the food inside their base has run out.\nSet to 0 to disable resupply calls. Only one drop can land on a map every 6 hours.\nRequires entrenched defender AI. -->
-  <BTG_Settings_ResupplyMealsPerDefenderDesc>飢餓的駐軍呼叫補給時，每名倖存守衛可分得的生存食品包數量。基地內的食物耗盡後，守衛會使用通訊台發出呼叫。\n設為0可停用補給呼叫。每張地圖每6小時最多降落一次。\n需要固守型守衛AI。</BTG_Settings_ResupplyMealsPerDefenderDesc>
+  <!-- EN: The number of packaged survival meals delivered for each surviving defender when a starving garrison calls for resupply. Defenders will use a comms console to make the call once the food inside their base has run out.\n\nSet to 0 to disable resupply calls. Requires entrenched defender AI. -->
+  <BTG_Settings_ResupplyMealsPerDefenderDesc>飢餓的駐軍呼叫補給時，每名倖存守衛可分得的生存食品包數量。基地內的食物耗盡後，守衛會使用通訊台發出呼叫。\n\n設為0可停用補給呼叫。需要固守型守衛AI。</BTG_Settings_ResupplyMealsPerDefenderDesc>
   <!-- EN: Call in reinforcements -->
   <BTG_Settings_ResupplyTriggersRaid>呼叫增援</BTG_Settings_ResupplyTriggersRaid>
   <!-- EN: When enabled, a successful resupply call will also bring a drop pod raid from the garrison's faction to hunt your colonists. The raiders will attack freely instead of holding the base, and will sometimes land right on top of your colonists in a smaller group. This will only happen while the faction is hostile. -->

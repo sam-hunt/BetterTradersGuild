@@ -73,19 +73,14 @@
   <BTG_Settings_Default>(padrão)</BTG_Settings_Default>
   <!-- "comerciantes orbitais" and "Guilda dos Mercadores" are both Odyssey pt-BR
        TradersGuild vocabulary. -->
-  <!-- EN: How often orbital traders rotate at Traders Guild settlements. -->
-  <BTG_Settings_TraderRotationDesc1>Com que frequência os comerciantes orbitais mudam nos assentamentos da Guilda dos Mercadores.</BTG_Settings_TraderRotationDesc1>
-  <!-- EN: Lower values will give more variety, but less time to reach distant settlements. -->
-  <BTG_Settings_TraderRotationDesc2>Valores menores darão mais variedade, mas menos tempo para chegar a assentamentos distantes.</BTG_Settings_TraderRotationDesc2>
+  <!-- EN: How often orbital traders rotate at Traders Guild settlements. Lower values will give more variety, but less time to reach distant settlements. -->
+  <BTG_Settings_TraderRotationDesc>Com que frequência os comerciantes orbitais mudam nos assentamentos da Guilda dos Mercadores. Valores menores darão mais variedade, mas menos tempo para chegar a assentamentos distantes.</BTG_Settings_TraderRotationDesc>
 
   <!-- ========== MOD SETTINGS: CUSTOM LAYOUTS ========== -->
   <!-- EN: Use custom settlement map generator -->
   <BTG_Settings_UseCustomLayouts>Usar gerador de mapa de assentamento personalizado</BTG_Settings_UseCustomLayouts>
-  <!-- EN:
-When enabled, Traders Guild settlements will generate with furnished, lived-in interiors. When disabled, they will use the vanilla layouts, or allow other mods' map generation to run.
-The smuggler's den always uses its own map generator.
-  -->
-  <BTG_Settings_UseCustomLayoutsDesc>Quando ativado, os assentamentos da Guilda dos Mercadores serão gerados com interiores mobiliados e com aspecto de habitados. Quando desativado, usarão os layouts originais ou deixarão a geração de mapa de outros mods agir.\nO covil de contrabandistas sempre usa seu próprio gerador de mapa.</BTG_Settings_UseCustomLayoutsDesc>
+  <!-- EN: When enabled, Traders Guild settlements will generate with furnished, lived-in interiors. When disabled, they will use the vanilla layouts, or allow other mods' map generation to run. -->
+  <BTG_Settings_UseCustomLayoutsDesc>Quando ativado, os assentamentos da Guilda dos Mercadores serão gerados com interiores mobiliados e com aspecto de habitados. Quando desativado, usarão os layouts originais ou deixarão a geração de mapa de outros mods agir.</BTG_Settings_UseCustomLayoutsDesc>
 
   <!-- Yellow notes shown only while Vanilla Gravship Expanded - Chapter 2's Traders Guild station is active -->
   <!-- EN: Vanilla Gravship Expanded - Chapter 2 is active: its Traders Guild station is generated instead, with some of this mod's additions layered on top. -->
@@ -99,23 +94,18 @@ The smuggler's den always uses its own map generator.
        bay, but "onibus espacial" is its own word for a shuttle (Core Shuttle.description). -->
   <!-- EN: Enable cargo vault access -->
   <BTG_Settings_EnableCargoVault>Ativar acesso ao cofre de carga</BTG_Settings_EnableCargoVault>
-  <!-- EN:
-When enabled, each settlement's cargo vault hatch can be hacked to access trade inventory.
-When disabled, cargo vaults spawn sealed and inaccessible.
-Only affects newly generated settlements, and requires the custom settlement map generator.
-The smuggler's den vault is controlled by its quest reward instead of this setting.
-  -->
-  <BTG_Settings_EnableCargoVaultDesc>Quando ativado, o alçapão do cofre de carga de cada assentamento pode ser hackeado para acessar o inventário comercial.\nQuando desativado, os cofres de carga aparecem selados e inacessíveis.\nAfeta apenas os assentamentos gerados a partir de então, e requer o gerador de mapa de assentamento personalizado.\nO cofre do covil de contrabandistas é controlado pela recompensa da missão, não por esta configuração.</BTG_Settings_EnableCargoVaultDesc>
+  <!-- EN: When enabled, each settlement's cargo vault hatch can be hacked to access trade inventory. When disabled, cargo vaults spawn sealed and inaccessible. Only affects newly generated settlements, and requires the custom settlement map generator. -->
+  <BTG_Settings_EnableCargoVaultDesc>Quando ativado, o alçapão do cofre de carga de cada assentamento pode ser hackeado para acessar o inventário comercial. Quando desativado, os cofres de carga aparecem selados e inacessíveis. Afeta apenas os assentamentos gerados a partir de então, e requer o gerador de mapa de assentamento personalizado.</BTG_Settings_EnableCargoVaultDesc>
   <!-- EN: Cargo vault stack limit: {0} -->
   <BTG_Settings_CargoVaultMaxStacks>Limite de pilhas do cofre de carga: {0}</BTG_Settings_CargoVaultMaxStacks>
-  <!-- EN: The maximum number of item stacks a cargo vault will contain when it is hacked open. The rest will stay in the settlement's trade inventory.\nLower this if a modded trader's vault slows or crashes the game. Slide fully right for no limit. -->
-  <BTG_Settings_CargoVaultMaxStacksDesc>O número máximo de pilhas de itens que um cofre de carga conterá quando for hackeado. O restante permanecerá no inventário comercial do assentamento.\nReduza este valor se o cofre de um comerciante de mod deixar o jogo lento ou travar. Deslize totalmente para a direita para não ter limite.</BTG_Settings_CargoVaultMaxStacksDesc>
+  <!-- EN: The maximum number of item stacks a cargo vault will contain when it is hacked open. The rest will stay in the settlement's trade inventory.\n\nLower this if a modded trader's vault slows or crashes the game. Slide fully right for no limit. -->
+  <BTG_Settings_CargoVaultMaxStacksDesc>O número máximo de pilhas de itens que um cofre de carga conterá quando for hackeado. O restante permanecerá no inventário comercial do assentamento.\n\nReduza este valor se o cofre de um comerciante de mod deixar o jogo lento ou travar. Deslize totalmente para a direita para não ter limite.</BTG_Settings_CargoVaultMaxStacksDesc>
   <!-- EN: Cargo vault wealth limit: {0} -->
   <BTG_Settings_CargoVaultMaxWealth>Limite de riqueza do cofre de carga: {0}</BTG_Settings_CargoVaultMaxWealth>
   <!-- EN: {0} silver -->
   <BTG_Settings_CargoVaultMaxWealthValue>{0} de prata</BTG_Settings_CargoVaultMaxWealthValue>
-  <!-- EN: The maximum market value of the items a cargo vault will contain when it is hacked open. The rest will stay in the settlement's trade inventory.\nSlide fully right for no limit. -->
-  <BTG_Settings_CargoVaultMaxWealthDesc>O valor de mercado máximo dos itens que um cofre de carga conterá quando for hackeado. O restante permanecerá no inventário comercial do assentamento.\nDeslize totalmente para a direita para não ter limite.</BTG_Settings_CargoVaultMaxWealthDesc>
+  <!-- EN: The maximum market value of the items a cargo vault will contain when it is hacked open. The rest will stay in the settlement's trade inventory. Slide fully right for no limit. -->
+  <BTG_Settings_CargoVaultMaxWealthDesc>O valor de mercado máximo dos itens que um cofre de carga conterá quando for hackeado. O restante permanecerá no inventário comercial do assentamento. Deslize totalmente para a direita para não ter limite.</BTG_Settings_CargoVaultMaxWealthDesc>
   <!-- EN: Unlimited -->
   <BTG_Settings_Unlimited>Ilimitado</BTG_Settings_Unlimited>
 
@@ -131,11 +121,8 @@ Adjust the number of extra sentry drones on patrol. The number also grows with y
   <!-- ========== MOD SETTINGS: DEFENDER GEAR ========== -->
   <!-- EN: Spacer-tech defenders (requires restart) -->
   <BTG_Settings_SpacerTierDefenders>Defensores de tecnologia espacial (requer reinício)</BTG_Settings_SpacerTierDefenders>
-  <!-- EN:
-When enabled, Traders Guild defenders will carry spacer-tech weapons, armor and implants of better quality, and garrisons will include more elite fighters. When disabled, they will use vanilla equipment and the vanilla garrison mix.
-Citizens and children will have vacuum protection either way.
-  -->
-  <BTG_Settings_SpacerTierDefendersDesc>Quando ativado, os defensores da Guilda dos Mercadores levarão armas, armaduras e implantes de tecnologia espacial e de qualidade superior, e as guarnições terão mais combatentes de elite. Quando desativado, usarão o equipamento original e a composição de guarnição original.\nCidadãos e crianças terão proteção contra o vácuo de qualquer forma.</BTG_Settings_SpacerTierDefendersDesc>
+  <!-- EN: When enabled, Traders Guild defenders will carry spacer-tech weapons, armor and implants of better quality, and garrisons will include more elite fighters. When disabled, they will use vanilla equipment and the vanilla garrison mix. -->
+  <BTG_Settings_SpacerTierDefendersDesc>Quando ativado, os defensores da Guilda dos Mercadores levarão armas, armaduras e implantes de tecnologia espacial e de qualidade superior, e as guarnições terão mais combatentes de elite. Quando desativado, usarão o equipamento original e a composição de guarnição original.</BTG_Settings_SpacerTierDefendersDesc>
 
   <!-- ========== MOD SETTINGS: DEFENDER AI ========== -->
   <!-- EN: Entrenched defender AI -->
@@ -145,23 +132,17 @@ When enabled, defenders will stay inside their base to eat and rest, and will ne
 Settlement garrisons need the custom settlement map generator for this. The smuggler's den garrison does not.
 This is decided when a map is generated, so it will only affect maps you enter afterwards.
   -->
-  <BTG_Settings_EntrenchedDefendersDesc>Quando ativado, os defensores ficarão dentro da base para comer e descansar, e nunca atacarão nem perseguirão invasores no vácuo. Quando desativado, defenderão a base e depois partirão para o ataque, como no jogo original.\nAs guarnições de assentamentos precisam do gerador de mapa de assentamento personalizado para isso. A guarnição do covil de contrabandistas não precisa.\nIsso é decidido quando o mapa é gerado, portanto afetará apenas os mapas em que você entrar depois.</BTG_Settings_EntrenchedDefendersDesc>
+  <BTG_Settings_EntrenchedDefendersDesc>Quando ativado, os defensores ficarão dentro da base para comer e descansar, e nunca atacarão nem perseguirão invasores no vácuo. Quando desativado, defenderão a base e depois partirão para o ataque, como no jogo original.\n\nAs guarnições de assentamentos precisam do gerador de mapa de assentamento personalizado para isso. A guarnição do covil de contrabandistas não precisa. Isso é decidido quando o mapa é gerado, portanto afetará apenas os mapas em que você entrar depois.</BTG_Settings_EntrenchedDefendersDesc>
 
   <!-- ========== MOD SETTINGS: DEFENDER THREAT POINTS ========== -->
   <!-- EN: Scale defenders to colony threat level -->
   <BTG_Settings_ScaleDefenders>Ajustar defensores ao nível de ameaça da colônia</BTG_Settings_ScaleDefenders>
-  <!-- EN:
-When enabled, a settlement's starting garrison will grow with your colony's wealth and the difficulty, like raids do. It will never be weaker than the vanilla garrison. When disabled, every settlement will have a similar garrison no matter how far you have progressed.
-The smuggler's den garrison is sized by its quest instead.
-  -->
-  <BTG_Settings_ScaleDefendersDesc>Quando ativado, a guarnição inicial de um assentamento crescerá com a riqueza da sua colônia e com a dificuldade, como acontece com as invasões. Ela nunca será mais fraca que a guarnição original. Quando desativado, todos os assentamentos terão uma guarnição semelhante, não importa o quanto você tenha progredido.\nA guarnição do covil de contrabandistas tem o tamanho definido pela missão.</BTG_Settings_ScaleDefendersDesc>
+  <!-- EN: When enabled, a settlement's starting garrison will grow with your colony's wealth and the difficulty, like raids do. It will never be weaker than the vanilla garrison. When disabled, every settlement will have a similar garrison no matter how far you have progressed. -->
+  <BTG_Settings_ScaleDefendersDesc>Quando ativado, a guarnição inicial de um assentamento crescerá com a riqueza da sua colônia e com a dificuldade, como acontece com as invasões. Ela nunca será mais fraca que a guarnição original. Quando desativado, todos os assentamentos terão uma guarnição semelhante, não importa o quanto você tenha progredido.</BTG_Settings_ScaleDefendersDesc>
   <!-- EN: Defender strength multiplier: {0}x -->
   <BTG_Settings_ThreatMultiplier>Multiplicador de força dos defensores: {0}x</BTG_Settings_ThreatMultiplier>
-  <!-- EN:
-Higher values will give settlements more and stronger defenders when you first enter them.
-The smuggler's den garrison is sized by its quest instead.
-  -->
-  <BTG_Settings_ThreatMultiplierDesc>Valores maiores darão defensores mais numerosos e mais fortes aos assentamentos quando você entrar neles pela primeira vez.\nA guarnição do covil de contrabandistas tem o tamanho definido pela missão.</BTG_Settings_ThreatMultiplierDesc>
+  <!-- EN: Higher values will give settlements more and stronger defenders when you first enter them. -->
+  <BTG_Settings_ThreatMultiplierDesc>Valores maiores darão defensores mais numerosos e mais fortes aos assentamentos quando você entrar neles pela primeira vez.</BTG_Settings_ThreatMultiplierDesc>
 
   <!-- ========== MOD SETTINGS: GARRISON DEFEAT ========== -->
   <!-- guarnição is Core pt-BR AncientGarrison.label; torretas and mecanoides are Core pt-BR vocabulary. -->
@@ -169,22 +150,15 @@ The smuggler's den garrison is sized by its quest instead.
   <!-- {0} = percentage -->
   <!-- EN: Garrison defeat threshold: {0}% -->
   <BTG_Settings_SecurityDefeatThreshold>Limiar de derrota da guarnição: {0}%</BTG_Settings_SecurityDefeatThreshold>
-  <!-- EN:
-The share of the original defenders that must be downed before the faction gives up a settlement or the smuggler's den.
-Guards and patrolling sentry drones count. Turrets and worker mechs do not.
-At 100% they will fight to the last defender.
-  -->
-  <BTG_Settings_SecurityDefeatThresholdDesc>A parcela dos defensores originais que precisa ser abatida antes que a facção desista de um assentamento ou do covil de contrabandistas.\nGuardas e drones sentinelas em patrulha contam. Torretas e mecanoides de trabalho não.\nCom 100%, eles lutarão até o último defensor.</BTG_Settings_SecurityDefeatThresholdDesc>
+  <!-- EN: The share of the original defenders that must be downed before the faction gives up a settlement or the smuggler's den. Guards and patrolling sentry drones count. Turrets and worker mechs do not. -->
+  <BTG_Settings_SecurityDefeatThresholdDesc>A parcela dos defensores originais que precisa ser abatida antes que a facção desista de um assentamento ou do covil de contrabandistas. Guardas e drones sentinelas em patrulha contam. Torretas e mecanoides de trabalho não.</BTG_Settings_SecurityDefeatThresholdDesc>
 
   <!-- ========== MOD SETTINGS: LIFE SUPPORT ========== -->
   <!-- "unidade de suporte de vida" is Odyssey pt-BR LifeSupportUnit.label. -->
   <!-- EN: Life support unit power output: {0}W -->
   <BTG_Settings_LifeSupportPower>Produção de energia da unidade de suporte de vida: {0} W</BTG_Settings_LifeSupportPower>
-  <!-- EN:
-The power produced by each life support unit.
-This changes every life support unit, so it will affect all orbital platforms, not only Traders Guild settlements.
-  -->
-  <BTG_Settings_LifeSupportDesc>A energia produzida por cada unidade de suporte de vida.\nIsso altera todas as unidades de suporte de vida, portanto afetará todas as plataformas orbitais, e não apenas os assentamentos da Guilda dos Mercadores.</BTG_Settings_LifeSupportDesc>
+  <!-- EN: The power produced by each life support unit. This changes every life support unit, so it will affect all orbital platforms, not only Traders Guild settlements. -->
+  <BTG_Settings_LifeSupportDesc>A energia produzida por cada unidade de suporte de vida. Isso altera todas as unidades de suporte de vida, portanto afetará todas as plataformas orbitais, e não apenas os assentamentos da Guilda dos Mercadores.</BTG_Settings_LifeSupportDesc>
 
   <!-- "salteadores" is Odyssey pt-BR Salvagers.label; "invasao" is Core pt-BR Raid.
        "TG maps" is spelled out as "mapas da guilda" - a Portuguese initialism would be
@@ -196,18 +170,12 @@ This changes every life support unit, so it will affect all orbital platforms, n
        Core pt-BR Storyteller.label. -->
   <!-- EN: Trade request quest weight: {0} -->
   <BTG_Settings_TradeRequestQuestWeight>Peso da missão de solicitação de negociação: {0}</BTG_Settings_TradeRequestQuestWeight>
-  <!-- EN:
-How often the storyteller offers the guild's shuttle trade request quest, weighed against every other quest it could pick.
-Set to 0 to stop the quest being offered at all.
-  -->
-  <BTG_Settings_TradeRequestQuestWeightDesc>Com que frequência o narrador oferece a missão de solicitação de negociação por ônibus espacial da guilda, ponderada contra qualquer outra missão que ele poderia escolher.\nDefina como 0 para impedir que a missão seja oferecida.</BTG_Settings_TradeRequestQuestWeightDesc>
+  <!-- EN: How often the storyteller offers the guild's shuttle trade request quest, weighed against every other quest it could pick. Set to 0 to stop the quest being offered at all. -->
+  <BTG_Settings_TradeRequestQuestWeightDesc>Com que frequência o narrador oferece a missão de solicitação de negociação por ônibus espacial da guilda, ponderada contra qualquer outra missão que ele poderia escolher. Defina como 0 para impedir que a missão seja oferecida.</BTG_Settings_TradeRequestQuestWeightDesc>
   <!-- EN: Smuggler's den quest weight: {0} -->
   <BTG_Settings_SmugglersDenQuestWeight>Peso da missão do covil de contrabandistas: {0}</BTG_Settings_SmugglersDenQuestWeight>
-  <!-- EN:
-How often the storyteller offers the smuggler's den quest, weighed against every other quest it could pick.
-Set to 0 to stop the quest being offered at all.
-  -->
-  <BTG_Settings_SmugglersDenQuestWeightDesc>Com que frequência o narrador oferece a missão do covil de contrabandistas, ponderada contra qualquer outra missão que ele poderia escolher.\nDefina como 0 para impedir que a missão seja oferecida.</BTG_Settings_SmugglersDenQuestWeightDesc>
+  <!-- EN: How often the storyteller offers the smuggler's den quest, weighed against every other quest it could pick. Set to 0 to stop the quest being offered at all. -->
+  <BTG_Settings_SmugglersDenQuestWeightDesc>Com que frequência o narrador oferece a missão do covil de contrabandistas, ponderada contra qualquer outra missão que ele poderia escolher. Defina como 0 para impedir que a missão seja oferecida.</BTG_Settings_SmugglersDenQuestWeightDesc>
 
   <!-- ========== MOD SETTINGS: MOD NAME ========== -->
   <!-- Left as the Latin brand name, as in every other language. -->
@@ -224,12 +192,8 @@ Set to 0 to stop the quest being offered at all.
        LetterLabelCargoPodCrash. -->
   <!-- EN: Resupply meals per defender: {0} -->
   <BTG_Settings_ResupplyMealsPerDefender>Refeições de reabastecimento por defensor: {0}</BTG_Settings_ResupplyMealsPerDefender>
-  <!-- EN:
-The number of packaged survival meals delivered for each surviving defender when a starving garrison calls for resupply. Defenders will use a comms console to make the call once the food inside their base has run out.
-Set to 0 to disable resupply calls. Only one drop can land on a map every 6 hours.
-Requires entrenched defender AI.
-  -->
-  <BTG_Settings_ResupplyMealsPerDefenderDesc>O número de refeições de sobrevivência embaladas entregues por defensor sobrevivente quando uma guarnição faminta pede reabastecimento. Os defensores usarão um console de comunicação para fazer o pedido quando a comida dentro da base acabar.\nDefina como 0 para desativar os pedidos de reabastecimento. Apenas uma entrega pode chegar a um mapa a cada 6 horas.\nRequer a IA de defensores entrincheirados.</BTG_Settings_ResupplyMealsPerDefenderDesc>
+  <!-- EN: The number of packaged survival meals delivered for each surviving defender when a starving garrison calls for resupply. Defenders will use a comms console to make the call once the food inside their base has run out.\n\nSet to 0 to disable resupply calls. Requires entrenched defender AI. -->
+  <BTG_Settings_ResupplyMealsPerDefenderDesc>O número de refeições de sobrevivência embaladas entregues por defensor sobrevivente quando uma guarnição faminta pede reabastecimento. Os defensores usarão um console de comunicação para fazer o pedido quando a comida dentro da base acabar.\n\nDefina como 0 para desativar os pedidos de reabastecimento. Requer a IA de defensores entrincheirados.</BTG_Settings_ResupplyMealsPerDefenderDesc>
   <!-- "reforcos" is Core pt-BR MessageMechanoidsReinforcementsDrop. -->
   <!-- EN: Call in reinforcements -->
   <BTG_Settings_ResupplyTriggersRaid>Chamar reforços</BTG_Settings_ResupplyTriggersRaid>

@@ -50,16 +50,14 @@
   <BTG_Settings_BTGRecommended>(рекомендуется)</BTG_Settings_BTGRecommended>
   <!-- EN: (default) -->
   <BTG_Settings_Default>(по умолчанию)</BTG_Settings_Default>
-  <!-- EN: How often orbital traders rotate at Traders Guild settlements. -->
-  <BTG_Settings_TraderRotationDesc1>Как часто сменяются орбитальные торговцы в поселениях гильдии торговцев.</BTG_Settings_TraderRotationDesc1>
-  <!-- EN: Lower values will give more variety, but less time to reach distant settlements. -->
-  <BTG_Settings_TraderRotationDesc2>Чем меньше значение, тем разнообразнее торговцы, но тем меньше времени останется на дорогу к далёким поселениям.</BTG_Settings_TraderRotationDesc2>
+  <!-- EN: How often orbital traders rotate at Traders Guild settlements. Lower values will give more variety, but less time to reach distant settlements. -->
+  <BTG_Settings_TraderRotationDesc>Как часто сменяются орбитальные торговцы в поселениях гильдии торговцев. Чем меньше значение, тем разнообразнее торговцы, но тем меньше времени останется на дорогу к далёким поселениям.</BTG_Settings_TraderRotationDesc>
 
   <!-- ========== MOD SETTINGS: CUSTOM LAYOUTS ========== -->
   <!-- EN: Use custom settlement map generator -->
   <BTG_Settings_UseCustomLayouts>Использовать свой генератор карт поселений</BTG_Settings_UseCustomLayouts>
-  <!-- EN: When enabled, Traders Guild settlements will generate with furnished, lived-in interiors. When disabled, they will use the vanilla layouts, or allow other mods' map generation to run.\nThe smuggler's den always uses its own map generator. -->
-  <BTG_Settings_UseCustomLayoutsDesc>Если включено, поселения гильдии торговцев будут создаваться с обставленными, обжитыми интерьерами. Если выключено, будут использоваться оригинальные планировки или сработает генерация карт из других модов.\nЛогово контрабандистов всегда использует свой генератор карт.</BTG_Settings_UseCustomLayoutsDesc>
+  <!-- EN: When enabled, Traders Guild settlements will generate with furnished, lived-in interiors. When disabled, they will use the vanilla layouts, or allow other mods' map generation to run. -->
+  <BTG_Settings_UseCustomLayoutsDesc>Если включено, поселения гильдии торговцев будут создаваться с обставленными, обжитыми интерьерами. Если выключено, будут использоваться оригинальные планировки или сработает генерация карт из других модов.</BTG_Settings_UseCustomLayoutsDesc>
   <!-- EN: Vanilla Gravship Expanded - Chapter 2 is active: its Traders Guild station is generated instead, with some of this mod's additions layered on top. -->
   <BTG_Settings_UseCustomLayoutsVGE2Note>Активен мод Vanilla Gravship Expanded - Chapter 2: вместо этого генерируется его станция гильдии торговцев, а поверх неё накладываются некоторые дополнения этого мода.</BTG_Settings_UseCustomLayoutsVGE2Note>
   <!-- EN: Vanilla Gravship Expanded - Chapter 2 is active: the settings below currently only affect the smuggler's den. Its Traders Guild stations keep vanilla garrisons and defeat rules for now. -->
@@ -68,18 +66,18 @@
   <!-- ========== MOD SETTINGS: CARGO VAULT ========== -->
   <!-- EN: Enable cargo vault access -->
   <BTG_Settings_EnableCargoVault>Разрешить доступ к грузовому хранилищу</BTG_Settings_EnableCargoVault>
-  <!-- EN: When enabled, each settlement's cargo vault hatch can be hacked to access trade inventory.\nWhen disabled, cargo vaults spawn sealed and inaccessible.\nOnly affects newly generated settlements, and requires the custom settlement map generator.\nThe smuggler's den vault is controlled by its quest reward instead of this setting. -->
-  <BTG_Settings_EnableCargoVaultDesc>Если включено, люк грузового хранилища каждого поселения можно взломать и добраться до товаров торговца.\nЕсли выключено, грузовые хранилища создаются наглухо запечатанными.\nВлияет только на вновь создаваемые поселения и только когда включён свой генератор карт поселений.\nХранилище логова контрабандистов управляется наградой за его задание, а не этой настройкой.</BTG_Settings_EnableCargoVaultDesc>
+  <!-- EN: When enabled, each settlement's cargo vault hatch can be hacked to access trade inventory. When disabled, cargo vaults spawn sealed and inaccessible. Only affects newly generated settlements, and requires the custom settlement map generator. -->
+  <BTG_Settings_EnableCargoVaultDesc>Если включено, люк грузового хранилища каждого поселения можно взломать и добраться до товаров торговца. Если выключено, грузовые хранилища создаются наглухо запечатанными. Влияет только на вновь создаваемые поселения и только когда включён свой генератор карт поселений.</BTG_Settings_EnableCargoVaultDesc>
   <!-- EN: Cargo vault stack limit: {0} -->
   <BTG_Settings_CargoVaultMaxStacks>Лимит стопок в грузовом хранилище: {0}</BTG_Settings_CargoVaultMaxStacks>
-  <!-- EN: The maximum number of item stacks a cargo vault will contain when it is hacked open. The rest will stay in the settlement's trade inventory.\nLower this if a modded trader's vault slows or crashes the game. Slide fully right for no limit. -->
-  <BTG_Settings_CargoVaultMaxStacksDesc>Наибольшее число стопок предметов, которое будет находиться в грузовом хранилище после взлома. Остальное останется в товарах поселения.\nСнизьте значение, если из-за хранилища торговца из мода игра тормозит или вылетает. Сдвиньте ползунок до упора вправо, чтобы снять ограничение.</BTG_Settings_CargoVaultMaxStacksDesc>
+  <!-- EN: The maximum number of item stacks a cargo vault will contain when it is hacked open. The rest will stay in the settlement's trade inventory.\n\nLower this if a modded trader's vault slows or crashes the game. Slide fully right for no limit. -->
+  <BTG_Settings_CargoVaultMaxStacksDesc>Наибольшее число стопок предметов, которое будет находиться в грузовом хранилище после взлома. Остальное останется в товарах поселения.\n\nСнизьте значение, если из-за хранилища торговца из мода игра тормозит или вылетает. Сдвиньте ползунок до упора вправо, чтобы снять ограничение.</BTG_Settings_CargoVaultMaxStacksDesc>
   <!-- EN: Cargo vault wealth limit: {0} -->
   <BTG_Settings_CargoVaultMaxWealth>Лимит рыночной стоимости грузового хранилища: {0}</BTG_Settings_CargoVaultMaxWealth>
   <!-- EN: {0} silver -->
   <BTG_Settings_CargoVaultMaxWealthValue>{0} серебра</BTG_Settings_CargoVaultMaxWealthValue>
-  <!-- EN: The maximum market value of the items a cargo vault will contain when it is hacked open. The rest will stay in the settlement's trade inventory.\nSlide fully right for no limit. -->
-  <BTG_Settings_CargoVaultMaxWealthDesc>Наибольшая рыночная стоимость предметов, которая будет находиться в грузовом хранилище после взлома. Остальное останется в товарах поселения.\nСдвиньте ползунок до упора вправо, чтобы снять ограничение.</BTG_Settings_CargoVaultMaxWealthDesc>
+  <!-- EN: The maximum market value of the items a cargo vault will contain when it is hacked open. The rest will stay in the settlement's trade inventory. Slide fully right for no limit. -->
+  <BTG_Settings_CargoVaultMaxWealthDesc>Наибольшая рыночная стоимость предметов, которая будет находиться в грузовом хранилище после взлома. Остальное останется в товарах поселения. Сдвиньте ползунок до упора вправо, чтобы снять ограничение.</BTG_Settings_CargoVaultMaxWealthDesc>
   <!-- EN: Unlimited -->
   <BTG_Settings_Unlimited>Без ограничений</BTG_Settings_Unlimited>
 
@@ -92,24 +90,24 @@
   <!-- ========== MOD SETTINGS: DEFENDER GEAR ========== -->
   <!-- EN: Spacer-tech defenders (requires restart) -->
   <BTG_Settings_SpacerTierDefenders>Защитники космического уровня (требуется перезапуск)</BTG_Settings_SpacerTierDefenders>
-  <!-- EN: When enabled, Traders Guild defenders will carry spacer-tech weapons, armor and implants of better quality, and garrisons will include more elite fighters. When disabled, they will use vanilla equipment and the vanilla garrison mix.\nCitizens and children will have vacuum protection either way. -->
-  <BTG_Settings_SpacerTierDefendersDesc>Если включено, защитники гильдии торговцев будут носить оружие, броню и импланты космического уровня лучшего качества, а в гарнизонах станет больше элитных бойцов. Если выключено, они получат оригинальное снаряжение, а состав гарнизона будет как в оригинале.\nГражданские и дети в любом случае будут защищены от вакуума.</BTG_Settings_SpacerTierDefendersDesc>
+  <!-- EN: When enabled, Traders Guild defenders will carry spacer-tech weapons, armor and implants of better quality, and garrisons will include more elite fighters. When disabled, they will use vanilla equipment and the vanilla garrison mix. -->
+  <BTG_Settings_SpacerTierDefendersDesc>Если включено, защитники гильдии торговцев будут носить оружие, броню и импланты космического уровня лучшего качества, а в гарнизонах станет больше элитных бойцов. Если выключено, они получат оригинальное снаряжение, а состав гарнизона будет как в оригинале.</BTG_Settings_SpacerTierDefendersDesc>
 
   <!-- ========== MOD SETTINGS: DEFENDER AI ========== -->
   <!-- EN: Entrenched defender AI -->
   <BTG_Settings_EntrenchedDefenders>Оборонительный ИИ защитников</BTG_Settings_EntrenchedDefenders>
   <!-- EN: When enabled, defenders will stay inside their base to eat and rest, and will never assault or chase intruders into vacuum. When disabled, they will defend the base and then assault, as in vanilla.\nSettlement garrisons need the custom settlement map generator for this. The smuggler's den garrison does not.\nThis is decided when a map is generated, so it will only affect maps you enter afterwards. -->
-  <BTG_Settings_EntrenchedDefendersDesc>Если включено, защитники будут оставаться внутри базы, чтобы есть и отдыхать, и никогда не пойдут в атаку и не станут преследовать нарушителей в вакууме. Если выключено, они будут сначала обороняться, а затем нападать, как в оригинале.\nДля гарнизонов поселений нужен свой генератор карт поселений. Для гарнизона логова контрабандистов он не нужен.\nЭто определяется при создании карты, поэтому повлияет только на карты, которые вы посетите позже.</BTG_Settings_EntrenchedDefendersDesc>
+  <BTG_Settings_EntrenchedDefendersDesc>Если включено, защитники будут оставаться внутри базы, чтобы есть и отдыхать, и никогда не пойдут в атаку и не станут преследовать нарушителей в вакууме. Если выключено, они будут сначала обороняться, а затем нападать, как в оригинале.\n\nДля гарнизонов поселений нужен свой генератор карт поселений. Для гарнизона логова контрабандистов он не нужен. Это определяется при создании карты, поэтому повлияет только на карты, которые вы посетите позже.</BTG_Settings_EntrenchedDefendersDesc>
 
   <!-- ========== MOD SETTINGS: DEFENDER THREAT POINTS ========== -->
   <!-- EN: Scale defenders to colony threat level -->
   <BTG_Settings_ScaleDefenders>Соотносить защитников с уровнем угрозы поселения</BTG_Settings_ScaleDefenders>
-  <!-- EN: When enabled, a settlement's starting garrison will grow with your colony's wealth and the difficulty, like raids do. It will never be weaker than the vanilla garrison. When disabled, every settlement will have a similar garrison no matter how far you have progressed.\nThe smuggler's den garrison is sized by its quest instead. -->
-  <BTG_Settings_ScaleDefendersDesc>Если включено, начальный гарнизон поселения будет расти вместе с богатством вашего поселения и сложностью, как и налёты. Он никогда не будет слабее оригинального гарнизона. Если выключено, в каждом поселении будет примерно одинаковый гарнизон, независимо от ваших успехов.\nГарнизон логова контрабандистов определяется его заданием.</BTG_Settings_ScaleDefendersDesc>
+  <!-- EN: When enabled, a settlement's starting garrison will grow with your colony's wealth and the difficulty, like raids do. It will never be weaker than the vanilla garrison. When disabled, every settlement will have a similar garrison no matter how far you have progressed. -->
+  <BTG_Settings_ScaleDefendersDesc>Если включено, начальный гарнизон поселения будет расти вместе с богатством вашего поселения и сложностью, как и налёты. Он никогда не будет слабее оригинального гарнизона. Если выключено, в каждом поселении будет примерно одинаковый гарнизон, независимо от ваших успехов.</BTG_Settings_ScaleDefendersDesc>
   <!-- EN: Defender strength multiplier: {0}x -->
   <BTG_Settings_ThreatMultiplier>Множитель силы защитников: {0}x</BTG_Settings_ThreatMultiplier>
-  <!-- EN: Higher values will give settlements more and stronger defenders when you first enter them.\nThe smuggler's den garrison is sized by its quest instead. -->
-  <BTG_Settings_ThreatMultiplierDesc>Чем больше значение, тем больше и сильнее будут защитники при первом входе в поселение.\nГарнизон логова контрабандистов определяется его заданием.</BTG_Settings_ThreatMultiplierDesc>
+  <!-- EN: Higher values will give settlements more and stronger defenders when you first enter them. -->
+  <BTG_Settings_ThreatMultiplierDesc>Чем больше значение, тем больше и сильнее будут защитники при первом входе в поселение.</BTG_Settings_ThreatMultiplierDesc>
 
   <!-- ========== MOD SETTINGS: GARRISON DEFEAT ========== -->
   <!-- гарнизон is Core ru AncientGarrison.label; турели and механоиды are Core ru. -->
@@ -117,24 +115,24 @@
   <!-- {0} = percentage -->
   <!-- EN: Garrison defeat threshold: {0}% -->
   <BTG_Settings_SecurityDefeatThreshold>Порог поражения гарнизона: {0}%</BTG_Settings_SecurityDefeatThreshold>
-  <!-- EN: The share of the original defenders that must be downed before the faction gives up a settlement or the smuggler's den.\nGuards and patrolling sentry drones count. Turrets and worker mechs do not.\nAt 100% they will fight to the last defender. -->
-  <BTG_Settings_SecurityDefeatThresholdDesc>Доля первоначальных защитников, которую нужно вывести из строя, чтобы фракция оставила поселение или логово контрабандистов.\nУчитываются стражи и патрульные дроны-дозорные. Турели и рабочие механоиды не учитываются.\nПри 100% они будут сражаться до последнего защитника.</BTG_Settings_SecurityDefeatThresholdDesc>
+  <!-- EN: The share of the original defenders that must be downed before the faction gives up a settlement or the smuggler's den. Guards and patrolling sentry drones count. Turrets and worker mechs do not. -->
+  <BTG_Settings_SecurityDefeatThresholdDesc>Доля первоначальных защитников, которую нужно вывести из строя, чтобы фракция оставила поселение или логово контрабандистов. Учитываются стражи и патрульные дроны-дозорные. Турели и рабочие механоиды не учитываются.</BTG_Settings_SecurityDefeatThresholdDesc>
 
   <!-- ========== MOD SETTINGS: LIFE SUPPORT ========== -->
   <!-- EN: Life support unit power output: {0}W -->
   <BTG_Settings_LifeSupportPower>Выработка энергии блоком жизнеобеспечения: {0} Вт</BTG_Settings_LifeSupportPower>
-  <!-- EN: The power produced by each life support unit.\nThis changes every life support unit, so it will affect all orbital platforms, not only Traders Guild settlements. -->
-  <BTG_Settings_LifeSupportDesc>Энергия, вырабатываемая каждым блоком жизнеобеспечения.\nЭто меняет все блоки жизнеобеспечения, поэтому затронет все орбитальные платформы, а не только поселения гильдии торговцев.</BTG_Settings_LifeSupportDesc>
+  <!-- EN: The power produced by each life support unit. This changes every life support unit, so it will affect all orbital platforms, not only Traders Guild settlements. -->
+  <BTG_Settings_LifeSupportDesc>Энергия, вырабатываемая каждым блоком жизнеобеспечения. Это меняет все блоки жизнеобеспечения, поэтому затронет все орбитальные платформы, а не только поселения гильдии торговцев.</BTG_Settings_LifeSupportDesc>
 
   <!-- ========== MOD SETTINGS: QUEST WEIGHTS ========== -->
   <!-- EN: Trade request quest weight: {0} -->
   <BTG_Settings_TradeRequestQuestWeight>Вес задания «Торговый запрос»: {0}</BTG_Settings_TradeRequestQuestWeight>
-  <!-- EN: How often the storyteller offers the guild's shuttle trade request quest, weighed against every other quest it could pick.\nSet to 0 to stop the quest being offered at all. -->
-  <BTG_Settings_TradeRequestQuestWeightDesc>Как часто рассказчик предлагает задание гильдии о доставке груза по торговому запросу, в сравнении с любым другим заданием, которое он мог бы выбрать.\nУстановите 0, чтобы это задание вообще не появлялось.</BTG_Settings_TradeRequestQuestWeightDesc>
+  <!-- EN: How often the storyteller offers the guild's shuttle trade request quest, weighed against every other quest it could pick. Set to 0 to stop the quest being offered at all. -->
+  <BTG_Settings_TradeRequestQuestWeightDesc>Как часто рассказчик предлагает задание гильдии о доставке груза по торговому запросу, в сравнении с любым другим заданием, которое он мог бы выбрать. Установите 0, чтобы это задание вообще не появлялось.</BTG_Settings_TradeRequestQuestWeightDesc>
   <!-- EN: Smuggler's den quest weight: {0} -->
   <BTG_Settings_SmugglersDenQuestWeight>Вес задания «Логово контрабандистов»: {0}</BTG_Settings_SmugglersDenQuestWeight>
-  <!-- EN: How often the storyteller offers the smuggler's den quest, weighed against every other quest it could pick.\nSet to 0 to stop the quest being offered at all. -->
-  <BTG_Settings_SmugglersDenQuestWeightDesc>Как часто рассказчик предлагает задание «Логово контрабандистов», в сравнении с любым другим заданием, которое он мог бы выбрать.\nУстановите 0, чтобы это задание вообще не появлялось.</BTG_Settings_SmugglersDenQuestWeightDesc>
+  <!-- EN: How often the storyteller offers the smuggler's den quest, weighed against every other quest it could pick. Set to 0 to stop the quest being offered at all. -->
+  <BTG_Settings_SmugglersDenQuestWeightDesc>Как часто рассказчик предлагает задание «Логово контрабандистов», в сравнении с любым другим заданием, которое он мог бы выбрать. Установите 0, чтобы это задание вообще не появлялось.</BTG_Settings_SmugglersDenQuestWeightDesc>
 
   <!-- ========== MOD SETTINGS: MOD NAME ========== -->
   <!-- EN: Better Traders Guild -->
@@ -147,8 +145,8 @@
   <!-- ========== MOD SETTINGS: DEFENDER RESUPPLY ========== -->
   <!-- EN: Resupply meals per defender: {0} -->
   <BTG_Settings_ResupplyMealsPerDefender>Пайков на одного защитника: {0}</BTG_Settings_ResupplyMealsPerDefender>
-  <!-- EN: The number of packaged survival meals delivered for each surviving defender when a starving garrison calls for resupply. Defenders will use a comms console to make the call once the food inside their base has run out.\nSet to 0 to disable resupply calls. Only one drop can land on a map every 6 hours.\nRequires entrenched defender AI. -->
-  <BTG_Settings_ResupplyMealsPerDefenderDesc>Количество сухих пайков, доставляемых на каждого уцелевшего защитника, когда голодающий гарнизон запрашивает снабжение. Защитники вызовут его через консоль связи, когда еда внутри базы закончится.\nУстановите 0, чтобы отключить вызовы снабжения. Капсулы будут садиться на карту не чаще одного раза в 6 часов.\nТребуется оборонительный ИИ защитников.</BTG_Settings_ResupplyMealsPerDefenderDesc>
+  <!-- EN: The number of packaged survival meals delivered for each surviving defender when a starving garrison calls for resupply. Defenders will use a comms console to make the call once the food inside their base has run out.\n\nSet to 0 to disable resupply calls. Requires entrenched defender AI. -->
+  <BTG_Settings_ResupplyMealsPerDefenderDesc>Количество сухих пайков, доставляемых на каждого уцелевшего защитника, когда голодающий гарнизон запрашивает снабжение. Защитники вызовут его через консоль связи, когда еда внутри базы закончится.\n\nУстановите 0, чтобы отключить вызовы снабжения. Требуется оборонительный ИИ защитников.</BTG_Settings_ResupplyMealsPerDefenderDesc>
   <!-- EN: Call in reinforcements -->
   <BTG_Settings_ResupplyTriggersRaid>Вызывать подкрепление</BTG_Settings_ResupplyTriggersRaid>
   <!-- EN: When enabled, a successful resupply call will also bring a drop pod raid from the garrison's faction to hunt your colonists. The raiders will attack freely instead of holding the base, and will sometimes land right on top of your colonists in a smaller group. This will only happen while the faction is hostile. -->

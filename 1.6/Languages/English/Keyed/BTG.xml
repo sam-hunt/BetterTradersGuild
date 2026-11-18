@@ -35,15 +35,15 @@
 
   <!-- ========== MOD SETTINGS: CARGO VAULT ========== -->
   <BTG_Settings_EnableCargoVault>Enable cargo vault access</BTG_Settings_EnableCargoVault>
-  <BTG_Settings_EnableCargoVaultDesc>When enabled, each settlement's cargo vault hatch can be hacked to access trade inventory.\nWhen disabled, cargo vaults spawn sealed and inaccessible.\nOnly affects newly generated settlements, and requires the custom settlement map generator.\nThe smuggler's den vault is controlled by its quest reward instead of this setting.</BTG_Settings_EnableCargoVaultDesc>
+  <BTG_Settings_EnableCargoVaultDesc>When enabled, each settlement's cargo vault hatch can be hacked to access trade inventory. When disabled, cargo vaults spawn sealed and inaccessible. Only affects newly generated settlements, and requires the custom settlement map generator.</BTG_Settings_EnableCargoVaultDesc>
   <!-- {0} = stack count, or BTG_Settings_Unlimited -->
   <BTG_Settings_CargoVaultMaxStacks>Cargo vault stack limit: {0}</BTG_Settings_CargoVaultMaxStacks>
-  <BTG_Settings_CargoVaultMaxStacksDesc>The maximum number of item stacks a cargo vault will contain when it is hacked open. The rest will stay in the settlement's trade inventory.\nLower this if a modded trader's vault slows or crashes the game. Slide fully right for no limit.</BTG_Settings_CargoVaultMaxStacksDesc>
+  <BTG_Settings_CargoVaultMaxStacksDesc>The maximum number of item stacks a cargo vault will contain when it is hacked open. The rest will stay in the settlement's trade inventory.\n\nLower this if a modded trader's vault slows or crashes the game. Slide fully right for no limit.</BTG_Settings_CargoVaultMaxStacksDesc>
   <!-- {0} = BTG_Settings_CargoVaultMaxWealthValue, or BTG_Settings_Unlimited -->
   <BTG_Settings_CargoVaultMaxWealth>Cargo vault wealth limit: {0}</BTG_Settings_CargoVaultMaxWealth>
   <!-- {0} = market value in silver, formatted with thousands separators -->
   <BTG_Settings_CargoVaultMaxWealthValue>{0} silver</BTG_Settings_CargoVaultMaxWealthValue>
-  <BTG_Settings_CargoVaultMaxWealthDesc>The maximum market value of the items a cargo vault will contain when it is hacked open. The rest will stay in the settlement's trade inventory.\nSlide fully right for no limit.</BTG_Settings_CargoVaultMaxWealthDesc>
+  <BTG_Settings_CargoVaultMaxWealthDesc>The maximum market value of the items a cargo vault will contain when it is hacked open. The rest will stay in the settlement's trade inventory. Slide fully right for no limit.</BTG_Settings_CargoVaultMaxWealthDesc>
   <BTG_Settings_Unlimited>Unlimited</BTG_Settings_Unlimited>
 
   <!-- ========== MOD SETTINGS: TRADER ROTATION ========== -->
@@ -52,12 +52,11 @@
   <BTG_Settings_Vanilla>(vanilla)</BTG_Settings_Vanilla>
   <BTG_Settings_BTGRecommended>(suggested)</BTG_Settings_BTGRecommended>
   <BTG_Settings_Default>(default)</BTG_Settings_Default>
-  <BTG_Settings_TraderRotationDesc1>How often orbital traders rotate at Traders Guild settlements.</BTG_Settings_TraderRotationDesc1>
-  <BTG_Settings_TraderRotationDesc2>Lower values will give more variety, but less time to reach distant settlements.</BTG_Settings_TraderRotationDesc2>
+  <BTG_Settings_TraderRotationDesc>How often orbital traders rotate at Traders Guild settlements. Lower values will give more variety, but less time to reach distant settlements.</BTG_Settings_TraderRotationDesc>
 
   <!-- ========== MOD SETTINGS: CUSTOM LAYOUTS ========== -->
   <BTG_Settings_UseCustomLayouts>Use custom settlement map generator</BTG_Settings_UseCustomLayouts>
-  <BTG_Settings_UseCustomLayoutsDesc>When enabled, Traders Guild settlements will generate with furnished, lived-in interiors. When disabled, they will use the vanilla layouts, or allow other mods' map generation to run.\nThe smuggler's den always uses its own map generator.</BTG_Settings_UseCustomLayoutsDesc>
+  <BTG_Settings_UseCustomLayoutsDesc>When enabled, Traders Guild settlements will generate with furnished, lived-in interiors. When disabled, they will use the vanilla layouts, or allow other mods' map generation to run.</BTG_Settings_UseCustomLayoutsDesc>
 
   <!-- Yellow notes shown only while Vanilla Gravship Expanded - Chapter 2's Traders Guild station is active -->
   <BTG_Settings_UseCustomLayoutsVGE2Note>Vanilla Gravship Expanded - Chapter 2 is active: its Traders Guild station is generated instead, with some of this mod's additions layered on top.</BTG_Settings_UseCustomLayoutsVGE2Note>
@@ -70,36 +69,36 @@
 
   <!-- ========== MOD SETTINGS: DEFENDER GEAR ========== -->
   <BTG_Settings_SpacerTierDefenders>Spacer-tech defenders (requires restart)</BTG_Settings_SpacerTierDefenders>
-  <BTG_Settings_SpacerTierDefendersDesc>When enabled, Traders Guild defenders will carry spacer-tech weapons, armor and implants of better quality, and garrisons will include more elite fighters. When disabled, they will use vanilla equipment and the vanilla garrison mix.\nCitizens and children will have vacuum protection either way.</BTG_Settings_SpacerTierDefendersDesc>
+  <BTG_Settings_SpacerTierDefendersDesc>When enabled, Traders Guild defenders will carry spacer-tech weapons, armor and implants of better quality, and garrisons will include more elite fighters. When disabled, they will use vanilla equipment and the vanilla garrison mix.</BTG_Settings_SpacerTierDefendersDesc>
 
   <!-- ========== MOD SETTINGS: DEFENDER AI ========== -->
   <BTG_Settings_EntrenchedDefenders>Entrenched defender AI</BTG_Settings_EntrenchedDefenders>
-  <BTG_Settings_EntrenchedDefendersDesc>When enabled, defenders will stay inside their base to eat and rest, and will never assault or chase intruders into vacuum. When disabled, they will defend the base and then assault, as in vanilla.\nSettlement garrisons need the custom settlement map generator for this. The smuggler's den garrison does not.\nThis is decided when a map is generated, so it will only affect maps you enter afterwards.</BTG_Settings_EntrenchedDefendersDesc>
+  <BTG_Settings_EntrenchedDefendersDesc>When enabled, defenders will stay inside their base to eat and rest, and will never assault or chase intruders into vacuum. When disabled, they will defend the base and then assault, as in vanilla.\n\nThis will only affect maps generated afterwards. Settlement garrisons also need the custom settlement map generator.</BTG_Settings_EntrenchedDefendersDesc>
 
   <!-- ========== MOD SETTINGS: DEFENDER THREAT POINTS ========== -->
   <BTG_Settings_ScaleDefenders>Scale defenders to colony threat level</BTG_Settings_ScaleDefenders>
-  <BTG_Settings_ScaleDefendersDesc>When enabled, a settlement's starting garrison will grow with your colony's wealth and the difficulty, like raids do. It will never be weaker than the vanilla garrison. When disabled, every settlement will have a similar garrison no matter how far you have progressed.\nThe smuggler's den garrison is sized by its quest instead.</BTG_Settings_ScaleDefendersDesc>
+  <BTG_Settings_ScaleDefendersDesc>When enabled, a settlement's starting garrison will grow with your colony's wealth and the difficulty, like raids do. It will never be weaker than the vanilla garrison. When disabled, every settlement will have a similar garrison no matter how far you have progressed.</BTG_Settings_ScaleDefendersDesc>
   <!-- {0} = multiplier (e.g., "1.5") -->
   <BTG_Settings_ThreatMultiplier>Defender strength multiplier: {0}x</BTG_Settings_ThreatMultiplier>
-  <BTG_Settings_ThreatMultiplierDesc>Higher values will give settlements more and stronger defenders when you first enter them.\nThe smuggler's den garrison is sized by its quest instead.</BTG_Settings_ThreatMultiplierDesc>
+  <BTG_Settings_ThreatMultiplierDesc>Higher values will give settlements more and stronger defenders when you first enter them.</BTG_Settings_ThreatMultiplierDesc>
 
   <!-- ========== MOD SETTINGS: GARRISON DEFEAT ========== -->
   <!-- {0} = percentage -->
   <BTG_Settings_SecurityDefeatThreshold>Garrison defeat threshold: {0}%</BTG_Settings_SecurityDefeatThreshold>
-  <BTG_Settings_SecurityDefeatThresholdDesc>The share of the original defenders that must be downed before the faction gives up a settlement or the smuggler's den.\nGuards and patrolling sentry drones count. Turrets and worker mechs do not.\nAt 100% they will fight to the last defender.</BTG_Settings_SecurityDefeatThresholdDesc>
+  <BTG_Settings_SecurityDefeatThresholdDesc>The share of the original defenders that must be downed before the faction gives up a settlement or the smuggler's den. Guards and patrolling sentry drones count. Turrets and worker mechs do not.</BTG_Settings_SecurityDefeatThresholdDesc>
 
   <!-- ========== MOD SETTINGS: LIFE SUPPORT ========== -->
   <!-- {0} = watts -->
   <BTG_Settings_LifeSupportPower>Life support unit power output: {0}W</BTG_Settings_LifeSupportPower>
-  <BTG_Settings_LifeSupportDesc>The power produced by each life support unit.\nThis changes every life support unit, so it will affect all orbital platforms, not only Traders Guild settlements.</BTG_Settings_LifeSupportDesc>
+  <BTG_Settings_LifeSupportDesc>The power produced by each life support unit. This changes every life support unit, so it will affect all orbital platforms, not only Traders Guild settlements.</BTG_Settings_LifeSupportDesc>
 
   <!-- ========== MOD SETTINGS: QUEST WEIGHTS ========== -->
   <!-- {0} = selection weight (e.g., "1.00") -->
   <BTG_Settings_TradeRequestQuestWeight>Trade request quest weight: {0}</BTG_Settings_TradeRequestQuestWeight>
-  <BTG_Settings_TradeRequestQuestWeightDesc>How often the storyteller offers the guild's shuttle trade request quest, weighed against every other quest it could pick.\nSet to 0 to stop the quest being offered at all.</BTG_Settings_TradeRequestQuestWeightDesc>
+  <BTG_Settings_TradeRequestQuestWeightDesc>How often the storyteller offers the guild's shuttle trade request quest, weighed against every other quest it could pick. Set to 0 to stop the quest being offered at all.</BTG_Settings_TradeRequestQuestWeightDesc>
   <!-- {0} = selection weight (e.g., "1.00") -->
   <BTG_Settings_SmugglersDenQuestWeight>Smuggler's den quest weight: {0}</BTG_Settings_SmugglersDenQuestWeight>
-  <BTG_Settings_SmugglersDenQuestWeightDesc>How often the storyteller offers the smuggler's den quest, weighed against every other quest it could pick.\nSet to 0 to stop the quest being offered at all.</BTG_Settings_SmugglersDenQuestWeightDesc>
+  <BTG_Settings_SmugglersDenQuestWeightDesc>How often the storyteller offers the smuggler's den quest, weighed against every other quest it could pick. Set to 0 to stop the quest being offered at all.</BTG_Settings_SmugglersDenQuestWeightDesc>
 
   <!-- ========== MOD SETTINGS: MOD NAME ========== -->
   <BTG_Settings_ModName>Better Traders Guild</BTG_Settings_ModName>
@@ -110,7 +109,7 @@
   <!-- ========== MOD SETTINGS: DEFENDER RESUPPLY ========== -->
   <!-- {0} = meals per defender -->
   <BTG_Settings_ResupplyMealsPerDefender>Resupply meals per defender: {0}</BTG_Settings_ResupplyMealsPerDefender>
-  <BTG_Settings_ResupplyMealsPerDefenderDesc>The number of packaged survival meals delivered for each surviving defender when a starving garrison calls for resupply. Defenders will use a comms console to make the call once the food inside their base has run out.\nSet to 0 to disable resupply calls. Only one drop can land on a map every 6 hours.\nRequires entrenched defender AI.</BTG_Settings_ResupplyMealsPerDefenderDesc>
+  <BTG_Settings_ResupplyMealsPerDefenderDesc>The number of packaged survival meals delivered for each surviving defender when a starving garrison calls for resupply. Defenders will use a comms console to make the call once the food inside their base has run out.\n\nSet to 0 to disable resupply calls. Requires entrenched defender AI.</BTG_Settings_ResupplyMealsPerDefenderDesc>
   <BTG_Settings_ResupplyTriggersRaid>Call in reinforcements</BTG_Settings_ResupplyTriggersRaid>
   <BTG_Settings_ResupplyTriggersRaidDesc>When enabled, a successful resupply call will also bring a drop pod raid from the garrison's faction to hunt your colonists. The raiders will attack freely instead of holding the base, and will sometimes land right on top of your colonists in a smaller group. This will only happen while the faction is hostile.</BTG_Settings_ResupplyTriggersRaidDesc>
 

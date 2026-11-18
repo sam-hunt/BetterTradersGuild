@@ -52,16 +52,14 @@
   <BTG_Settings_BTGRecommended>(empfohlen)</BTG_Settings_BTGRecommended>
   <!-- EN: (default) -->
   <BTG_Settings_Default>(Standard)</BTG_Settings_Default>
-  <!-- EN: How often orbital traders rotate at Traders Guild settlements. -->
-  <BTG_Settings_TraderRotationDesc1>Wie oft die Orbitalhändler in Siedlungen der Händlergilde wechseln.</BTG_Settings_TraderRotationDesc1>
-  <!-- EN: Lower values will give more variety, but less time to reach distant settlements. -->
-  <BTG_Settings_TraderRotationDesc2>Niedrigere Werte sorgen für mehr Abwechslung, lassen aber weniger Zeit, um entfernte Siedlungen zu erreichen.</BTG_Settings_TraderRotationDesc2>
+  <!-- EN: How often orbital traders rotate at Traders Guild settlements. Lower values will give more variety, but less time to reach distant settlements. -->
+  <BTG_Settings_TraderRotationDesc>Wie oft die Orbitalhändler in Siedlungen der Händlergilde wechseln. Niedrigere Werte sorgen für mehr Abwechslung, lassen aber weniger Zeit, um entfernte Siedlungen zu erreichen.</BTG_Settings_TraderRotationDesc>
 
   <!-- ========== MOD SETTINGS: CUSTOM LAYOUTS ========== -->
   <!-- EN: Use custom settlement map generator -->
   <BTG_Settings_UseCustomLayouts>Eigenen Siedlungskartengenerator verwenden</BTG_Settings_UseCustomLayouts>
-  <!-- EN: When enabled, Traders Guild settlements will generate with furnished, lived-in interiors. When disabled, they will use the vanilla layouts, or allow other mods' map generation to run.\nThe smuggler's den always uses its own map generator. -->
-  <BTG_Settings_UseCustomLayoutsDesc>Wenn aktiviert, werden Siedlungen der Händlergilde mit eingerichteten, bewohnt wirkenden Innenräumen generiert. Wenn deaktiviert, werden die ursprünglichen Layouts verwendet, oder die Kartengenerierung anderer Mods kommt zum Zug.\nDas Schmugglernest verwendet immer seinen eigenen Kartengenerator.</BTG_Settings_UseCustomLayoutsDesc>
+  <!-- EN: When enabled, Traders Guild settlements will generate with furnished, lived-in interiors. When disabled, they will use the vanilla layouts, or allow other mods' map generation to run. -->
+  <BTG_Settings_UseCustomLayoutsDesc>Wenn aktiviert, werden Siedlungen der Händlergilde mit eingerichteten, bewohnt wirkenden Innenräumen generiert. Wenn deaktiviert, werden die ursprünglichen Layouts verwendet, oder die Kartengenerierung anderer Mods kommt zum Zug.</BTG_Settings_UseCustomLayoutsDesc>
 
   <!-- Yellow notes shown only while Vanilla Gravship Expanded - Chapter 2's Traders Guild station is active -->
   <!-- EN: Vanilla Gravship Expanded - Chapter 2 is active: its Traders Guild station is generated instead, with some of this mod's additions layered on top. -->
@@ -72,18 +70,18 @@
   <!-- ========== MOD SETTINGS: CARGO VAULT ========== -->
   <!-- EN: Enable cargo vault access -->
   <BTG_Settings_EnableCargoVault>Zugang zum Frachttresor aktivieren</BTG_Settings_EnableCargoVault>
-  <!-- EN: When enabled, each settlement's cargo vault hatch can be hacked to access trade inventory.\nWhen disabled, cargo vaults spawn sealed and inaccessible.\nOnly affects newly generated settlements, and requires the custom settlement map generator.\nThe smuggler's den vault is controlled by its quest reward instead of this setting. -->
-  <BTG_Settings_EnableCargoVaultDesc>Ist dies aktiviert, kann die Frachttresorluke jeder Siedlung gehackt werden, um an den Handelsbestand zu gelangen.\nIst es deaktiviert, erscheinen die Frachttresore versiegelt und unzugänglich.\nBetrifft nur neu generierte Siedlungen und erfordert den eigenen Siedlungskartengenerator.\nDer Frachttresor des Schmugglernests wird stattdessen durch dessen Quest-Belohnung gesteuert und nicht durch diese Einstellung.</BTG_Settings_EnableCargoVaultDesc>
+  <!-- EN: When enabled, each settlement's cargo vault hatch can be hacked to access trade inventory. When disabled, cargo vaults spawn sealed and inaccessible. Only affects newly generated settlements, and requires the custom settlement map generator. -->
+  <BTG_Settings_EnableCargoVaultDesc>Ist dies aktiviert, kann die Frachttresorluke jeder Siedlung gehackt werden, um an den Handelsbestand zu gelangen. Ist es deaktiviert, erscheinen die Frachttresore versiegelt und unzugänglich. Betrifft nur neu generierte Siedlungen und erfordert den eigenen Siedlungskartengenerator.</BTG_Settings_EnableCargoVaultDesc>
   <!-- EN: Cargo vault stack limit: {0} -->
   <BTG_Settings_CargoVaultMaxStacks>Stapellimit des Frachttresors: {0}</BTG_Settings_CargoVaultMaxStacks>
-  <!-- EN: The maximum number of item stacks a cargo vault will contain when it is hacked open. The rest will stay in the settlement's trade inventory.\nLower this if a modded trader's vault slows or crashes the game. Slide fully right for no limit. -->
-  <BTG_Settings_CargoVaultMaxStacksDesc>Die höchste Anzahl an Gegenstandsstapeln, die ein Frachttresor enthält, wenn er aufgehackt wird. Der Rest bleibt im Handelsbestand der Siedlung.\nSenke dies, wenn der Frachttresor eines Mod-Händlers das Spiel verlangsamt oder abstürzen lässt. Schiebe den Regler ganz nach rechts, um die Begrenzung aufzuheben.</BTG_Settings_CargoVaultMaxStacksDesc>
+  <!-- EN: The maximum number of item stacks a cargo vault will contain when it is hacked open. The rest will stay in the settlement's trade inventory.\n\nLower this if a modded trader's vault slows or crashes the game. Slide fully right for no limit. -->
+  <BTG_Settings_CargoVaultMaxStacksDesc>Die höchste Anzahl an Gegenstandsstapeln, die ein Frachttresor enthält, wenn er aufgehackt wird. Der Rest bleibt im Handelsbestand der Siedlung.\n\nSenke dies, wenn der Frachttresor eines Mod-Händlers das Spiel verlangsamt oder abstürzen lässt. Schiebe den Regler ganz nach rechts, um die Begrenzung aufzuheben.</BTG_Settings_CargoVaultMaxStacksDesc>
   <!-- EN: Cargo vault wealth limit: {0} -->
   <BTG_Settings_CargoVaultMaxWealth>Wertlimit des Frachttresors: {0}</BTG_Settings_CargoVaultMaxWealth>
   <!-- EN: {0} silver -->
   <BTG_Settings_CargoVaultMaxWealthValue>{0} Silber</BTG_Settings_CargoVaultMaxWealthValue>
-  <!-- EN: The maximum market value of the items a cargo vault will contain when it is hacked open. The rest will stay in the settlement's trade inventory.\nSlide fully right for no limit. -->
-  <BTG_Settings_CargoVaultMaxWealthDesc>Der höchste Marktwert der Gegenstände, die ein Frachttresor enthält, wenn er aufgehackt wird. Der Rest bleibt im Handelsbestand der Siedlung.\nSchiebe den Regler ganz nach rechts, um die Begrenzung aufzuheben.</BTG_Settings_CargoVaultMaxWealthDesc>
+  <!-- EN: The maximum market value of the items a cargo vault will contain when it is hacked open. The rest will stay in the settlement's trade inventory. Slide fully right for no limit. -->
+  <BTG_Settings_CargoVaultMaxWealthDesc>Der höchste Marktwert der Gegenstände, die ein Frachttresor enthält, wenn er aufgehackt wird. Der Rest bleibt im Handelsbestand der Siedlung. Schiebe den Regler ganz nach rechts, um die Begrenzung aufzuheben.</BTG_Settings_CargoVaultMaxWealthDesc>
   <!-- EN: Unlimited -->
   <BTG_Settings_Unlimited>unbegrenzt</BTG_Settings_Unlimited>
 
@@ -97,24 +95,24 @@
   <!-- ========== MOD SETTINGS: DEFENDER GEAR ========== -->
   <!-- EN: Spacer-tech defenders (requires restart) -->
   <BTG_Settings_SpacerTierDefenders>Verteidiger mit Raumfahrttechnik (Neustart erforderlich)</BTG_Settings_SpacerTierDefenders>
-  <!-- EN: When enabled, Traders Guild defenders will carry spacer-tech weapons, armor and implants of better quality, and garrisons will include more elite fighters. When disabled, they will use vanilla equipment and the vanilla garrison mix.\nCitizens and children will have vacuum protection either way. -->
-  <BTG_Settings_SpacerTierDefendersDesc>Wenn aktiviert, tragen Verteidiger der Händlergilde Waffen, Rüstungen und Implantate der Raumfahrttechnik in besserer Qualität, und Garnisonen enthalten mehr Elitekämpfer. Wenn deaktiviert, verwenden sie die ursprüngliche Ausrüstung und die ursprüngliche Garnisonszusammensetzung.\nZivilisten und Kinder haben in jedem Fall Vakuumschutz.</BTG_Settings_SpacerTierDefendersDesc>
+  <!-- EN: When enabled, Traders Guild defenders will carry spacer-tech weapons, armor and implants of better quality, and garrisons will include more elite fighters. When disabled, they will use vanilla equipment and the vanilla garrison mix. -->
+  <BTG_Settings_SpacerTierDefendersDesc>Wenn aktiviert, tragen Verteidiger der Händlergilde Waffen, Rüstungen und Implantate der Raumfahrttechnik in besserer Qualität, und Garnisonen enthalten mehr Elitekämpfer. Wenn deaktiviert, verwenden sie die ursprüngliche Ausrüstung und die ursprüngliche Garnisonszusammensetzung.</BTG_Settings_SpacerTierDefendersDesc>
 
   <!-- ========== MOD SETTINGS: DEFENDER AI ========== -->
   <!-- EN: Entrenched defender AI -->
   <BTG_Settings_EntrenchedDefenders>Verschanzte Verteidiger-KI</BTG_Settings_EntrenchedDefenders>
   <!-- EN: When enabled, defenders will stay inside their base to eat and rest, and will never assault or chase intruders into vacuum. When disabled, they will defend the base and then assault, as in vanilla.\nSettlement garrisons need the custom settlement map generator for this. The smuggler's den garrison does not.\nThis is decided when a map is generated, so it will only affect maps you enter afterwards. -->
-  <BTG_Settings_EntrenchedDefendersDesc>Wenn aktiviert, bleiben Verteidiger zum Essen und Ruhen in ihrer Basis und stürmen niemals hinaus oder verfolgen Eindringlinge ins Vakuum. Wenn deaktiviert, verteidigen sie die Basis und greifen dann an, wie im Original.\nSiedlungsgarnisonen benötigen dafür den eigenen Siedlungskartengenerator, die Garnison des Schmugglernests nicht.\nDies wird bei der Kartengenerierung festgelegt und betrifft nur Karten, die du anschließend betrittst.</BTG_Settings_EntrenchedDefendersDesc>
+  <BTG_Settings_EntrenchedDefendersDesc>Wenn aktiviert, bleiben Verteidiger zum Essen und Ruhen in ihrer Basis und stürmen niemals hinaus oder verfolgen Eindringlinge ins Vakuum. Wenn deaktiviert, verteidigen sie die Basis und greifen dann an, wie im Original.\n\nSiedlungsgarnisonen benötigen dafür den eigenen Siedlungskartengenerator, die Garnison des Schmugglernests nicht. Dies wird bei der Kartengenerierung festgelegt und betrifft nur Karten, die du anschließend betrittst.</BTG_Settings_EntrenchedDefendersDesc>
 
   <!-- ========== MOD SETTINGS: DEFENDER THREAT POINTS ========== -->
   <!-- EN: Scale defenders to colony threat level -->
   <BTG_Settings_ScaleDefenders>Verteidiger an die Bedrohungsstufe der Kolonie anpassen</BTG_Settings_ScaleDefenders>
-  <!-- EN: When enabled, a settlement's starting garrison will grow with your colony's wealth and the difficulty, like raids do. It will never be weaker than the vanilla garrison. When disabled, every settlement will have a similar garrison no matter how far you have progressed.\nThe smuggler's den garrison is sized by its quest instead. -->
-  <BTG_Settings_ScaleDefendersDesc>Wenn aktiviert, wächst die anfängliche Garnison einer Siedlung mit dem Reichtum deiner Kolonie und dem Schwierigkeitsgrad, so wie Überfälle es tun. Sie ist nie schwächer als die ursprüngliche Garnison. Wenn deaktiviert, hat jede Siedlung unabhängig von deinem Fortschritt eine ähnliche Garnison.\nDie Garnison des Schmugglernests wird stattdessen durch dessen Quest bemessen.</BTG_Settings_ScaleDefendersDesc>
+  <!-- EN: When enabled, a settlement's starting garrison will grow with your colony's wealth and the difficulty, like raids do. It will never be weaker than the vanilla garrison. When disabled, every settlement will have a similar garrison no matter how far you have progressed. -->
+  <BTG_Settings_ScaleDefendersDesc>Wenn aktiviert, wächst die anfängliche Garnison einer Siedlung mit dem Reichtum deiner Kolonie und dem Schwierigkeitsgrad, so wie Überfälle es tun. Sie ist nie schwächer als die ursprüngliche Garnison. Wenn deaktiviert, hat jede Siedlung unabhängig von deinem Fortschritt eine ähnliche Garnison.</BTG_Settings_ScaleDefendersDesc>
   <!-- EN: Defender strength multiplier: {0}x -->
   <BTG_Settings_ThreatMultiplier>Multiplikator für Verteidigerstärke: {0}x</BTG_Settings_ThreatMultiplier>
-  <!-- EN: Higher values will give settlements more and stronger defenders when you first enter them.\nThe smuggler's den garrison is sized by its quest instead. -->
-  <BTG_Settings_ThreatMultiplierDesc>Höhere Werte sorgen für mehr und stärkere Verteidiger, wenn du eine Siedlung zum ersten Mal betrittst.\nDie Garnison des Schmugglernests wird stattdessen durch dessen Quest bemessen.</BTG_Settings_ThreatMultiplierDesc>
+  <!-- EN: Higher values will give settlements more and stronger defenders when you first enter them. -->
+  <BTG_Settings_ThreatMultiplierDesc>Höhere Werte sorgen für mehr und stärkere Verteidiger, wenn du eine Siedlung zum ersten Mal betrittst.</BTG_Settings_ThreatMultiplierDesc>
 
   <!-- ========== MOD SETTINGS: GARRISON DEFEAT ========== -->
   <!-- Garnison is Core de AncientGarrison.label; Geschuetze is Core de turret vocabulary. -->
@@ -122,24 +120,24 @@
   <!-- {0} = percentage -->
   <!-- EN: Garrison defeat threshold: {0}% -->
   <BTG_Settings_SecurityDefeatThreshold>Niederlagenschwelle der Garnison: {0}%</BTG_Settings_SecurityDefeatThreshold>
-  <!-- EN: The share of the original defenders that must be downed before the faction gives up a settlement or the smuggler's den.\nGuards and patrolling sentry drones count. Turrets and worker mechs do not.\nAt 100% they will fight to the last defender. -->
-  <BTG_Settings_SecurityDefeatThresholdDesc>Der Anteil der ursprünglichen Verteidiger, der kampfunfähig sein muss, bevor die Fraktion eine Siedlung oder das Schmugglernest aufgibt.\nWachen und patrouillierende Wächterdrohnen zählen, Geschütze und Arbeitsmechs nicht.\nBei 100% kämpfen sie bis zum letzten Verteidiger.</BTG_Settings_SecurityDefeatThresholdDesc>
+  <!-- EN: The share of the original defenders that must be downed before the faction gives up a settlement or the smuggler's den. Guards and patrolling sentry drones count. Turrets and worker mechs do not. -->
+  <BTG_Settings_SecurityDefeatThresholdDesc>Der Anteil der ursprünglichen Verteidiger, der kampfunfähig sein muss, bevor die Fraktion eine Siedlung oder das Schmugglernest aufgibt. Wachen und patrouillierende Wächterdrohnen zählen, Geschütze und Arbeitsmechs nicht.</BTG_Settings_SecurityDefeatThresholdDesc>
 
   <!-- ========== MOD SETTINGS: LIFE SUPPORT ========== -->
   <!-- EN: Life support unit power output: {0}W -->
   <BTG_Settings_LifeSupportPower>Leistungsabgabe der Lebenserhaltungseinheit: {0} W</BTG_Settings_LifeSupportPower>
-  <!-- EN: The power produced by each life support unit.\nThis changes every life support unit, so it will affect all orbital platforms, not only Traders Guild settlements. -->
-  <BTG_Settings_LifeSupportDesc>Die Leistung, die jede Lebenserhaltungseinheit erzeugt.\nDies gilt für jede Lebenserhaltungseinheit, also für alle Orbitalplattformen und nicht nur für Siedlungen der Händlergilde.</BTG_Settings_LifeSupportDesc>
+  <!-- EN: The power produced by each life support unit. This changes every life support unit, so it will affect all orbital platforms, not only Traders Guild settlements. -->
+  <BTG_Settings_LifeSupportDesc>Die Leistung, die jede Lebenserhaltungseinheit erzeugt. Dies gilt für jede Lebenserhaltungseinheit, also für alle Orbitalplattformen und nicht nur für Siedlungen der Händlergilde.</BTG_Settings_LifeSupportDesc>
 
   <!-- ========== MOD SETTINGS: QUEST WEIGHTS ========== -->
   <!-- EN: Trade request quest weight: {0} -->
   <BTG_Settings_TradeRequestQuestWeight>Gewichtung der Handelsangebot-Quest: {0}</BTG_Settings_TradeRequestQuestWeight>
-  <!-- EN: How often the storyteller offers the guild's shuttle trade request quest, weighed against every other quest it could pick.\nSet to 0 to stop the quest being offered at all. -->
-  <BTG_Settings_TradeRequestQuestWeightDesc>Wie oft der Erzähler die Handelsangebot-Quest der Gilde per Raumfähre anbietet, abgewogen gegen jede andere Quest, die er wählen könnte.\nAuf 0 setzen, um die Quest vollständig zu deaktivieren.</BTG_Settings_TradeRequestQuestWeightDesc>
+  <!-- EN: How often the storyteller offers the guild's shuttle trade request quest, weighed against every other quest it could pick. Set to 0 to stop the quest being offered at all. -->
+  <BTG_Settings_TradeRequestQuestWeightDesc>Wie oft der Erzähler die Handelsangebot-Quest der Gilde per Raumfähre anbietet, abgewogen gegen jede andere Quest, die er wählen könnte. Auf 0 setzen, um die Quest vollständig zu deaktivieren.</BTG_Settings_TradeRequestQuestWeightDesc>
   <!-- EN: Smuggler's den quest weight: {0} -->
   <BTG_Settings_SmugglersDenQuestWeight>Gewichtung der Schmugglernest-Quest: {0}</BTG_Settings_SmugglersDenQuestWeight>
-  <!-- EN: How often the storyteller offers the smuggler's den quest, weighed against every other quest it could pick.\nSet to 0 to stop the quest being offered at all. -->
-  <BTG_Settings_SmugglersDenQuestWeightDesc>Wie oft der Erzähler die Schmugglernest-Quest anbietet, abgewogen gegen jede andere Quest, die er wählen könnte.\nAuf 0 setzen, um die Quest vollständig zu deaktivieren.</BTG_Settings_SmugglersDenQuestWeightDesc>
+  <!-- EN: How often the storyteller offers the smuggler's den quest, weighed against every other quest it could pick. Set to 0 to stop the quest being offered at all. -->
+  <BTG_Settings_SmugglersDenQuestWeightDesc>Wie oft der Erzähler die Schmugglernest-Quest anbietet, abgewogen gegen jede andere Quest, die er wählen könnte. Auf 0 setzen, um die Quest vollständig zu deaktivieren.</BTG_Settings_SmugglersDenQuestWeightDesc>
 
   <!-- ========== MOD SETTINGS: MOD NAME ========== -->
   <!-- Deliberately untranslated: this is the mod's brand name. -->
@@ -153,8 +151,8 @@
   <!-- ========== MOD SETTINGS: DEFENDER RESUPPLY ========== -->
   <!-- EN: Resupply meals per defender: {0} -->
   <BTG_Settings_ResupplyMealsPerDefender>Nachschub-Rationen pro Verteidiger: {0}</BTG_Settings_ResupplyMealsPerDefender>
-  <!-- EN: The number of packaged survival meals delivered for each surviving defender when a starving garrison calls for resupply. Defenders will use a comms console to make the call once the food inside their base has run out.\nSet to 0 to disable resupply calls. Only one drop can land on a map every 6 hours.\nRequires entrenched defender AI. -->
-  <BTG_Settings_ResupplyMealsPerDefenderDesc>Die Anzahl der Überlebensrationen, die für jeden überlebenden Verteidiger geliefert werden, wenn eine hungernde Garnison Nachschub anfordert. Die Verteidiger nutzen dafür eine Funkanlage, sobald die Nahrung in ihrer Basis aufgebraucht ist.\nAuf 0 setzen, um Nachschubrufe zu deaktivieren. Pro Karte kann nur alle 6 Stunden ein Abwurf landen.\nErfordert die verschanzte Verteidiger-KI.</BTG_Settings_ResupplyMealsPerDefenderDesc>
+  <!-- EN: The number of packaged survival meals delivered for each surviving defender when a starving garrison calls for resupply. Defenders will use a comms console to make the call once the food inside their base has run out.\n\nSet to 0 to disable resupply calls. Requires entrenched defender AI. -->
+  <BTG_Settings_ResupplyMealsPerDefenderDesc>Die Anzahl der Überlebensrationen, die für jeden überlebenden Verteidiger geliefert werden, wenn eine hungernde Garnison Nachschub anfordert. Die Verteidiger nutzen dafür eine Funkanlage, sobald die Nahrung in ihrer Basis aufgebraucht ist.\n\nAuf 0 setzen, um Nachschubrufe zu deaktivieren. Erfordert die verschanzte Verteidiger-KI.</BTG_Settings_ResupplyMealsPerDefenderDesc>
   <!-- EN: Call in reinforcements -->
   <BTG_Settings_ResupplyTriggersRaid>Verstärkung anfordern</BTG_Settings_ResupplyTriggersRaid>
   <!-- EN: When enabled, a successful resupply call will also bring a drop pod raid from the garrison's faction to hunt your colonists. The raiders will attack freely instead of holding the base, and will sometimes land right on top of your colonists in a smaller group. This will only happen while the faction is hostile. -->

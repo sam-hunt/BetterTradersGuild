@@ -50,16 +50,14 @@
   <BTG_Settings_BTGRecommended>(권장)</BTG_Settings_BTGRecommended>
   <!-- EN: (default) -->
   <BTG_Settings_Default>(모드 기본값)</BTG_Settings_Default>
-  <!-- EN: How often orbital traders rotate at Traders Guild settlements. -->
-  <BTG_Settings_TraderRotationDesc1>교역 조합 정착지에서 궤도 상인이 교체되는 주기입니다.</BTG_Settings_TraderRotationDesc1>
-  <!-- EN: Lower values will give more variety, but less time to reach distant settlements. -->
-  <BTG_Settings_TraderRotationDesc2>값이 낮을수록 상인이 다양해지지만, 먼 정착지까지 갈 시간이 줄어듭니다.</BTG_Settings_TraderRotationDesc2>
+  <!-- EN: How often orbital traders rotate at Traders Guild settlements. Lower values will give more variety, but less time to reach distant settlements. -->
+  <BTG_Settings_TraderRotationDesc>교역 조합 정착지에서 궤도 상인이 교체되는 주기입니다. 값이 낮을수록 상인이 다양해지지만, 먼 정착지까지 갈 시간이 줄어듭니다.</BTG_Settings_TraderRotationDesc>
 
   <!-- ========== MOD SETTINGS: CUSTOM LAYOUTS ========== -->
   <!-- EN: Use custom settlement map generator -->
   <BTG_Settings_UseCustomLayouts>전용 정착지 지도 생성기 사용</BTG_Settings_UseCustomLayouts>
-  <!-- EN: When enabled, Traders Guild settlements will generate with furnished, lived-in interiors. When disabled, they will use the vanilla layouts, or allow other mods' map generation to run.\nThe smuggler's den always uses its own map generator. -->
-  <BTG_Settings_UseCustomLayoutsDesc>활성화하면 교역 조합 정착지가 가구가 갖춰진, 사람 사는 느낌의 내부로 생성됩니다. 비활성화하면 기본 배치를 사용하거나, 다른 모드의 지도 생성이 실행되도록 둡니다.\n밀수업자 소굴은 항상 자체 지도 생성기를 사용합니다.</BTG_Settings_UseCustomLayoutsDesc>
+  <!-- EN: When enabled, Traders Guild settlements will generate with furnished, lived-in interiors. When disabled, they will use the vanilla layouts, or allow other mods' map generation to run. -->
+  <BTG_Settings_UseCustomLayoutsDesc>활성화하면 교역 조합 정착지가 가구가 갖춰진, 사람 사는 느낌의 내부로 생성됩니다. 비활성화하면 기본 배치를 사용하거나, 다른 모드의 지도 생성이 실행되도록 둡니다.</BTG_Settings_UseCustomLayoutsDesc>
   <!-- EN: Vanilla Gravship Expanded - Chapter 2 is active: its Traders Guild station is generated instead, with some of this mod's additions layered on top. -->
   <BTG_Settings_UseCustomLayoutsVGE2Note>Vanilla Gravship Expanded - Chapter 2가 활성화되어 있습니다. 대신 해당 모드의 교역 조합 정거장이 생성되며, 이 모드가 추가하는 일부 요소가 그 위에 겹쳐 적용됩니다.</BTG_Settings_UseCustomLayoutsVGE2Note>
   <!-- EN: Vanilla Gravship Expanded - Chapter 2 is active: the settings below currently only affect the smuggler's den. Its Traders Guild stations keep vanilla garrisons and defeat rules for now. -->
@@ -68,18 +66,18 @@
   <!-- ========== MOD SETTINGS: CARGO VAULT ========== -->
   <!-- EN: Enable cargo vault access -->
   <BTG_Settings_EnableCargoVault>화물 금고 접근 허용</BTG_Settings_EnableCargoVault>
-  <!-- EN: When enabled, each settlement's cargo vault hatch can be hacked to access trade inventory.\nWhen disabled, cargo vaults spawn sealed and inaccessible.\nOnly affects newly generated settlements, and requires the custom settlement map generator.\nThe smuggler's den vault is controlled by its quest reward instead of this setting. -->
-  <BTG_Settings_EnableCargoVaultDesc>활성화하면 각 정착지의 화물 금고 해치를 해킹하여 교역 물품에 접근할 수 있습니다.\n비활성화하면 화물 금고가 밀폐된 채로 생성되어 접근할 수 없습니다.\n새로 생성되는 정착지에만 적용되며, 전용 정착지 지도 생성기가 필요합니다.\n밀수업자 소굴의 화물 금고는 이 설정이 아니라 임무 보상에 따라 결정됩니다.</BTG_Settings_EnableCargoVaultDesc>
+  <!-- EN: When enabled, each settlement's cargo vault hatch can be hacked to access trade inventory. When disabled, cargo vaults spawn sealed and inaccessible. Only affects newly generated settlements, and requires the custom settlement map generator. -->
+  <BTG_Settings_EnableCargoVaultDesc>활성화하면 각 정착지의 화물 금고 해치를 해킹하여 교역 물품에 접근할 수 있습니다. 비활성화하면 화물 금고가 밀폐된 채로 생성되어 접근할 수 없습니다. 새로 생성되는 정착지에만 적용되며, 전용 정착지 지도 생성기가 필요합니다.</BTG_Settings_EnableCargoVaultDesc>
   <!-- EN: Cargo vault stack limit: {0} -->
   <BTG_Settings_CargoVaultMaxStacks>화물 금고 물품 더미 한도: {0}</BTG_Settings_CargoVaultMaxStacks>
-  <!-- EN: The maximum number of item stacks a cargo vault will contain when it is hacked open. The rest will stay in the settlement's trade inventory.\nLower this if a modded trader's vault slows or crashes the game. Slide fully right for no limit. -->
-  <BTG_Settings_CargoVaultMaxStacksDesc>화물 금고를 해킹하여 열었을 때 안에 들어 있는 물품 더미의 최대 개수입니다. 나머지는 정착지의 교역 물품으로 남습니다.\n모드 상인의 금고 때문에 게임이 느려지거나 강제 종료된다면 이 값을 낮추세요. 슬라이더를 맨 오른쪽으로 옮기면 제한이 없어집니다.</BTG_Settings_CargoVaultMaxStacksDesc>
+  <!-- EN: The maximum number of item stacks a cargo vault will contain when it is hacked open. The rest will stay in the settlement's trade inventory.\n\nLower this if a modded trader's vault slows or crashes the game. Slide fully right for no limit. -->
+  <BTG_Settings_CargoVaultMaxStacksDesc>화물 금고를 해킹하여 열었을 때 안에 들어 있는 물품 더미의 최대 개수입니다. 나머지는 정착지의 교역 물품으로 남습니다.\n\n모드 상인의 금고 때문에 게임이 느려지거나 강제 종료된다면 이 값을 낮추세요. 슬라이더를 맨 오른쪽으로 옮기면 제한이 없어집니다.</BTG_Settings_CargoVaultMaxStacksDesc>
   <!-- EN: Cargo vault wealth limit: {0} -->
   <BTG_Settings_CargoVaultMaxWealth>화물 금고 자산 한도: {0}</BTG_Settings_CargoVaultMaxWealth>
   <!-- EN: {0} silver -->
   <BTG_Settings_CargoVaultMaxWealthValue>은 {0}</BTG_Settings_CargoVaultMaxWealthValue>
-  <!-- EN: The maximum market value of the items a cargo vault will contain when it is hacked open. The rest will stay in the settlement's trade inventory.\nSlide fully right for no limit. -->
-  <BTG_Settings_CargoVaultMaxWealthDesc>화물 금고를 해킹하여 열었을 때 안에 들어 있는 물품의 최대 시장 가치입니다. 나머지는 정착지의 교역 물품으로 남습니다.\n슬라이더를 맨 오른쪽으로 옮기면 제한이 없어집니다.</BTG_Settings_CargoVaultMaxWealthDesc>
+  <!-- EN: The maximum market value of the items a cargo vault will contain when it is hacked open. The rest will stay in the settlement's trade inventory. Slide fully right for no limit. -->
+  <BTG_Settings_CargoVaultMaxWealthDesc>화물 금고를 해킹하여 열었을 때 안에 들어 있는 물품의 최대 시장 가치입니다. 나머지는 정착지의 교역 물품으로 남습니다. 슬라이더를 맨 오른쪽으로 옮기면 제한이 없어집니다.</BTG_Settings_CargoVaultMaxWealthDesc>
   <!-- EN: Unlimited -->
   <BTG_Settings_Unlimited>제한 없음</BTG_Settings_Unlimited>
 
@@ -92,24 +90,24 @@
   <!-- ========== MOD SETTINGS: DEFENDER GEAR ========== -->
   <!-- EN: Spacer-tech defenders (requires restart) -->
   <BTG_Settings_SpacerTierDefenders>우주시대 기술 방어군 (재시작 필요)</BTG_Settings_SpacerTierDefenders>
-  <!-- EN: When enabled, Traders Guild defenders will carry spacer-tech weapons, armor and implants of better quality, and garrisons will include more elite fighters. When disabled, they will use vanilla equipment and the vanilla garrison mix.\nCitizens and children will have vacuum protection either way. -->
-  <BTG_Settings_SpacerTierDefendersDesc>활성화하면 교역 조합 방어군이 더 좋은 품질의 우주시대 기술 무기, 방어구, 임플란트를 지니고, 수비대에 정예 전투원이 더 많이 포함됩니다. 비활성화하면 기본 장비와 기본 수비대 편성을 사용합니다.\n시민과 어린이는 어느 쪽이든 진공 보호 장비를 갖춥니다.</BTG_Settings_SpacerTierDefendersDesc>
+  <!-- EN: When enabled, Traders Guild defenders will carry spacer-tech weapons, armor and implants of better quality, and garrisons will include more elite fighters. When disabled, they will use vanilla equipment and the vanilla garrison mix. -->
+  <BTG_Settings_SpacerTierDefendersDesc>활성화하면 교역 조합 방어군이 더 좋은 품질의 우주시대 기술 무기, 방어구, 임플란트를 지니고, 수비대에 정예 전투원이 더 많이 포함됩니다. 비활성화하면 기본 장비와 기본 수비대 편성을 사용합니다.</BTG_Settings_SpacerTierDefendersDesc>
 
   <!-- ========== MOD SETTINGS: DEFENDER AI ========== -->
   <!-- EN: Entrenched defender AI -->
   <BTG_Settings_EntrenchedDefenders>농성형 방어군 AI</BTG_Settings_EntrenchedDefenders>
   <!-- EN: When enabled, defenders will stay inside their base to eat and rest, and will never assault or chase intruders into vacuum. When disabled, they will defend the base and then assault, as in vanilla.\nSettlement garrisons need the custom settlement map generator for this. The smuggler's den garrison does not.\nThis is decided when a map is generated, so it will only affect maps you enter afterwards. -->
-  <BTG_Settings_EntrenchedDefendersDesc>활성화하면 방어군이 기지 안에서 식사하고 휴식하며, 침입자를 쫓아 진공으로 나가 돌격하는 일이 없습니다. 비활성화하면 기본 게임처럼 기지를 지킨 뒤 돌격합니다.\n정착지 수비대에 적용하려면 전용 정착지 지도 생성기가 필요하며, 밀수업자 소굴 수비대는 필요하지 않습니다.\n지도가 생성될 때 결정되므로, 이후에 진입하는 지도에만 적용됩니다.</BTG_Settings_EntrenchedDefendersDesc>
+  <BTG_Settings_EntrenchedDefendersDesc>활성화하면 방어군이 기지 안에서 식사하고 휴식하며, 침입자를 쫓아 진공으로 나가 돌격하는 일이 없습니다. 비활성화하면 기본 게임처럼 기지를 지킨 뒤 돌격합니다.\n\n정착지 수비대에 적용하려면 전용 정착지 지도 생성기가 필요하며, 밀수업자 소굴 수비대는 필요하지 않습니다. 지도가 생성될 때 결정되므로, 이후에 진입하는 지도에만 적용됩니다.</BTG_Settings_EntrenchedDefendersDesc>
 
   <!-- ========== MOD SETTINGS: DEFENDER THREAT POINTS ========== -->
   <!-- EN: Scale defenders to colony threat level -->
   <BTG_Settings_ScaleDefenders>내 정착지 위협 수준에 맞춰 방어군 조정</BTG_Settings_ScaleDefenders>
-  <!-- EN: When enabled, a settlement's starting garrison will grow with your colony's wealth and the difficulty, like raids do. It will never be weaker than the vanilla garrison. When disabled, every settlement will have a similar garrison no matter how far you have progressed.\nThe smuggler's den garrison is sized by its quest instead. -->
-  <BTG_Settings_ScaleDefendersDesc>활성화하면 정착지의 초기 수비대가 습격처럼 내 정착지의 자산과 난이도에 따라 커집니다. 기본 수비대보다 약해지는 일은 없습니다. 비활성화하면 진행 상황과 관계없이 모든 정착지에 비슷한 규모의 수비대가 배치됩니다.\n밀수업자 소굴 수비대의 규모는 대신 해당 임무에 따라 정해집니다.</BTG_Settings_ScaleDefendersDesc>
+  <!-- EN: When enabled, a settlement's starting garrison will grow with your colony's wealth and the difficulty, like raids do. It will never be weaker than the vanilla garrison. When disabled, every settlement will have a similar garrison no matter how far you have progressed. -->
+  <BTG_Settings_ScaleDefendersDesc>활성화하면 정착지의 초기 수비대가 습격처럼 내 정착지의 자산과 난이도에 따라 커집니다. 기본 수비대보다 약해지는 일은 없습니다. 비활성화하면 진행 상황과 관계없이 모든 정착지에 비슷한 규모의 수비대가 배치됩니다.</BTG_Settings_ScaleDefendersDesc>
   <!-- EN: Defender strength multiplier: {0}x -->
   <BTG_Settings_ThreatMultiplier>방어군 전력 배율: {0}배</BTG_Settings_ThreatMultiplier>
-  <!-- EN: Higher values will give settlements more and stronger defenders when you first enter them.\nThe smuggler's den garrison is sized by its quest instead. -->
-  <BTG_Settings_ThreatMultiplierDesc>값이 높을수록 처음 진입하는 정착지의 방어군이 더 많아지고 강해집니다.\n밀수업자 소굴 수비대의 규모는 대신 해당 임무에 따라 정해집니다.</BTG_Settings_ThreatMultiplierDesc>
+  <!-- EN: Higher values will give settlements more and stronger defenders when you first enter them. -->
+  <BTG_Settings_ThreatMultiplierDesc>값이 높을수록 처음 진입하는 정착지의 방어군이 더 많아지고 강해집니다.</BTG_Settings_ThreatMultiplierDesc>
 
   <!-- ========== MOD SETTINGS: GARRISON DEFEAT ========== -->
   <!-- 수비대 is the mod-decided word for a garrison force (vanilla ko AncientGarrison is 주둔지, a place). -->
@@ -118,24 +116,24 @@
   <!-- {0} = percentage -->
   <!-- EN: Garrison defeat threshold: {0}% -->
   <BTG_Settings_SecurityDefeatThreshold>수비대 패배 기준: {0}%</BTG_Settings_SecurityDefeatThreshold>
-  <!-- EN: The share of the original defenders that must be downed before the faction gives up a settlement or the smuggler's den.\nGuards and patrolling sentry drones count. Turrets and worker mechs do not.\nAt 100% they will fight to the last defender. -->
-  <BTG_Settings_SecurityDefeatThresholdDesc>세력이 정착지나 밀수업자 소굴을 포기하기 전에 쓰러져야 하는 초기 방어군의 비율입니다.\n경비병과 순찰 중인 센트리 드론은 포함되지만, 포탑과 작업용 메카노이드는 포함되지 않습니다.\n100%면 마지막 한 명까지 싸웁니다.</BTG_Settings_SecurityDefeatThresholdDesc>
+  <!-- EN: The share of the original defenders that must be downed before the faction gives up a settlement or the smuggler's den. Guards and patrolling sentry drones count. Turrets and worker mechs do not. -->
+  <BTG_Settings_SecurityDefeatThresholdDesc>세력이 정착지나 밀수업자 소굴을 포기하기 전에 쓰러져야 하는 초기 방어군의 비율입니다. 경비병과 순찰 중인 센트리 드론은 포함되지만, 포탑과 작업용 메카노이드는 포함되지 않습니다.</BTG_Settings_SecurityDefeatThresholdDesc>
 
   <!-- ========== MOD SETTINGS: LIFE SUPPORT ========== -->
   <!-- EN: Life support unit power output: {0}W -->
   <BTG_Settings_LifeSupportPower>생명 유지 장치 전력 출력: {0}W</BTG_Settings_LifeSupportPower>
-  <!-- EN: The power produced by each life support unit.\nThis changes every life support unit, so it will affect all orbital platforms, not only Traders Guild settlements. -->
-  <BTG_Settings_LifeSupportDesc>생명 유지 장치 한 대가 생산하는 전력입니다.\n모든 생명 유지 장치가 바뀌므로, 교역 조합 정착지뿐 아니라 모든 궤도 플랫폼에 영향을 줍니다.</BTG_Settings_LifeSupportDesc>
+  <!-- EN: The power produced by each life support unit. This changes every life support unit, so it will affect all orbital platforms, not only Traders Guild settlements. -->
+  <BTG_Settings_LifeSupportDesc>생명 유지 장치 한 대가 생산하는 전력입니다. 모든 생명 유지 장치가 바뀌므로, 교역 조합 정착지뿐 아니라 모든 궤도 플랫폼에 영향을 줍니다.</BTG_Settings_LifeSupportDesc>
 
   <!-- ========== MOD SETTINGS: QUEST WEIGHTS ========== -->
   <!-- EN: Trade request quest weight: {0} -->
   <BTG_Settings_TradeRequestQuestWeight>거래 요청 임무 가중치: {0}</BTG_Settings_TradeRequestQuestWeight>
-  <!-- EN: How often the storyteller offers the guild's shuttle trade request quest, weighed against every other quest it could pick.\nSet to 0 to stop the quest being offered at all. -->
-  <BTG_Settings_TradeRequestQuestWeightDesc>이야기꾼이 고를 수 있는 다른 모든 임무와 견주어, 조합의 왕복선 거래 요청 임무를 얼마나 자주 제시하는지를 나타냅니다.\n0으로 설정하면 이 임무가 전혀 제시되지 않습니다.</BTG_Settings_TradeRequestQuestWeightDesc>
+  <!-- EN: How often the storyteller offers the guild's shuttle trade request quest, weighed against every other quest it could pick. Set to 0 to stop the quest being offered at all. -->
+  <BTG_Settings_TradeRequestQuestWeightDesc>이야기꾼이 고를 수 있는 다른 모든 임무와 견주어, 조합의 왕복선 거래 요청 임무를 얼마나 자주 제시하는지를 나타냅니다. 0으로 설정하면 이 임무가 전혀 제시되지 않습니다.</BTG_Settings_TradeRequestQuestWeightDesc>
   <!-- EN: Smuggler's den quest weight: {0} -->
   <BTG_Settings_SmugglersDenQuestWeight>밀수업자 소굴 임무 가중치: {0}</BTG_Settings_SmugglersDenQuestWeight>
-  <!-- EN: How often the storyteller offers the smuggler's den quest, weighed against every other quest it could pick.\nSet to 0 to stop the quest being offered at all. -->
-  <BTG_Settings_SmugglersDenQuestWeightDesc>이야기꾼이 고를 수 있는 다른 모든 임무와 견주어, 밀수업자 소굴 임무를 얼마나 자주 제시하는지를 나타냅니다.\n0으로 설정하면 이 임무가 전혀 제시되지 않습니다.</BTG_Settings_SmugglersDenQuestWeightDesc>
+  <!-- EN: How often the storyteller offers the smuggler's den quest, weighed against every other quest it could pick. Set to 0 to stop the quest being offered at all. -->
+  <BTG_Settings_SmugglersDenQuestWeightDesc>이야기꾼이 고를 수 있는 다른 모든 임무와 견주어, 밀수업자 소굴 임무를 얼마나 자주 제시하는지를 나타냅니다. 0으로 설정하면 이 임무가 전혀 제시되지 않습니다.</BTG_Settings_SmugglersDenQuestWeightDesc>
 
   <!-- ========== MOD SETTINGS: MOD NAME ========== -->
   <!-- EN: Better Traders Guild -->
@@ -148,8 +146,8 @@
   <!-- ========== MOD SETTINGS: DEFENDER RESUPPLY ========== -->
   <!-- EN: Resupply meals per defender: {0} -->
   <BTG_Settings_ResupplyMealsPerDefender>방어군 1명당 보급 식량: {0}</BTG_Settings_ResupplyMealsPerDefender>
-  <!-- EN: The number of packaged survival meals delivered for each surviving defender when a starving garrison calls for resupply. Defenders will use a comms console to make the call once the food inside their base has run out.\nSet to 0 to disable resupply calls. Only one drop can land on a map every 6 hours.\nRequires entrenched defender AI. -->
-  <BTG_Settings_ResupplyMealsPerDefenderDesc>굶주린 수비대가 보급을 요청할 때 생존한 방어군 1명당 전달되는 보존 식량의 수입니다. 방어군은 기지 안의 식량이 떨어지면 통신기로 요청합니다.\n0으로 설정하면 보급 요청이 비활성화됩니다. 한 지도에는 6시간마다 한 번만 낙하할 수 있습니다.\n농성형 방어군 AI가 필요합니다.</BTG_Settings_ResupplyMealsPerDefenderDesc>
+  <!-- EN: The number of packaged survival meals delivered for each surviving defender when a starving garrison calls for resupply. Defenders will use a comms console to make the call once the food inside their base has run out.\n\nSet to 0 to disable resupply calls. Requires entrenched defender AI. -->
+  <BTG_Settings_ResupplyMealsPerDefenderDesc>굶주린 수비대가 보급을 요청할 때 생존한 방어군 1명당 전달되는 보존 식량의 수입니다. 방어군은 기지 안의 식량이 떨어지면 통신기로 요청합니다.\n\n0으로 설정하면 보급 요청이 비활성화됩니다. 농성형 방어군 AI가 필요합니다.</BTG_Settings_ResupplyMealsPerDefenderDesc>
   <!-- EN: Call in reinforcements -->
   <BTG_Settings_ResupplyTriggersRaid>증원군 요청</BTG_Settings_ResupplyTriggersRaid>
   <!-- EN: When enabled, a successful resupply call will also bring a drop pod raid from the garrison's faction to hunt your colonists. The raiders will attack freely instead of holding the base, and will sometimes land right on top of your colonists in a smaller group. This will only happen while the faction is hostile. -->

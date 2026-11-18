@@ -77,16 +77,14 @@
   <BTG_Settings_BTGRecommended>(推奨)</BTG_Settings_BTGRecommended>
   <!-- EN: (default) -->
   <BTG_Settings_Default>(デフォルト)</BTG_Settings_Default>
-  <!-- EN: How often orbital traders rotate at Traders Guild settlements. -->
-  <BTG_Settings_TraderRotationDesc1>商人ギルドの入植地で軌道上の商人が入れ替わる頻度です.</BTG_Settings_TraderRotationDesc1>
-  <!-- EN: Lower values will give more variety, but less time to reach distant settlements. -->
-  <BTG_Settings_TraderRotationDesc2>値を小さくすると商人の種類は増えますが,遠くの入植地へ向かう時間の余裕は少なくなります.</BTG_Settings_TraderRotationDesc2>
+  <!-- EN: How often orbital traders rotate at Traders Guild settlements. Lower values will give more variety, but less time to reach distant settlements. -->
+  <BTG_Settings_TraderRotationDesc>商人ギルドの入植地で軌道上の商人が入れ替わる頻度です.値を小さくすると商人の種類は増えますが,遠くの入植地へ向かう時間の余裕は少なくなります.</BTG_Settings_TraderRotationDesc>
 
   <!-- ========== MOD SETTINGS: CUSTOM LAYOUTS ========== -->
   <!-- EN: Use custom settlement map generator -->
   <BTG_Settings_UseCustomLayouts>専用の入植地マップ生成を使用する</BTG_Settings_UseCustomLayouts>
-  <!-- EN: When enabled, Traders Guild settlements will generate with furnished, lived-in interiors. When disabled, they will use the vanilla layouts, or allow other mods' map generation to run.\nThe smuggler's den always uses its own map generator. -->
-  <BTG_Settings_UseCustomLayoutsDesc>有効にすると,商人ギルドの入植地は家具が置かれた,生活感のある内装で生成されます.無効にすると,バニラの配置が使われるか,他のMODのマップ生成が実行されます.\n密輸業者の巣窟は,常に専用のマップ生成を使用します.</BTG_Settings_UseCustomLayoutsDesc>
+  <!-- EN: When enabled, Traders Guild settlements will generate with furnished, lived-in interiors. When disabled, they will use the vanilla layouts, or allow other mods' map generation to run. -->
+  <BTG_Settings_UseCustomLayoutsDesc>有効にすると,商人ギルドの入植地は家具が置かれた,生活感のある内装で生成されます.無効にすると,バニラの配置が使われるか,他のMODのマップ生成が実行されます.</BTG_Settings_UseCustomLayoutsDesc>
 
   <!-- Yellow notes shown only while Vanilla Gravship Expanded - Chapter 2's Traders Guild station is active -->
   <!-- EN: Vanilla Gravship Expanded - Chapter 2 is active: its Traders Guild station is generated instead, with some of this mod's additions layered on top. -->
@@ -97,18 +95,18 @@
   <!-- ========== MOD SETTINGS: CARGO VAULT ========== -->
   <!-- EN: Enable cargo vault access -->
   <BTG_Settings_EnableCargoVault>貨物保管庫への進入を有効にする</BTG_Settings_EnableCargoVault>
-  <!-- EN: When enabled, each settlement's cargo vault hatch can be hacked to access trade inventory.\nWhen disabled, cargo vaults spawn sealed and inaccessible.\nOnly affects newly generated settlements, and requires the custom settlement map generator.\nThe smuggler's den vault is controlled by its quest reward instead of this setting. -->
-  <BTG_Settings_EnableCargoVaultDesc>有効にすると,各入植地の貨物保管庫のハッチをハッキングして,交易品の在庫にアクセスできます.\n無効にすると,貨物保管庫は封鎖された状態で生成され,進入できません.\n新しく生成される入植地にのみ影響し,専用の入植地マップ生成が必要です.\n密輸業者の巣窟の保管庫は,この設定ではなくクエスト報酬によって制御されます.</BTG_Settings_EnableCargoVaultDesc>
+  <!-- EN: When enabled, each settlement's cargo vault hatch can be hacked to access trade inventory. When disabled, cargo vaults spawn sealed and inaccessible. Only affects newly generated settlements, and requires the custom settlement map generator. -->
+  <BTG_Settings_EnableCargoVaultDesc>有効にすると,各入植地の貨物保管庫のハッチをハッキングして,交易品の在庫にアクセスできます.無効にすると,貨物保管庫は封鎖された状態で生成され,進入できません.新しく生成される入植地にのみ影響し,専用の入植地マップ生成が必要です.</BTG_Settings_EnableCargoVaultDesc>
   <!-- EN: Cargo vault stack limit: {0} -->
   <BTG_Settings_CargoVaultMaxStacks>貨物保管庫のスタック上限: {0}</BTG_Settings_CargoVaultMaxStacks>
-  <!-- EN: The maximum number of item stacks a cargo vault will contain when it is hacked open. The rest will stay in the settlement's trade inventory.\nLower this if a modded trader's vault slows or crashes the game. Slide fully right for no limit. -->
-  <BTG_Settings_CargoVaultMaxStacksDesc>貨物保管庫をハッキングで開けた時に中に入るアイテムスタックの最大数です.残りは入植地の交易品の在庫に残ります.\nMODで追加された商人の保管庫でゲームが重くなったりクラッシュしたりする場合は,この値を小さくしてください.右端までスライドすると上限がなくなります.</BTG_Settings_CargoVaultMaxStacksDesc>
+  <!-- EN: The maximum number of item stacks a cargo vault will contain when it is hacked open. The rest will stay in the settlement's trade inventory.\n\nLower this if a modded trader's vault slows or crashes the game. Slide fully right for no limit. -->
+  <BTG_Settings_CargoVaultMaxStacksDesc>貨物保管庫をハッキングで開けた時に中に入るアイテムスタックの最大数です.残りは入植地の交易品の在庫に残ります.\n\nMODで追加された商人の保管庫でゲームが重くなったりクラッシュしたりする場合は,この値を小さくしてください.右端までスライドすると上限がなくなります.</BTG_Settings_CargoVaultMaxStacksDesc>
   <!-- EN: Cargo vault wealth limit: {0} -->
   <BTG_Settings_CargoVaultMaxWealth>貨物保管庫の資産上限: {0}</BTG_Settings_CargoVaultMaxWealth>
   <!-- EN: {0} silver -->
   <BTG_Settings_CargoVaultMaxWealthValue>{0}シルバー</BTG_Settings_CargoVaultMaxWealthValue>
-  <!-- EN: The maximum market value of the items a cargo vault will contain when it is hacked open. The rest will stay in the settlement's trade inventory.\nSlide fully right for no limit. -->
-  <BTG_Settings_CargoVaultMaxWealthDesc>貨物保管庫をハッキングで開けた時に中に入るアイテムの標準小売価格の最大値です.残りは入植地の交易品の在庫に残ります.\n右端までスライドすると上限がなくなります.</BTG_Settings_CargoVaultMaxWealthDesc>
+  <!-- EN: The maximum market value of the items a cargo vault will contain when it is hacked open. The rest will stay in the settlement's trade inventory. Slide fully right for no limit. -->
+  <BTG_Settings_CargoVaultMaxWealthDesc>貨物保管庫をハッキングで開けた時に中に入るアイテムの標準小売価格の最大値です.残りは入植地の交易品の在庫に残ります.右端までスライドすると上限がなくなります.</BTG_Settings_CargoVaultMaxWealthDesc>
   <!-- EN: Unlimited -->
   <BTG_Settings_Unlimited>無制限</BTG_Settings_Unlimited>
 
@@ -123,24 +121,24 @@
        matches Core's own Mercenary_Elite / Odyssey's Salvager_Elite PawnKindDef labels. -->
   <!-- EN: Spacer-tech defenders (requires restart) -->
   <BTG_Settings_SpacerTierDefenders>宇宙技術の防衛部隊 (再起動が必要)</BTG_Settings_SpacerTierDefenders>
-  <!-- EN: When enabled, Traders Guild defenders will carry spacer-tech weapons, armor and implants of better quality, and garrisons will include more elite fighters. When disabled, they will use vanilla equipment and the vanilla garrison mix.\nCitizens and children will have vacuum protection either way. -->
-  <BTG_Settings_SpacerTierDefendersDesc>有効にすると,商人ギルドの防衛部隊は宇宙技術の高品質な武器,防具,インプラントを身につけ,守備隊にはエリートの戦闘員が増えます.無効にすると,バニラの装備と守備隊構成になります.\n市民と子供の真空対策は,どちらの設定でも維持されます.</BTG_Settings_SpacerTierDefendersDesc>
+  <!-- EN: When enabled, Traders Guild defenders will carry spacer-tech weapons, armor and implants of better quality, and garrisons will include more elite fighters. When disabled, they will use vanilla equipment and the vanilla garrison mix. -->
+  <BTG_Settings_SpacerTierDefendersDesc>有効にすると,商人ギルドの防衛部隊は宇宙技術の高品質な武器,防具,インプラントを身につけ,守備隊にはエリートの戦闘員が増えます.無効にすると,バニラの装備と守備隊構成になります.</BTG_Settings_SpacerTierDefendersDesc>
 
   <!-- ========== MOD SETTINGS: DEFENDER AI ========== -->
   <!-- EN: Entrenched defender AI -->
   <BTG_Settings_EntrenchedDefenders>籠城型の防衛AI</BTG_Settings_EntrenchedDefenders>
   <!-- EN: When enabled, defenders will stay inside their base to eat and rest, and will never assault or chase intruders into vacuum. When disabled, they will defend the base and then assault, as in vanilla.\nSettlement garrisons need the custom settlement map generator for this. The smuggler's den garrison does not.\nThis is decided when a map is generated, so it will only affect maps you enter afterwards. -->
-  <BTG_Settings_EntrenchedDefendersDesc>有効にすると,防衛部隊は基地の中で食事と休息をとり,真空へ突撃したり侵入者を追跡したりすることは決してありません.無効にすると,バニラと同じように,基地を守ったあとで突撃します.\n入植地の防衛部隊にこの設定を適用するには,専用の入植地マップ生成が必要です.密輸業者の巣窟の防衛部隊には必要ありません.\nマップが生成される時に決まるため,設定を変えたあとに入ったマップにのみ影響します.</BTG_Settings_EntrenchedDefendersDesc>
+  <BTG_Settings_EntrenchedDefendersDesc>有効にすると,防衛部隊は基地の中で食事と休息をとり,真空へ突撃したり侵入者を追跡したりすることは決してありません.無効にすると,バニラと同じように,基地を守ったあとで突撃します.\n\n入植地の防衛部隊にこの設定を適用するには,専用の入植地マップ生成が必要です.密輸業者の巣窟の防衛部隊には必要ありません.マップが生成される時に決まるため,設定を変えたあとに入ったマップにのみ影響します.</BTG_Settings_EntrenchedDefendersDesc>
 
   <!-- ========== MOD SETTINGS: DEFENDER THREAT POINTS ========== -->
   <!-- EN: Scale defenders to colony threat level -->
   <BTG_Settings_ScaleDefenders>防衛部隊をコロニーの脅威レベルに合わせる</BTG_Settings_ScaleDefenders>
-  <!-- EN: When enabled, a settlement's starting garrison will grow with your colony's wealth and the difficulty, like raids do. It will never be weaker than the vanilla garrison. When disabled, every settlement will have a similar garrison no matter how far you have progressed.\nThe smuggler's den garrison is sized by its quest instead. -->
-  <BTG_Settings_ScaleDefendersDesc>有効にすると,襲撃と同じように,入植地の初期の守備隊はコロニーの資産と難易度に応じて大きくなります.バニラの守備隊より弱くなることはありません.無効にすると,進行度にかかわらず,どの入植地もほぼ同じ規模の守備隊になります.\n密輸業者の巣窟の守備隊は,代わりにクエストによって規模が決まります.</BTG_Settings_ScaleDefendersDesc>
+  <!-- EN: When enabled, a settlement's starting garrison will grow with your colony's wealth and the difficulty, like raids do. It will never be weaker than the vanilla garrison. When disabled, every settlement will have a similar garrison no matter how far you have progressed. -->
+  <BTG_Settings_ScaleDefendersDesc>有効にすると,襲撃と同じように,入植地の初期の守備隊はコロニーの資産と難易度に応じて大きくなります.バニラの守備隊より弱くなることはありません.無効にすると,進行度にかかわらず,どの入植地もほぼ同じ規模の守備隊になります.</BTG_Settings_ScaleDefendersDesc>
   <!-- EN: Defender strength multiplier: {0}x -->
   <BTG_Settings_ThreatMultiplier>防衛部隊の戦力倍率: {0}x</BTG_Settings_ThreatMultiplier>
-  <!-- EN: Higher values will give settlements more and stronger defenders when you first enter them.\nThe smuggler's den garrison is sized by its quest instead. -->
-  <BTG_Settings_ThreatMultiplierDesc>値を大きくすると,初めて入った時の入植地の防衛部隊が多く,強くなります.\n密輸業者の巣窟の守備隊は,代わりにクエストによって規模が決まります.</BTG_Settings_ThreatMultiplierDesc>
+  <!-- EN: Higher values will give settlements more and stronger defenders when you first enter them. -->
+  <BTG_Settings_ThreatMultiplierDesc>値を大きくすると,初めて入った時の入植地の防衛部隊が多く,強くなります.</BTG_Settings_ThreatMultiplierDesc>
 
   <!-- ========== MOD SETTINGS: GARRISON DEFEAT ========== -->
   <!-- 守備隊 is the mod-decided word for a garrison force (vanilla ja AncientGarrison is 駐屯地, a place). -->
@@ -148,25 +146,25 @@
   <!-- {0} = percentage -->
   <!-- EN: Garrison defeat threshold: {0}% -->
   <BTG_Settings_SecurityDefeatThreshold>守備隊の敗退しきい値: {0}%</BTG_Settings_SecurityDefeatThreshold>
-  <!-- EN: The share of the original defenders that must be downed before the faction gives up a settlement or the smuggler's den.\nGuards and patrolling sentry drones count. Turrets and worker mechs do not.\nAt 100% they will fight to the last defender. -->
-  <BTG_Settings_SecurityDefeatThresholdDesc>派閥が入植地や密輸業者の巣窟を放棄するのは,最初の防衛部隊の何割がダウンしたときかを決めます.\n衛兵と巡回中のセントリードローンは数に入り,タレットと作業用メカは入りません.\n100%にすると,最後の一人まで戦います.</BTG_Settings_SecurityDefeatThresholdDesc>
+  <!-- EN: The share of the original defenders that must be downed before the faction gives up a settlement or the smuggler's den. Guards and patrolling sentry drones count. Turrets and worker mechs do not. -->
+  <BTG_Settings_SecurityDefeatThresholdDesc>派閥が入植地や密輸業者の巣窟を放棄するのは,最初の防衛部隊の何割がダウンしたときかを決めます.衛兵と巡回中のセントリードローンは数に入り,タレットと作業用メカは入りません.</BTG_Settings_SecurityDefeatThresholdDesc>
 
   <!-- ========== MOD SETTINGS: LIFE SUPPORT ========== -->
   <!-- "生命維持ユニット" is Odyssey ja's own LifeSupportUnit.label. -->
   <!-- EN: Life support unit power output: {0}W -->
   <BTG_Settings_LifeSupportPower>生命維持ユニットの電力出力: {0}W</BTG_Settings_LifeSupportPower>
-  <!-- EN: The power produced by each life support unit.\nThis changes every life support unit, so it will affect all orbital platforms, not only Traders Guild settlements. -->
-  <BTG_Settings_LifeSupportDesc>生命維持ユニット1基が生み出す電力です.\nすべての生命維持ユニットが変更されるため,商人ギルドの入植地だけでなく,すべての軌道プラットフォームに影響します.</BTG_Settings_LifeSupportDesc>
+  <!-- EN: The power produced by each life support unit. This changes every life support unit, so it will affect all orbital platforms, not only Traders Guild settlements. -->
+  <BTG_Settings_LifeSupportDesc>生命維持ユニット1基が生み出す電力です.すべての生命維持ユニットが変更されるため,商人ギルドの入植地だけでなく,すべての軌道プラットフォームに影響します.</BTG_Settings_LifeSupportDesc>
 
   <!-- ========== MOD SETTINGS: QUEST WEIGHTS ========== -->
   <!-- EN: Trade request quest weight: {0} -->
   <BTG_Settings_TradeRequestQuestWeight>取引依頼クエストの重み: {0}</BTG_Settings_TradeRequestQuestWeight>
-  <!-- EN: How often the storyteller offers the guild's shuttle trade request quest, weighed against every other quest it could pick.\nSet to 0 to stop the quest being offered at all. -->
-  <BTG_Settings_TradeRequestQuestWeightDesc>ストーリーテラーがギルドのシャトルによる取引依頼クエストを提示する頻度を,他のあらゆる候補クエストと比較してどれだけ重視するかを決めます.\n0に設定すると,このクエストは一切提示されなくなります.</BTG_Settings_TradeRequestQuestWeightDesc>
+  <!-- EN: How often the storyteller offers the guild's shuttle trade request quest, weighed against every other quest it could pick. Set to 0 to stop the quest being offered at all. -->
+  <BTG_Settings_TradeRequestQuestWeightDesc>ストーリーテラーがギルドのシャトルによる取引依頼クエストを提示する頻度を,他のあらゆる候補クエストと比較してどれだけ重視するかを決めます.0に設定すると,このクエストは一切提示されなくなります.</BTG_Settings_TradeRequestQuestWeightDesc>
   <!-- EN: Smuggler's den quest weight: {0} -->
   <BTG_Settings_SmugglersDenQuestWeight>密輸業者の巣窟クエストの重み: {0}</BTG_Settings_SmugglersDenQuestWeight>
-  <!-- EN: How often the storyteller offers the smuggler's den quest, weighed against every other quest it could pick.\nSet to 0 to stop the quest being offered at all. -->
-  <BTG_Settings_SmugglersDenQuestWeightDesc>ストーリーテラーが密輸業者の巣窟クエストを提示する頻度を,他のあらゆる候補クエストと比較してどれだけ重視するかを決めます.\n0に設定すると,このクエストは一切提示されなくなります.</BTG_Settings_SmugglersDenQuestWeightDesc>
+  <!-- EN: How often the storyteller offers the smuggler's den quest, weighed against every other quest it could pick. Set to 0 to stop the quest being offered at all. -->
+  <BTG_Settings_SmugglersDenQuestWeightDesc>ストーリーテラーが密輸業者の巣窟クエストを提示する頻度を,他のあらゆる候補クエストと比較してどれだけ重視するかを決めます.0に設定すると,このクエストは一切提示されなくなります.</BTG_Settings_SmugglersDenQuestWeightDesc>
 
   <!-- ========== MOD SETTINGS: MOD NAME ========== -->
   <!-- Deliberately left as the Latin brand name. -->
@@ -181,8 +179,8 @@
   <!-- "通信機" is Core ja's CommsConsole.label; "非常用食品" its MealSurvivalPack.label. -->
   <!-- EN: Resupply meals per defender: {0} -->
   <BTG_Settings_ResupplyMealsPerDefender>防衛部隊1人あたりの補給食料: {0}</BTG_Settings_ResupplyMealsPerDefender>
-  <!-- EN: The number of packaged survival meals delivered for each surviving defender when a starving garrison calls for resupply. Defenders will use a comms console to make the call once the food inside their base has run out.\nSet to 0 to disable resupply calls. Only one drop can land on a map every 6 hours.\nRequires entrenched defender AI. -->
-  <BTG_Settings_ResupplyMealsPerDefenderDesc>飢えた守備隊が補給を要請した時に,生き残っている防衛部隊1人につき届けられる非常用食品の数です.基地の中の食料が尽きると,防衛部隊は通信機を使って要請を出します.\n0に設定すると,補給の要請は行われなくなります.投下は1つのマップにつき6時間に1回までです.\n籠城型の防衛AIが必要です.</BTG_Settings_ResupplyMealsPerDefenderDesc>
+  <!-- EN: The number of packaged survival meals delivered for each surviving defender when a starving garrison calls for resupply. Defenders will use a comms console to make the call once the food inside their base has run out.\n\nSet to 0 to disable resupply calls. Requires entrenched defender AI. -->
+  <BTG_Settings_ResupplyMealsPerDefenderDesc>飢えた守備隊が補給を要請した時に,生き残っている防衛部隊1人につき届けられる非常用食品の数です.基地の中の食料が尽きると,防衛部隊は通信機を使って要請を出します.\n\n0に設定すると,補給の要請は行われなくなります.籠城型の防衛AIが必要です.</BTG_Settings_ResupplyMealsPerDefenderDesc>
   <!-- EN: Call in reinforcements -->
   <BTG_Settings_ResupplyTriggersRaid>増援を要請する</BTG_Settings_ResupplyTriggersRaid>
   <!-- EN: When enabled, a successful resupply call will also bring a drop pod raid from the garrison's faction to hunt your colonists. The raiders will attack freely instead of holding the base, and will sometimes land right on top of your colonists in a smaller group. This will only happen while the faction is hostile. -->
