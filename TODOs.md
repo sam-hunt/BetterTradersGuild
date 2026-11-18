@@ -6,7 +6,6 @@
 ## Feature work
 
 - Way more backstories?!
-- Investigate whether the smuggler's den _should_ send recurring raid reinforcements. Today it sends none: vanilla TimedDetectionRaids never starts on gravship-landed maps, so only storyteller threats and survivor resupply calls arrive. Resupply raids also fire post-defeat, since CanTriggerNow has no IsPostDefeatMap gate
 
 ### VGE2 Integration (working doc + tracker: Docs/VGE2_INTEGRATION.md)
 
