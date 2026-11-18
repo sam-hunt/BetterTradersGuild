@@ -44,16 +44,26 @@ namespace BetterTradersGuild.AI
         private const float OnTopOfYouChance = 0.15f;
 
         // True if calling in the reinforcement raid is currently possible: the setting is
-        // enabled, the map/faction resolve, and the faction is presently hostile to the
-        // player. Checks only the up-front guards - does not execute the incident - so a
-        // caller (e.g. the JobGiver deciding whether the call is worth making at all) can
-        // ask without side effects. TryTriggerReinforcementRaid reuses this for its own
-        // guards so the two can't drift apart.
+        // enabled, the map/faction resolve, the garrison is not yet defeated, and the
+        // faction is presently hostile to the player. Checks only the up-front guards - does
+        // not execute the incident - so a caller (e.g. the JobGiver deciding whether the
+        // call is worth making at all) can ask without side effects.
+        // TryTriggerReinforcementRaid reuses this for its own guards so the two can't
+        // drift apart.
         public static bool CanTriggerNow(Map map, Faction faction)
         {
             if (!BetterTradersGuildMod.Settings.resupplyTriggersRaid)
                 return false;
             if (map == null || faction == null)
+                return false;
+
+            // A defeated garrison never reinforces: the defeat letter promised the player
+            // safety, which is also why the post-defeat duties carry no resupply node.
+            // The duty tree alone leaves a gap, though: the defeat latches up to one lord
+            // check interval (60 ticks) before the abandon transition ends the garrison's
+            // jobs, and a defender finishing a console call inside that gap would still
+            // summon the raid.
+            if (TradersGuildHelper.IsPostDefeatMap(map))
                 return false;
 
             // Only the settlement's own, currently-hostile faction reinforces (see class

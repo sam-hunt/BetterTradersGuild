@@ -63,7 +63,8 @@ namespace BetterTradersGuild
 
         // When on, a successful resupply call also summons a drop-pod reinforcement raid of
         // the map faction's own troops (ResupplyRaidUtility). Default: true. Only fires while
-        // the map faction is hostile, so it never triggers on a peaceful visit.
+        // the map faction is hostile and its garrison undefeated, so it never triggers on a
+        // peaceful visit or after the defeat letter.
         public bool resupplyTriggersRaid = true;
 
         // Scale initial defender generation to the world's current threat points

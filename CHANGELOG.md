@@ -7,6 +7,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 <!-- Entries are short one-liners ready to paste as Steam Workshop change notes: what changed for the player, no rationale, no def names, no sub-bullets. -->
 
+## [Unreleased]
+
+### Fixed
+
+- A defeated garrison can no longer call in a reinforcement raid in the moment after its defeat.
+
 ## [1.3.4] - 2026-11-18
 
 ### Fixed
