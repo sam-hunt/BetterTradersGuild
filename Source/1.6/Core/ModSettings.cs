@@ -190,7 +190,11 @@ namespace BetterTradersGuild
             // constructors execute at the very start of LoadAllPlayData, which arms the
             // CallAll postfix that drives BTGStartup.Run in time to fire on the same load
             // (see Patches/StaticConstructorOnStartupUtility/StaticConstructorOnStartupUtilityCallAll.cs).
-            BetterTradersGuildMod.Harmony.PatchAll();
+            // The assembly is named through a type of ours: Harmony 3 obsoletes the
+            // parameterless PatchAll(), whose caller detection can fail after inlining or
+            // tail calls, and Assembly.GetExecutingAssembly() has returned Harmony's own
+            // assembly from a constructor another mod patched (HarmonyRimWorld #52).
+            BetterTradersGuildMod.Harmony.PatchAll(typeof(BetterTradersGuildMod_ModClass).Assembly);
 
             this.settings = GetSettings<BetterTradersGuildSettings>();
             this.previousRotationInterval = settings.traderRotationIntervalDays;
