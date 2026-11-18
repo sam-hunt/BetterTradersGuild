@@ -62,10 +62,16 @@ namespace BetterTradersGuild.Patches.MapGenerationPatches
 
             foreach (var instruction in instructions)
             {
+                // Retargeted in place, never swapped for a new instruction: the original
+                // keeps its labels and exception blocks. A fresh instruction would drop
+                // them, and Harmony 3 rejects a patch that jumps to a label no instruction
+                // carries (nothing branches to this call on 1.7.5013, so this is a guard).
                 if (instruction.Calls(original))
-                    yield return new CodeInstruction(OpCodes.Call, replacement);
-                else
-                    yield return instruction;
+                {
+                    instruction.opcode = OpCodes.Call;
+                    instruction.operand = replacement;
+                }
+                yield return instruction;
             }
         }
     }
