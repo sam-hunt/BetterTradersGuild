@@ -39,6 +39,7 @@ namespace BetterTradersGuild
             // values until these overwrite them again.
             BetterTradersGuildMod.ApplyLifeSupportUnitPowerSetting();
             BetterTradersGuildMod.ApplyQuestWeightSettings();
+            BetterTradersGuildMod.ApplySettlementMapSizeSetting();
 
             // Drop every lazily built cache of def instances so the next use rebuilds from
             // the current DefDatabase instead of serving dead defs from the previous load.

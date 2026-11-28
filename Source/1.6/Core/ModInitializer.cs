@@ -44,6 +44,64 @@ namespace BetterTradersGuild
                 tradeDef.rootSelectionWeight = Settings.tradeRequestQuestWeight;
         }
 
+        // Side length the larger-settlement-maps setting raises orbital settlement maps
+        // to. Matches BTG_SmugglersDenSite (see the sizing note in its def file), what
+        // Vanilla Gravship Expanded - Chapter 2 sets on this same def, and vanilla's
+        // asteroid maps.
+        public const int LargeSettlementMapSize = 250;
+
+        // The SpaceSettlement def instance last sized, and the overrideMapSize it had
+        // after XML patching. Kept so the setting can be switched off again without a
+        // restart, and re-captured whenever the def instance changes (a play-data
+        // reload replaces every def).
+        private static WorldObjectDef sizedSettlementDef;
+        private static IntVec3? shippedSettlementMapSize;
+
+        // True when the settlement map is at least LargeSettlementMapSize before BTG
+        // touches it (Vanilla Gravship Expanded - Chapter 2 patches it to 250), so the
+        // setting has nothing to do. Read by the settings page.
+        public static bool SettlementMapAlreadyLarge =>
+            shippedSettlementMapSize.HasValue
+            && shippedSettlementMapSize.Value.x >= LargeSettlementMapSize
+            && shippedSettlementMapSize.Value.z >= LargeSettlementMapSize;
+
+        // Raises vanilla SpaceSettlement's overrideMapSize (200) to LargeSettlementMapSize
+        // while the setting is on, and puts the patched-XML value back while it is off.
+        // The platform is a fixed 70-80 cells square whatever the map size, so the extra
+        // cells are all landing room around it. Only ever raises, per axis, so another
+        // mod's larger map is never shrunk. A def write rather than an XML patch so it
+        // applies live and cannot collide with VGE2's PatchOperationReplace on the same
+        // node. The field is read at one place, GravshipUtility.ArriveNewMap (same on
+        // 1.6.4871 and 1.7.5021): caravan and pod attacks on a settlement pass the
+        // world's map size instead, so this only changes gravship arrivals, and only
+        // for maps not generated yet. The def is shared by every orbital settlement,
+        // not only Traders Guild ones (in vanilla nobody else has any).
+        public static void ApplySettlementMapSizeSetting()
+        {
+            WorldObjectDef def = DefRefs.WorldObjects.SpaceSettlement;
+            if (def == null) return;
+
+            if (!ReferenceEquals(def, sizedSettlementDef))
+            {
+                sizedSettlementDef = def;
+                shippedSettlementMapSize = def.overrideMapSize;
+            }
+
+            // No override at all means another mod removed it and the map follows the
+            // world's map size: leave that alone.
+            if (!Settings.largerSettlementMaps || !shippedSettlementMapSize.HasValue)
+            {
+                def.overrideMapSize = shippedSettlementMapSize;
+                return;
+            }
+
+            IntVec3 shipped = shippedSettlementMapSize.Value;
+            def.overrideMapSize = new IntVec3(
+                System.Math.Max(shipped.x, LargeSettlementMapSize),
+                shipped.y,
+                System.Math.Max(shipped.z, LargeSettlementMapSize));
+        }
+
         // Applies the configured power output to LifeSupportUnit ThingDef
         // Vanilla LifeSupportUnits output 3200W, but are isolated in small rooms.
         // BTG connects settlement buildings in a map-wide power grid, so this

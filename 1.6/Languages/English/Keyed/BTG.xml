@@ -57,9 +57,12 @@
   <!-- ========== MOD SETTINGS: CUSTOM LAYOUTS ========== -->
   <BTG_Settings_UseCustomLayouts>Use custom settlement map generator</BTG_Settings_UseCustomLayouts>
   <BTG_Settings_UseCustomLayoutsDesc>When enabled, Traders Guild settlements will generate with furnished, lived-in interiors. When disabled, they will use the vanilla layouts, or allow other mods' map generation to run.</BTG_Settings_UseCustomLayoutsDesc>
+  <BTG_Settings_LargerSettlementMaps>Larger settlement maps</BTG_Settings_LargerSettlementMaps>
+  <BTG_Settings_LargerSettlementMapsDesc>When enabled, orbital settlements will generate on a larger map, with room to land a big gravship beside the platform. When disabled, they will use the vanilla map size.</BTG_Settings_LargerSettlementMapsDesc>
 
   <!-- Yellow notes shown only while Vanilla Gravship Expanded - Chapter 2's Traders Guild station is active -->
   <BTG_Settings_UseCustomLayoutsVGE2Note>Vanilla Gravship Expanded - Chapter 2 is active: its Traders Guild station is generated instead, with some of this mod's additions layered on top.</BTG_Settings_UseCustomLayoutsVGE2Note>
+  <BTG_Settings_LargerSettlementMapsVGE2Note>Vanilla Gravship Expanded - Chapter 2 is active: it already makes these maps larger.</BTG_Settings_LargerSettlementMapsVGE2Note>
   <BTG_Settings_DefendersVGE2Note>Vanilla Gravship Expanded - Chapter 2 is active: the settings below currently only affect the smuggler's den. Its Traders Guild stations keep vanilla garrisons and defeat rules for now.</BTG_Settings_DefendersVGE2Note>
 
   <!-- ========== MOD SETTINGS: SENTRY DRONES ========== -->

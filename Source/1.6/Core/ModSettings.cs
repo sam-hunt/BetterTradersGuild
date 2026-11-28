@@ -223,6 +223,10 @@ namespace BetterTradersGuild
             // storyteller quest roll uses the new values with no restart needed.
             BetterTradersGuildMod.ApplyQuestWeightSettings();
 
+            // Push the settlement map size onto the SpaceSettlement def, so the next
+            // settlement map a gravship generates uses it with no restart needed.
+            BetterTradersGuildMod.ApplySettlementMapSizeSetting();
+
             // Check if rotation interval changed
             if (settings.traderRotationIntervalDays != previousRotationInterval)
             {

@@ -22,6 +22,14 @@ namespace BetterTradersGuild
         // Settlement-only: the smuggler's den always generates with its own layout.
         public bool useCustomLayouts = true;
 
+        // Raise orbital settlement maps from vanilla's 200 to 250 so a large gravship
+        // has room to land beside the platform. Default: true. Unlike useCustomLayouts
+        // this is independent of who generates the map: it is pushed onto the vanilla
+        // SpaceSettlement def (BetterTradersGuildMod.ApplySettlementMapSizeSetting), so
+        // it covers vanilla and other mods' orbital settlements too. The smuggler's den
+        // is always 250, set on its own def.
+        public bool largerSettlementMaps = true;
+
         // LifeSupportUnit power output in watts.
         // Range: 0-5000W. Default: 3200W (vanilla; the value v1.0.x actually shipped, and a
         // safe fallback for existing saves). Suggested: 800W for a tighter grid —
@@ -33,12 +41,14 @@ namespace BetterTradersGuild
         private void ExposeSettlementGenerationSettings()
         {
             Scribe_Values.Look(ref useCustomLayouts, "useCustomLayouts", true);
+            Scribe_Values.Look(ref largerSettlementMaps, "largerSettlementMaps", true);
             Scribe_Values.Look(ref lifeSupportUnitPowerOutput, "lifeSupportUnitPowerOutput", 3200);
         }
 
         private void ResetSettlementGenerationSettings()
         {
             useCustomLayouts = true;
+            largerSettlementMaps = true;
             lifeSupportUnitPowerOutput = 3200;
         }
 
@@ -56,6 +66,23 @@ namespace BetterTradersGuild
             // Under VGE2 the toggle still means "BTG content on the settlement map",
             // but the map itself is VGE2's station (MapParentMapGeneratorDef).
             VGE2Note(listing, "BTG_Settings_UseCustomLayoutsVGE2Note");
+
+            listing.Gap(12f);
+
+            // Larger settlement maps. Greyed out when the map is already that large
+            // before BTG touches it (VGE2 patches the same def to 250), where the
+            // toggle would do nothing either way.
+            // While greyed out the checkbox is drawn unchecked, which is neither the
+            // vanilla size nor BTG's default, so it carries no annotation then.
+            bool mapSizeEnabled = !BetterTradersGuildMod.SettlementMapAlreadyLarge;
+            string mapSizeLabel = Annotate(
+                "BTG_Settings_LargerSettlementMaps".Translate(),
+                vanilla: mapSizeEnabled && !largerSettlementMaps,
+                isDefault: mapSizeEnabled && largerSettlementMaps);
+            CheckboxLabeledGated(listing, mapSizeLabel, ref largerSettlementMaps,
+                "BTG_Settings_LargerSettlementMapsDesc".Translate(), mapSizeEnabled);
+            if (!mapSizeEnabled)
+                VGE2Note(listing, "BTG_Settings_LargerSettlementMapsVGE2Note");
 
             listing.Gap(12f);
 
