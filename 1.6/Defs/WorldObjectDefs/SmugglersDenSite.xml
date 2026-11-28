@@ -23,7 +23,16 @@
     <expandingIconDrawSize>1.1</expandingIconDrawSize>
     <requiresSignalJammerToReach>true</requiresSignalJammerToReach>
     <mapGenerator>BTG_SmugglersDenMapGenerator</mapGenerator>
-    <overrideMapSize>(200,1,200)</overrideMapSize>
+    <!-- 250 rather than vanilla SpaceSettlement's 200: the den is reached only by
+         gravship, and the platform (70-80 square, centred, a fixed size whatever the
+         map) left a 60-65 cell band to the map edge at 200, too narrow for a large
+         gravship (72 wide at vanilla's extender limit, more for a Vanilla Gravship
+         Expanded gravhulk), which then had to come down on the platform itself. 250
+         gives 85-90 and matches what VGE2 sets for guild stations and vanilla for
+         asteroids. Read by GravshipUtility.ArriveNewMap; shuttle and pod arrival
+         read Site.PreferredMapSize instead, but the signal jammer gate rules those
+         out. -->
+    <overrideMapSize>(250,1,250)</overrideMapSize>
     <comps Inherit="True">
       <li Class="BetterTradersGuild.Comps.WorldObjectCompProperties_QuestVault" />
     </comps>

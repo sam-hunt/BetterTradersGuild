@@ -12,6 +12,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Fixed
 
 - A defeated garrison can no longer call in a reinforcement raid in the moment after its defeat.
+- The smuggler's den map is larger, so a big gravship has room to land beside the platform.
 
 ## [1.3.4] - 2026-11-18
 
