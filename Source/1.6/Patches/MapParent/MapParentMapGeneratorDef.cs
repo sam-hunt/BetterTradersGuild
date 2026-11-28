@@ -49,7 +49,7 @@ namespace BetterTradersGuild.Patches.MapParentPatches
         // EXECUTION FLOW:
         // 1. Check if custom layouts feature enabled in mod settings
         // 2. Check if this is a TradersGuild settlement
-        // 3. Check the settlement sits on a space layer
+        // 3. Check the settlement is a platform one (its def names a map generator)
         // 4. Pick the pipeline: when Vanilla Gravship Expanded 2's Traders Guild station
         //    patch is live, BTG_SettlementMapGenerator_VGE2 (VGE2's station with BTG's
         //    additions layered on); otherwise BTG_SettlementMapGenerator (BTG's own layout)
@@ -76,12 +76,15 @@ namespace BetterTradersGuild.Patches.MapParentPatches
             if (!TradersGuildHelper.IsTradersGuildSettlement(__instance))
                 return;
 
-            // Both BTG pipelines build an orbital platform, which only works on a space
-            // tile (vacuum, temperature and the exit grid all come from the tile's
-            // biome). Vanilla keeps the guild in orbit, but a mod that spawns settlements
-            // for existing factions can put one on the ground: leave that one to
-            // whatever ground-base generator it already resolved to.
-            if (!TileHelper.IsSpaceTile(__instance.Tile))
+            // BTG's pipelines replace the orbital PLATFORM generator, never a ground
+            // base. Vanilla tells the two apart by world object def, not by tile:
+            // SpaceSettlement names its own mapGenerator, the ground Settlement def has
+            // none and falls through to Base_Faction (Settlement.MapGeneratorDef). So a
+            // guild settlement some mod created with the ground def keeps its ground
+            // base. Deliberately not a layer check: Layered Atmosphere and Orbit gives
+            // the guild SpaceSettlements on atmosphere layers that are not isSpace,
+            // where vanilla builds a platform too and BTG's should still replace it.
+            if (__instance.def.mapGenerator == null)
                 return;
 
             MapGeneratorDef generator = VGE2Integration.Available

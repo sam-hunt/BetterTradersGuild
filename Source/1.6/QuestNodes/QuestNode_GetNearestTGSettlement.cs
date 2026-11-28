@@ -24,12 +24,15 @@ namespace BetterTradersGuild.QuestNodes
         // Configuration
         public SlateRef<bool> allowActiveTradeRequest = false;
         public SlateRef<bool> allowHostile = false;
-        // Skip guild settlements that are not on a space layer. Vanilla only ever puts
-        // the guild in orbit (FactionDef.layerWhitelist), but mods that add settlements
-        // to existing factions mid-save can ignore the whitelist and put one on the
-        // ground. A quest that builds an orbital site beside the settlement must not
-        // pick such a settlement: the site tile inherits the settlement's layer (see
-        // QuestNode_BTG_SmugglersDen_CreateSite).
+        // Skip guild settlements that are not on a space layer (PlanetLayerDef.isSpace).
+        // Vanilla only ever puts the guild in orbit (FactionDef.layerWhitelist), but
+        // mods widen that: Layered Atmosphere and Orbit whitelists every industrial+
+        // faction onto its troposphere/stratosphere/mesosphere layers, which hug the
+        // planet, have breathable ground biomes and are not isSpace. A quest that
+        // builds an orbital site beside the settlement must not pick such a
+        // settlement: the site tile inherits the settlement's layer (see
+        // QuestNode_BTG_SmugglersDen_CreateSite), and a Salvager platform down in the
+        // atmosphere read as a bug to the player who reported one.
         public SlateRef<bool> orbitalOnly = false;
         public SlateRef<int> maxTileDistance = 64;
 
