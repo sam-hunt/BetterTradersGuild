@@ -7,18 +7,22 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 <!-- Entries are short one-liners ready to paste as Steam Workshop change notes: what changed for the player, no rationale, no def names, no sub-bullets. -->
 
-## [Unreleased]
+## [1.3.5] - 2026-11-28
 
 ### Added
 
-- A setting, on by default, that makes Traders Guild settlement maps larger so a big gravship has room to land beside the platform.
+- New setting, on by default, that enlarges orbital settlement maps so big gravships can land beside the platform.
 
 ### Fixed
 
-- A defeated garrison can no longer call in a reinforcement raid in the moment after its defeat.
-- The smuggler's den map is larger, so a big gravship has room to land beside the platform.
-- The smuggler's den now only appears beside Traders Guild settlements that are in space, not ones another mod places in the atmosphere or on the ground.
-- A Traders Guild settlement that another mod places on the ground keeps its ground base instead of generating as an orbital platform.
+- Defeated garrisons can no longer call in reinforcement raids.
+- The smuggler's den map is larger, so big gravships can land beside the platform.
+- The smuggler's den now only appears near Traders Guild settlements in space.
+- Traders Guild settlements that other mods place on the ground no longer generate as orbital platforms.
+
+### Changed
+
+- Shorter settings tooltips in every language.
 
 ## [1.3.4] - 2026-11-18
 
@@ -333,6 +337,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 - Settlement generation is WIP
 
+[1.3.5]: https://github.com/sam-hunt/BetterTradersGuild/releases/tag/v1.3.5
 [1.3.4]: https://github.com/sam-hunt/BetterTradersGuild/releases/tag/v1.3.4
 [1.3.3]: https://github.com/sam-hunt/BetterTradersGuild/releases/tag/v1.3.3
 [1.3.2]: https://github.com/sam-hunt/BetterTradersGuild/releases/tag/v1.3.2
