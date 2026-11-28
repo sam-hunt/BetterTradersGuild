@@ -58,8 +58,14 @@
   <BTG_Settings_UseCustomLayouts>Использовать свой генератор карт поселений</BTG_Settings_UseCustomLayouts>
   <!-- EN: When enabled, Traders Guild settlements will generate with furnished, lived-in interiors. When disabled, they will use the vanilla layouts, or allow other mods' map generation to run. -->
   <BTG_Settings_UseCustomLayoutsDesc>Если включено, поселения гильдии торговцев будут создаваться с обставленными, обжитыми интерьерами. Если выключено, будут использоваться оригинальные планировки или сработает генерация карт из других модов.</BTG_Settings_UseCustomLayoutsDesc>
+  <!-- EN: Larger settlement maps -->
+  <BTG_Settings_LargerSettlementMaps>Увеличенные карты поселений</BTG_Settings_LargerSettlementMaps>
+  <!-- EN: When enabled, orbital settlements will generate on a larger map, with room to land a big gravship beside the platform. When disabled, they will use the vanilla map size. -->
+  <BTG_Settings_LargerSettlementMapsDesc>Если включено, орбитальные поселения будут создаваться на карте большего размера, где хватит места посадить большой гравикорабль рядом с платформой. Если выключено, будет использоваться оригинальный размер карты.</BTG_Settings_LargerSettlementMapsDesc>
   <!-- EN: Vanilla Gravship Expanded - Chapter 2 is active: its Traders Guild station is generated instead, with some of this mod's additions layered on top. -->
   <BTG_Settings_UseCustomLayoutsVGE2Note>Активен мод Vanilla Gravship Expanded - Chapter 2: вместо этого генерируется его станция гильдии торговцев, а поверх неё накладываются некоторые дополнения этого мода.</BTG_Settings_UseCustomLayoutsVGE2Note>
+  <!-- EN: Vanilla Gravship Expanded - Chapter 2 is active: it already makes these maps larger. -->
+  <BTG_Settings_LargerSettlementMapsVGE2Note>Активен мод Vanilla Gravship Expanded - Chapter 2: он уже увеличивает эти карты.</BTG_Settings_LargerSettlementMapsVGE2Note>
   <!-- EN: Vanilla Gravship Expanded - Chapter 2 is active: the settings below currently only affect the smuggler's den. Its Traders Guild stations keep vanilla garrisons and defeat rules for now. -->
   <BTG_Settings_DefendersVGE2Note>Активен мод Vanilla Gravship Expanded - Chapter 2: настройки ниже сейчас влияют только на логово контрабандистов. Его станции гильдии торговцев пока сохраняют оригинальные гарнизоны и правила поражения.</BTG_Settings_DefendersVGE2Note>
 
@@ -96,8 +102,8 @@
   <!-- ========== MOD SETTINGS: DEFENDER AI ========== -->
   <!-- EN: Entrenched defender AI -->
   <BTG_Settings_EntrenchedDefenders>Оборонительный ИИ защитников</BTG_Settings_EntrenchedDefenders>
-  <!-- EN: When enabled, defenders will stay inside their base to eat and rest, and will never assault or chase intruders into vacuum. When disabled, they will defend the base and then assault, as in vanilla.\nSettlement garrisons need the custom settlement map generator for this. The smuggler's den garrison does not.\nThis is decided when a map is generated, so it will only affect maps you enter afterwards. -->
-  <BTG_Settings_EntrenchedDefendersDesc>Если включено, защитники будут оставаться внутри базы, чтобы есть и отдыхать, и никогда не пойдут в атаку и не станут преследовать нарушителей в вакууме. Если выключено, они будут сначала обороняться, а затем нападать, как в оригинале.\n\nДля гарнизонов поселений нужен свой генератор карт поселений. Для гарнизона логова контрабандистов он не нужен. Это определяется при создании карты, поэтому повлияет только на карты, которые вы посетите позже.</BTG_Settings_EntrenchedDefendersDesc>
+  <!-- EN: When enabled, defenders will stay inside their base to eat and rest, and will never assault or chase intruders into vacuum. When disabled, they will defend the base and then assault, as in vanilla.\n\nThis will only affect maps generated afterwards. Settlement garrisons also need the custom settlement map generator. -->
+  <BTG_Settings_EntrenchedDefendersDesc>Если включено, защитники будут оставаться внутри базы, чтобы есть и отдыхать, и никогда не пойдут в атаку и не станут преследовать нарушителей в вакууме. Если выключено, они будут сначала обороняться, а затем нападать, как в оригинале.\n\nЭто повлияет только на карты, созданные позже. Для гарнизонов поселений также нужен свой генератор карт поселений.</BTG_Settings_EntrenchedDefendersDesc>
 
   <!-- ========== MOD SETTINGS: DEFENDER THREAT POINTS ========== -->
   <!-- EN: Scale defenders to colony threat level -->

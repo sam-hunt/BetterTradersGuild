@@ -60,10 +60,16 @@
   <BTG_Settings_UseCustomLayouts>使用自定义定居点地图生成器</BTG_Settings_UseCustomLayouts>
   <!-- EN: When enabled, Traders Guild settlements will generate with furnished, lived-in interiors. When disabled, they will use the vanilla layouts, or allow other mods' map generation to run. -->
   <BTG_Settings_UseCustomLayoutsDesc>启用后，商会定居点生成时会带有布置齐全、充满生活气息的内部空间。禁用后，将使用原版布局，或交由其他模组的地图生成接管。</BTG_Settings_UseCustomLayoutsDesc>
+  <!-- EN: Larger settlement maps -->
+  <BTG_Settings_LargerSettlementMaps>更大的定居点地图</BTG_Settings_LargerSettlementMaps>
+  <!-- EN: When enabled, orbital settlements will generate on a larger map, with room to land a big gravship beside the platform. When disabled, they will use the vanilla map size. -->
+  <BTG_Settings_LargerSettlementMapsDesc>启用后，轨道定居点会在更大的地图上生成，平台旁留有足够空间供大型逆重飞船降落。禁用后，将使用原版地图大小。</BTG_Settings_LargerSettlementMapsDesc>
 
   <!-- Yellow notes shown only while Vanilla Gravship Expanded - Chapter 2's Traders Guild station is active -->
   <!-- EN: Vanilla Gravship Expanded - Chapter 2 is active: its Traders Guild station is generated instead, with some of this mod's additions layered on top. -->
   <BTG_Settings_UseCustomLayoutsVGE2Note>Vanilla Gravship Expanded - Chapter 2 已启用：将改为生成其商会空间站，并叠加了本模组的部分附加内容。</BTG_Settings_UseCustomLayoutsVGE2Note>
+  <!-- EN: Vanilla Gravship Expanded - Chapter 2 is active: it already makes these maps larger. -->
+  <BTG_Settings_LargerSettlementMapsVGE2Note>Vanilla Gravship Expanded - Chapter 2 已启用：该模组已经扩大了这些地图。</BTG_Settings_LargerSettlementMapsVGE2Note>
   <!-- EN: Vanilla Gravship Expanded - Chapter 2 is active: the settings below currently only affect the smuggler's den. Its Traders Guild stations keep vanilla garrisons and defeat rules for now. -->
   <BTG_Settings_DefendersVGE2Note>Vanilla Gravship Expanded - Chapter 2 已启用：以下设置目前仅影响走私巢穴。其商会空间站暂时仍沿用原版守备队与战败规则。</BTG_Settings_DefendersVGE2Note>
 
@@ -100,8 +106,8 @@
   <!-- ========== MOD SETTINGS: DEFENDER AI ========== -->
   <!-- EN: Entrenched defender AI -->
   <BTG_Settings_EntrenchedDefenders>固守型守卫AI</BTG_Settings_EntrenchedDefenders>
-  <!-- EN: When enabled, defenders will stay inside their base to eat and rest, and will never assault or chase intruders into vacuum. When disabled, they will defend the base and then assault, as in vanilla.\nSettlement garrisons need the custom settlement map generator for this. The smuggler's den garrison does not.\nThis is decided when a map is generated, so it will only affect maps you enter afterwards. -->
-  <BTG_Settings_EntrenchedDefendersDesc>启用后，守卫会留在基地内进食和休息，绝不会主动出击，也不会追击入侵者进入真空。禁用后，他们会像原版一样先防守基地，再发起进攻。\n\n定居点守备队需要开启自定义定居点地图生成器才会如此，走私巢穴守备队则不需要。该行为在地图生成时确定，因此只会影响此后进入的地图。</BTG_Settings_EntrenchedDefendersDesc>
+  <!-- EN: When enabled, defenders will stay inside their base to eat and rest, and will never assault or chase intruders into vacuum. When disabled, they will defend the base and then assault, as in vanilla.\n\nThis will only affect maps generated afterwards. Settlement garrisons also need the custom settlement map generator. -->
+  <BTG_Settings_EntrenchedDefendersDesc>启用后，守卫会留在基地内进食和休息，绝不会主动出击，也不会追击入侵者进入真空。禁用后，他们会像原版一样先防守基地，再发起进攻。\n\n只会影响此后生成的地图。定居点守备队还需要开启自定义定居点地图生成器。</BTG_Settings_EntrenchedDefendersDesc>
 
   <!-- ========== MOD SETTINGS: DEFENDER THREAT POINTS ========== -->
   <!-- EN: Scale defenders to colony threat level -->

@@ -85,10 +85,16 @@
   <BTG_Settings_UseCustomLayouts>専用の入植地マップ生成を使用する</BTG_Settings_UseCustomLayouts>
   <!-- EN: When enabled, Traders Guild settlements will generate with furnished, lived-in interiors. When disabled, they will use the vanilla layouts, or allow other mods' map generation to run. -->
   <BTG_Settings_UseCustomLayoutsDesc>有効にすると,商人ギルドの入植地は家具が置かれた,生活感のある内装で生成されます.無効にすると,バニラの配置が使われるか,他のMODのマップ生成が実行されます.</BTG_Settings_UseCustomLayoutsDesc>
+  <!-- EN: Larger settlement maps -->
+  <BTG_Settings_LargerSettlementMaps>入植地マップを拡大する</BTG_Settings_LargerSettlementMaps>
+  <!-- EN: When enabled, orbital settlements will generate on a larger map, with room to land a big gravship beside the platform. When disabled, they will use the vanilla map size. -->
+  <BTG_Settings_LargerSettlementMapsDesc>有効にすると,軌道上の入植地はより広いマップで生成され,プラットフォームの横に大型のグラヴシップを着陸させる余地ができます.無効にすると,バニラのマップサイズになります.</BTG_Settings_LargerSettlementMapsDesc>
 
   <!-- Yellow notes shown only while Vanilla Gravship Expanded - Chapter 2's Traders Guild station is active -->
   <!-- EN: Vanilla Gravship Expanded - Chapter 2 is active: its Traders Guild station is generated instead, with some of this mod's additions layered on top. -->
   <BTG_Settings_UseCustomLayoutsVGE2Note>Vanilla Gravship Expanded - Chapter 2が有効です: 代わりにそちらの商人ギルドの入植地が生成され,このMODの追加要素の一部がその上に重ねられます.</BTG_Settings_UseCustomLayoutsVGE2Note>
+  <!-- EN: Vanilla Gravship Expanded - Chapter 2 is active: it already makes these maps larger. -->
+  <BTG_Settings_LargerSettlementMapsVGE2Note>Vanilla Gravship Expanded - Chapter 2が有効です: これらのマップはすでに拡大されています.</BTG_Settings_LargerSettlementMapsVGE2Note>
   <!-- EN: Vanilla Gravship Expanded - Chapter 2 is active: the settings below currently only affect the smuggler's den. Its Traders Guild stations keep vanilla garrisons and defeat rules for now. -->
   <BTG_Settings_DefendersVGE2Note>Vanilla Gravship Expanded - Chapter 2が有効です: 以下の設定は現在,密輸業者の巣窟にのみ影響します.そちらの商人ギルドの入植地は,当面はバニラの守備隊と敗退ルールのままです.</BTG_Settings_DefendersVGE2Note>
 
@@ -127,8 +133,8 @@
   <!-- ========== MOD SETTINGS: DEFENDER AI ========== -->
   <!-- EN: Entrenched defender AI -->
   <BTG_Settings_EntrenchedDefenders>籠城型の防衛AI</BTG_Settings_EntrenchedDefenders>
-  <!-- EN: When enabled, defenders will stay inside their base to eat and rest, and will never assault or chase intruders into vacuum. When disabled, they will defend the base and then assault, as in vanilla.\nSettlement garrisons need the custom settlement map generator for this. The smuggler's den garrison does not.\nThis is decided when a map is generated, so it will only affect maps you enter afterwards. -->
-  <BTG_Settings_EntrenchedDefendersDesc>有効にすると,防衛部隊は基地の中で食事と休息をとり,真空へ突撃したり侵入者を追跡したりすることは決してありません.無効にすると,バニラと同じように,基地を守ったあとで突撃します.\n\n入植地の防衛部隊にこの設定を適用するには,専用の入植地マップ生成が必要です.密輸業者の巣窟の防衛部隊には必要ありません.マップが生成される時に決まるため,設定を変えたあとに入ったマップにのみ影響します.</BTG_Settings_EntrenchedDefendersDesc>
+  <!-- EN: When enabled, defenders will stay inside their base to eat and rest, and will never assault or chase intruders into vacuum. When disabled, they will defend the base and then assault, as in vanilla.\n\nThis will only affect maps generated afterwards. Settlement garrisons also need the custom settlement map generator. -->
+  <BTG_Settings_EntrenchedDefendersDesc>有効にすると,防衛部隊は基地の中で食事と休息をとり,真空へ突撃したり侵入者を追跡したりすることは決してありません.無効にすると,バニラと同じように,基地を守ったあとで突撃します.\n\n設定を変えたあとに生成されたマップにのみ影響します.入植地の防衛部隊には,専用の入植地マップ生成も必要です.</BTG_Settings_EntrenchedDefendersDesc>
 
   <!-- ========== MOD SETTINGS: DEFENDER THREAT POINTS ========== -->
   <!-- EN: Scale defenders to colony threat level -->

@@ -84,8 +84,14 @@
   <BTG_Settings_UseCustomLayouts>使用自訂據點地圖生成器</BTG_Settings_UseCustomLayouts>
   <!-- EN: When enabled, Traders Guild settlements will generate with furnished, lived-in interiors. When disabled, they will use the vanilla layouts, or allow other mods' map generation to run. -->
   <BTG_Settings_UseCustomLayoutsDesc>啟用時，商人公會據點生成時會有家具齊全、有人居住感的內部。停用時，將使用原版佈局，或讓其他模組的地圖生成運作。</BTG_Settings_UseCustomLayoutsDesc>
+  <!-- EN: Larger settlement maps -->
+  <BTG_Settings_LargerSettlementMaps>更大的據點地圖</BTG_Settings_LargerSettlementMaps>
+  <!-- EN: When enabled, orbital settlements will generate on a larger map, with room to land a big gravship beside the platform. When disabled, they will use the vanilla map size. -->
+  <BTG_Settings_LargerSettlementMapsDesc>啟用時，軌道據點會在更大的地圖上生成，平台旁有空間讓大型重力船降落。停用時，將使用原版地圖大小。</BTG_Settings_LargerSettlementMapsDesc>
   <!-- EN: Vanilla Gravship Expanded - Chapter 2 is active: its Traders Guild station is generated instead, with some of this mod's additions layered on top. -->
   <BTG_Settings_UseCustomLayoutsVGE2Note>Vanilla Gravship Expanded - Chapter 2 已啟用：改為生成其商人公會據點，並在其上疊加本模組的部分附加內容。</BTG_Settings_UseCustomLayoutsVGE2Note>
+  <!-- EN: Vanilla Gravship Expanded - Chapter 2 is active: it already makes these maps larger. -->
+  <BTG_Settings_LargerSettlementMapsVGE2Note>Vanilla Gravship Expanded - Chapter 2 已啟用：該模組已經擴大了這些地圖。</BTG_Settings_LargerSettlementMapsVGE2Note>
   <!-- EN: Vanilla Gravship Expanded - Chapter 2 is active: the settings below currently only affect the smuggler's den. Its Traders Guild stations keep vanilla garrisons and defeat rules for now. -->
   <BTG_Settings_DefendersVGE2Note>Vanilla Gravship Expanded - Chapter 2 已啟用：以下設定目前只影響走私巢穴。其商人公會據點暫時仍維持原版駐軍與戰敗規則。</BTG_Settings_DefendersVGE2Note>
 
@@ -107,8 +113,8 @@
        unlike EMP which vanilla spaces. -->
   <!-- EN: Entrenched defender AI -->
   <BTG_Settings_EntrenchedDefenders>固守型守衛AI</BTG_Settings_EntrenchedDefenders>
-  <!-- EN: When enabled, defenders will stay inside their base to eat and rest, and will never assault or chase intruders into vacuum. When disabled, they will defend the base and then assault, as in vanilla.\nSettlement garrisons need the custom settlement map generator for this. The smuggler's den garrison does not.\nThis is decided when a map is generated, so it will only affect maps you enter afterwards. -->
-  <BTG_Settings_EntrenchedDefendersDesc>啟用時，守衛會留在基地內進食與休息，絕不會突擊或追擊入侵者進入真空。停用時，他們會像原版一樣先防守基地，之後發起突擊。\n\n只有使用自訂據點地圖生成器時，據點駐軍才適用。走私巢穴駐軍則不受此限。這會在地圖生成時決定，因此只會影響之後進入的地圖。</BTG_Settings_EntrenchedDefendersDesc>
+  <!-- EN: When enabled, defenders will stay inside their base to eat and rest, and will never assault or chase intruders into vacuum. When disabled, they will defend the base and then assault, as in vanilla.\n\nThis will only affect maps generated afterwards. Settlement garrisons also need the custom settlement map generator. -->
+  <BTG_Settings_EntrenchedDefendersDesc>啟用時，守衛會留在基地內進食與休息，絕不會突擊或追擊入侵者進入真空。停用時，他們會像原版一樣先防守基地，之後發起突擊。\n\n只會影響之後生成的地圖。據點駐軍還需要使用自訂據點地圖生成器。</BTG_Settings_EntrenchedDefendersDesc>
 
   <!-- ========== MOD SETTINGS: DEFENDER THREAT POINTS ========== -->
   <!-- EN: Scale defenders to colony threat level -->

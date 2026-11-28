@@ -72,10 +72,16 @@
   <BTG_Settings_UseCustomLayouts>Utiliser le générateur de carte de colonie personnalisé</BTG_Settings_UseCustomLayouts>
   <!-- EN: When enabled, Traders Guild settlements will generate with furnished, lived-in interiors. When disabled, they will use the vanilla layouts, or allow other mods' map generation to run. -->
   <BTG_Settings_UseCustomLayoutsDesc>Lorsque cette option est activée, les colonies de la guilde des commerçants sont générées avec des intérieurs meublés et habités. Lorsqu'elle est désactivée, elles utilisent les agencements d'origine, ou laissent la main au générateur de carte d'autres mods.</BTG_Settings_UseCustomLayoutsDesc>
+  <!-- EN: Larger settlement maps -->
+  <BTG_Settings_LargerSettlementMaps>Cartes de colonie agrandies</BTG_Settings_LargerSettlementMaps>
+  <!-- EN: When enabled, orbital settlements will generate on a larger map, with room to land a big gravship beside the platform. When disabled, they will use the vanilla map size. -->
+  <BTG_Settings_LargerSettlementMapsDesc>Lorsque cette option est activée, les colonies orbitales seront générées sur une carte plus grande, avec assez de place pour poser un grand vaisseau gravitationnel à côté de la plateforme. Lorsqu'elle est désactivée, elles utiliseront la taille de carte d'origine.</BTG_Settings_LargerSettlementMapsDesc>
 
   <!-- Yellow notes shown only while Vanilla Gravship Expanded - Chapter 2's Traders Guild station is active -->
   <!-- EN: Vanilla Gravship Expanded - Chapter 2 is active: its Traders Guild station is generated instead, with some of this mod's additions layered on top. -->
   <BTG_Settings_UseCustomLayoutsVGE2Note>Vanilla Gravship Expanded - Chapter 2 est actif : sa station de la guilde des commerçants est générée à la place, avec certains ajouts de ce mod superposés.</BTG_Settings_UseCustomLayoutsVGE2Note>
+  <!-- EN: Vanilla Gravship Expanded - Chapter 2 is active: it already makes these maps larger. -->
+  <BTG_Settings_LargerSettlementMapsVGE2Note>Vanilla Gravship Expanded - Chapter 2 est actif : il agrandit déjà ces cartes.</BTG_Settings_LargerSettlementMapsVGE2Note>
   <!-- EN: Vanilla Gravship Expanded - Chapter 2 is active: the settings below currently only affect the smuggler's den. Its Traders Guild stations keep vanilla garrisons and defeat rules for now. -->
   <BTG_Settings_DefendersVGE2Note>Vanilla Gravship Expanded - Chapter 2 est actif : les paramètres ci-dessous n'affectent actuellement que le repaire de contrebandiers. Ses stations de la guilde des commerçants conservent pour l'instant les garnisons et règles de défaite d'origine.</BTG_Settings_DefendersVGE2Note>
 
@@ -112,8 +118,8 @@
   <!-- ========== MOD SETTINGS: DEFENDER AI ========== -->
   <!-- EN: Entrenched defender AI -->
   <BTG_Settings_EntrenchedDefenders>IA de défenseurs retranchés</BTG_Settings_EntrenchedDefenders>
-  <!-- EN: When enabled, defenders will stay inside their base to eat and rest, and will never assault or chase intruders into vacuum. When disabled, they will defend the base and then assault, as in vanilla.\nSettlement garrisons need the custom settlement map generator for this. The smuggler's den garrison does not.\nThis is decided when a map is generated, so it will only affect maps you enter afterwards. -->
-  <BTG_Settings_EntrenchedDefendersDesc>Lorsque cette option est activée, les défenseurs resteront à l'intérieur de leur base pour manger et se reposer, et ne lanceront jamais d'assaut ni ne poursuivront les intrus dans le vide. Lorsqu'elle est désactivée, ils défendront la base puis lanceront un assaut, comme dans le jeu d'origine.\n\nLes garnisons des colonies nécessitent pour cela le générateur de carte de colonie personnalisé, contrairement à celle du repaire de contrebandiers. Ce choix est fait à la génération de la carte, il n'affectera donc que les cartes visitées par la suite.</BTG_Settings_EntrenchedDefendersDesc>
+  <!-- EN: When enabled, defenders will stay inside their base to eat and rest, and will never assault or chase intruders into vacuum. When disabled, they will defend the base and then assault, as in vanilla.\n\nThis will only affect maps generated afterwards. Settlement garrisons also need the custom settlement map generator. -->
+  <BTG_Settings_EntrenchedDefendersDesc>Lorsque cette option est activée, les défenseurs resteront à l'intérieur de leur base pour manger et se reposer, et ne lanceront jamais d'assaut ni ne poursuivront les intrus dans le vide. Lorsqu'elle est désactivée, ils défendront la base puis lanceront un assaut, comme dans le jeu d'origine.\n\nCela n'affectera que les cartes générées par la suite. Les garnisons des colonies nécessitent aussi le générateur de carte de colonie personnalisé.</BTG_Settings_EntrenchedDefendersDesc>
 
   <!-- ========== MOD SETTINGS: DEFENDER THREAT POINTS ========== -->
   <!-- EN: Scale defenders to colony threat level -->

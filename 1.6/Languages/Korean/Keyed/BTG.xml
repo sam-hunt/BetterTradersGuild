@@ -58,8 +58,14 @@
   <BTG_Settings_UseCustomLayouts>전용 정착지 지도 생성기 사용</BTG_Settings_UseCustomLayouts>
   <!-- EN: When enabled, Traders Guild settlements will generate with furnished, lived-in interiors. When disabled, they will use the vanilla layouts, or allow other mods' map generation to run. -->
   <BTG_Settings_UseCustomLayoutsDesc>활성화하면 교역 조합 정착지가 가구가 갖춰진, 사람 사는 느낌의 내부로 생성됩니다. 비활성화하면 기본 배치를 사용하거나, 다른 모드의 지도 생성이 실행되도록 둡니다.</BTG_Settings_UseCustomLayoutsDesc>
+  <!-- EN: Larger settlement maps -->
+  <BTG_Settings_LargerSettlementMaps>더 큰 정착지 지도</BTG_Settings_LargerSettlementMaps>
+  <!-- EN: When enabled, orbital settlements will generate on a larger map, with room to land a big gravship beside the platform. When disabled, they will use the vanilla map size. -->
+  <BTG_Settings_LargerSettlementMapsDesc>활성화하면 궤도 정착지가 더 큰 지도에서 생성되어, 플랫폼 옆에 대형 중력부양선을 착륙시킬 공간이 생깁니다. 비활성화하면 기본 지도 크기를 사용합니다.</BTG_Settings_LargerSettlementMapsDesc>
   <!-- EN: Vanilla Gravship Expanded - Chapter 2 is active: its Traders Guild station is generated instead, with some of this mod's additions layered on top. -->
   <BTG_Settings_UseCustomLayoutsVGE2Note>Vanilla Gravship Expanded - Chapter 2가 활성화되어 있습니다. 대신 해당 모드의 교역 조합 정거장이 생성되며, 이 모드가 추가하는 일부 요소가 그 위에 겹쳐 적용됩니다.</BTG_Settings_UseCustomLayoutsVGE2Note>
+  <!-- EN: Vanilla Gravship Expanded - Chapter 2 is active: it already makes these maps larger. -->
+  <BTG_Settings_LargerSettlementMapsVGE2Note>Vanilla Gravship Expanded - Chapter 2가 활성화되어 있습니다. 해당 모드가 이미 이 지도들을 더 크게 만듭니다.</BTG_Settings_LargerSettlementMapsVGE2Note>
   <!-- EN: Vanilla Gravship Expanded - Chapter 2 is active: the settings below currently only affect the smuggler's den. Its Traders Guild stations keep vanilla garrisons and defeat rules for now. -->
   <BTG_Settings_DefendersVGE2Note>Vanilla Gravship Expanded - Chapter 2가 활성화되어 있습니다. 아래 설정은 현재 밀수업자 소굴에만 적용됩니다. 해당 모드의 교역 조합 정거장은 당분간 기본 수비대와 패배 규칙을 그대로 유지합니다.</BTG_Settings_DefendersVGE2Note>
 
@@ -96,8 +102,8 @@
   <!-- ========== MOD SETTINGS: DEFENDER AI ========== -->
   <!-- EN: Entrenched defender AI -->
   <BTG_Settings_EntrenchedDefenders>농성형 방어군 AI</BTG_Settings_EntrenchedDefenders>
-  <!-- EN: When enabled, defenders will stay inside their base to eat and rest, and will never assault or chase intruders into vacuum. When disabled, they will defend the base and then assault, as in vanilla.\nSettlement garrisons need the custom settlement map generator for this. The smuggler's den garrison does not.\nThis is decided when a map is generated, so it will only affect maps you enter afterwards. -->
-  <BTG_Settings_EntrenchedDefendersDesc>활성화하면 방어군이 기지 안에서 식사하고 휴식하며, 침입자를 쫓아 진공으로 나가 돌격하는 일이 없습니다. 비활성화하면 기본 게임처럼 기지를 지킨 뒤 돌격합니다.\n\n정착지 수비대에 적용하려면 전용 정착지 지도 생성기가 필요하며, 밀수업자 소굴 수비대는 필요하지 않습니다. 지도가 생성될 때 결정되므로, 이후에 진입하는 지도에만 적용됩니다.</BTG_Settings_EntrenchedDefendersDesc>
+  <!-- EN: When enabled, defenders will stay inside their base to eat and rest, and will never assault or chase intruders into vacuum. When disabled, they will defend the base and then assault, as in vanilla.\n\nThis will only affect maps generated afterwards. Settlement garrisons also need the custom settlement map generator. -->
+  <BTG_Settings_EntrenchedDefendersDesc>활성화하면 방어군이 기지 안에서 식사하고 휴식하며, 침입자를 쫓아 진공으로 나가 돌격하는 일이 없습니다. 비활성화하면 기본 게임처럼 기지를 지킨 뒤 돌격합니다.\n\n이후에 생성되는 지도에만 적용됩니다. 정착지 수비대에 반영하려면 전용 정착지 지도 생성기도 필요합니다.</BTG_Settings_EntrenchedDefendersDesc>
 
   <!-- ========== MOD SETTINGS: DEFENDER THREAT POINTS ========== -->
   <!-- EN: Scale defenders to colony threat level -->

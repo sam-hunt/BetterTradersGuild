@@ -1,6 +1,6 @@
 {
   "meta": {
-    "gameBuild": "1.7.5011 rev24",
+    "gameBuild": "1.7.5021 rev1365",
     "activeDlcs": [
       "Core",
       "Biotech",
@@ -308,6 +308,10 @@
         "english": "64",
         "normalized": "BTG_SmugglersDen.root.nodes.2.maxTileDistance.slateRef"
       },
+      "BTG_SmugglersDen.root.nodes.GetNearestTGSettlement.orbitalOnly.slateRef": {
+        "english": "true",
+        "normalized": "BTG_SmugglersDen.root.nodes.2.orbitalOnly.slateRef"
+      },
       "BTG_SmugglersDen.root.nodes.Letter.label.slateRef": {
         "english": "Quest failed: [resolvedQuestName]",
         "required": true,
@@ -426,6 +430,10 @@
       "BTG_TradeRequest.root.nodes.GetNearestTGSettlement.maxTileDistance.slateRef": {
         "english": "64",
         "normalized": "BTG_TradeRequest.root.nodes.2.maxTileDistance.slateRef"
+      },
+      "BTG_TradeRequest.root.nodes.GetNearestTGSettlement.orbitalOnly.slateRef": {
+        "english": "False",
+        "normalized": "BTG_TradeRequest.root.nodes.2.orbitalOnly.slateRef"
       },
       "BTG_TradeRequest.root.nodes.GiveRewards.nodeIfChosenPawnSignalUsed.label.slateRef": {
         "english": "[asker_faction_royalFavorLabel]",
