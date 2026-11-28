@@ -49,12 +49,16 @@
 
         <!-- Find nearest TG settlement (quest giver). A hostile TG can still give
              this quest (vanilla Script_BanditCamp pattern); the rewards node then
-             offers goodwill only and the description drops the cargo vault pitch. -->
+             offers goodwill only and the description drops the cargo vault pitch.
+             orbitalOnly: the den's tile is found on the settlement's own planet
+             layer, so a guild settlement another mod put on the ground would put
+             the platform on the ground too. -->
         <li Class="BetterTradersGuild.QuestNodes.QuestNode_GetNearestTGSettlement">
           <storeAs>settlement</storeAs>
           <storeFactionAs>faction</storeFactionAs>
           <storeFactionLeaderAs>asker</storeFactionLeaderAs>
           <allowHostile>true</allowHostile>
+          <orbitalOnly>true</orbitalOnly>
         </li>
 
         <!-- Threat scaling: wealth -> site threat points, delivered to the garrison

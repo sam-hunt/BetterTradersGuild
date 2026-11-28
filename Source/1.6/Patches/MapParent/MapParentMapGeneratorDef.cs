@@ -49,7 +49,8 @@ namespace BetterTradersGuild.Patches.MapParentPatches
         // EXECUTION FLOW:
         // 1. Check if custom layouts feature enabled in mod settings
         // 2. Check if this is a TradersGuild settlement
-        // 3. Pick the pipeline: when Vanilla Gravship Expanded 2's Traders Guild station
+        // 3. Check the settlement sits on a space layer
+        // 4. Pick the pipeline: when Vanilla Gravship Expanded 2's Traders Guild station
         //    patch is live, BTG_SettlementMapGenerator_VGE2 (VGE2's station with BTG's
         //    additions layered on); otherwise BTG_SettlementMapGenerator (BTG's own layout)
         //
@@ -73,6 +74,14 @@ namespace BetterTradersGuild.Patches.MapParentPatches
 
             // Check if this is a TradersGuild settlement
             if (!TradersGuildHelper.IsTradersGuildSettlement(__instance))
+                return;
+
+            // Both BTG pipelines build an orbital platform, which only works on a space
+            // tile (vacuum, temperature and the exit grid all come from the tile's
+            // biome). Vanilla keeps the guild in orbit, but a mod that spawns settlements
+            // for existing factions can put one on the ground: leave that one to
+            // whatever ground-base generator it already resolved to.
+            if (!TileHelper.IsSpaceTile(__instance.Tile))
                 return;
 
             MapGeneratorDef generator = VGE2Integration.Available

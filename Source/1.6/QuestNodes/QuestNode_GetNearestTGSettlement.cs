@@ -24,6 +24,13 @@ namespace BetterTradersGuild.QuestNodes
         // Configuration
         public SlateRef<bool> allowActiveTradeRequest = false;
         public SlateRef<bool> allowHostile = false;
+        // Skip guild settlements that are not on a space layer. Vanilla only ever puts
+        // the guild in orbit (FactionDef.layerWhitelist), but mods that add settlements
+        // to existing factions mid-save can ignore the whitelist and put one on the
+        // ground. A quest that builds an orbital site beside the settlement must not
+        // pick such a settlement: the site tile inherits the settlement's layer (see
+        // QuestNode_BTG_SmugglersDen_CreateSite).
+        public SlateRef<bool> orbitalOnly = false;
         public SlateRef<int> maxTileDistance = 64;
 
         // No hostile-giver down-weight here on purpose. Vanilla's hostileWeight
@@ -98,6 +105,7 @@ namespace BetterTradersGuild.QuestNodes
             PlanetTile playerTile = playerMap.Tile;
             int maxDist = maxTileDistance.GetValue(slate);
             bool allowActive = allowActiveTradeRequest.GetValue(slate);
+            bool requireSpace = orbitalOnly.GetValue(slate);
 
             Settlement nearest = null;
             float nearestDist = float.MaxValue;
@@ -106,6 +114,9 @@ namespace BetterTradersGuild.QuestNodes
             {
                 // Must be TradersGuild faction
                 if (!TradersGuildHelper.IsTradersGuildSettlement(settlement))
+                    continue;
+
+                if (requireSpace && !TileHelper.IsSpaceTile(settlement.Tile))
                     continue;
 
                 // Must have peaceful relations, unless the quest opts into hostile

@@ -56,7 +56,11 @@ namespace BetterTradersGuild.QuestNodes
                 return;
             }
 
-            // Find orbital tile near the TG settlement
+            // Find orbital tile near the TG settlement. The finder never leaves the near
+            // tile's planet layer (layer defaults to nearTile.Layer, and both the fast
+            // query and the flood-fill fallback stay on it; decompile-verified on 1.6
+            // and 1.7), so "orbital" holds only because the settlement is in orbit -
+            // which the script's orbitalOnly on QuestNode_GetNearestTGSettlement ensures.
             if (!TileFinder.TryFindNewSiteTile(out PlanetTile tile, settlement.Tile,
                 minDist: 1, maxDist: 5, allowCaravans: false, canBeSpace: true))
             {
