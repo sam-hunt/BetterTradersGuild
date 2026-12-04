@@ -68,7 +68,7 @@
               </apparel>
               <stuff>Hyperweave</stuff>
             </li>
-            <!-- Marine armour. Patches/LayoutRoomDef_CrewQuarters_Royalty.xml swaps this set for
+            <!-- Marine armour. Mods/Royalty/Patches/LayoutRoomDef_CrewQuarters_Royalty.xml swaps this set for
                  prestige marine armour (Apparel_ArmorMarinePrestige + helmet) under Royalty. -->
             <li>
               <apparel>

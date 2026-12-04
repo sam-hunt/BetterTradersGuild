@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <!--
+    Under Royalty the crew quarters' outfit stands show prestige marine armour in place of the
+    plain marine set: the guild's wealth shows in its wardrobe. The set lives on BTG_CrewQuarters'
+    OutfitStandRuleExtension (LayoutRoomDefs/Settlement/CrewQuarters.xml); only the one set is
+    swapped, so the other sets, the quality roll and the stocking chance stay as authored there.
+    A swap needs a patch because MayRequire can only drop a node, never choose between two.
+
+    The Royalty gate is this file's load root (LoadFolders.xml, IfModActive by package id).
+    Not a MayRequire attribute on the Operation: the patch loader (ModContentPack.LoadPatches,
+    same on 1.6 and 1.7) instantiates every Operation unconditionally and ignores it, so the swap
+    once applied on every modlist and logged two unresolved-cross-reference errors without
+    Royalty. Not PatchOperationFindMod either: for a DLC it matches the ExpansionDef label, which
+    language packs translate, so it silently missed after a main-menu language switch when the
+    game had started in a language that renames Royalty.
+  -->
+
+  <Operation Class="PatchOperationReplace">
+    <xpath>/Defs/LayoutRoomDef[defName="BTG_CrewQuarters"]/modExtensions/li[@Class="BetterTradersGuild.Helpers.MapGeneration.OutfitStandRuleExtension"]/rule/sets/li[apparel/li="Apparel_PowerArmor"]</xpath>
+    <value>
+      <li>
+        <apparel>
+          <li>Apparel_ArmorMarinePrestige</li>
+          <li>Apparel_ArmorMarineHelmetPrestige</li>
+        </apparel>
+      </li>
+    </value>
+  </Operation>
+</Patch>
