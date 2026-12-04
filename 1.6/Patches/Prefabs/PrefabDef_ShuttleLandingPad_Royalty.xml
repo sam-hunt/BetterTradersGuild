@@ -4,13 +4,17 @@
     When Royalty DLC is active, replace AncientShipBeacon with ShipLandingBeacon
     in the shuttle landing pad subroom. ShipLandingBeacon is the Royalty version
     that supports proper landing detection for player shuttles.
+
+    Gated by the conditional on the Royalty beacon def itself, which is language-independent.
+    No MayRequire: the patch loader ignores it on an Operation, and the conditional already
+    guarantees the def exists wherever the value lands.
   -->
-  <Operation Class="PatchOperationConditional" MayRequire="Ludeon.RimWorld.Royalty">
+  <Operation Class="PatchOperationConditional">
     <xpath>/Defs/ThingDef[defName="ShipLandingBeacon"]</xpath>
     <match Class="PatchOperationReplace">
       <xpath>Defs/PrefabDef[defName="BTG_ShuttleLandingPad_Subroom"]/things/AncientShipBeacon</xpath>
       <value>
-        <ShipLandingBeacon MayRequire="Ludeon.RimWorld.Royalty">
+        <ShipLandingBeacon>
           <rects>
             <li>(0,1,0,1)</li>
             <li>(8,1,8,1)</li>

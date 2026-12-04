@@ -3,13 +3,17 @@
   <!--
     When Royalty DLC is active, upgrade Commander's Bedroom carpet to fine carpet.
     CarpetPurpleDeep -> CarpetFinePurpleDeep for a more luxurious appearance.
+
+    Gated by the conditional on the Royalty terrain def itself, which is language-independent.
+    No MayRequire: the patch loader ignores it on an Operation, and the conditional already
+    guarantees the def exists wherever the value lands.
   -->
-  <Operation Class="PatchOperationConditional" MayRequire="Ludeon.RimWorld.Royalty">
+  <Operation Class="PatchOperationConditional">
     <xpath>/Defs/TerrainDef[defName="CarpetFinePurpleDeep"]</xpath>
     <match Class="PatchOperationReplace">
       <xpath>Defs/PrefabDef[defName="BTG_CommandersBedroom"]/terrain/CarpetPurpleDeep</xpath>
       <value>
-        <CarpetFinePurpleDeep MayRequire="Ludeon.RimWorld.Royalty">
+        <CarpetFinePurpleDeep>
           <rects>
             <li>(0,0,5,5)</li>
           </rects>
