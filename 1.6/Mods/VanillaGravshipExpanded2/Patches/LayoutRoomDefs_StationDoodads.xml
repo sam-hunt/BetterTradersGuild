@@ -1,0 +1,226 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <!--
+    Under Vanilla Gravship Expanded - Chapter 2, point BTG's room defs at the clean
+    station twins in Defs/PrefabDefs/StationDoodads.xml instead of the vanilla "ancient"
+    doodad prefabs, so storerooms, armories, workshops and the control center (plus the
+    locker rows in the living rooms) read as a maintained station rather than a ruin.
+    In practice this reaches the smuggler's den: Traders Guild settlements run VGE2's own
+    station while it is active.
+
+    Each operation replaces one entry of a room's <prefabs> list with the twin's name and
+    carries the entry's count fields over unchanged. Those fields mirror the room defs
+    under 1.6/Defs/LayoutRoomDefs/Settlement/: retune a count there and copy it here. A
+    renamed or removed entry fails its xpath loudly at load, so only a count can drift.
+
+    Left on vanilla art, since VGE2 has no neutral twin:
+    - AncientSecurityTerminal: hackable, and VGE2 ships no terminal.
+    - IndustrialShelf_*: no VGE2 shelf.
+    - AncientChembarrelPallet_Cluster in the workshop: inert, where VGE2's astrofuel
+      barrels explode, and it sits beside the smelter. The storeroom does take the
+      barrels (BTG_StationAstrofuelBarrel_Cluster), a deliberate hazard.
+    - MiningCharge_Cluster: VGE2's explosives crate deals Bomb, not MiningBomb, damage.
+    - VGE2_TradingContainer is not used for the crate pallets, since each one drops
+      about 4000 silver of trader stock when destroyed.
+
+    No gate needed: this compat root only loads with VGE2 (LoadFolders.xml).
+  -->
+
+  <!-- BTG_Storeroom -->
+  <Operation Class="PatchOperationReplace">
+    <xpath>/Defs/LayoutRoomDef[defName="BTG_Storeroom"]/prefabs/SurvivalMealPallet</xpath>
+    <value>
+      <BTG_StationSurvivalMealPallet>
+        <countPerHundredCells>0.35</countPerHundredCells>
+        <countRange>0~1</countRange>
+      </BTG_StationSurvivalMealPallet>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationReplace">
+    <xpath>/Defs/LayoutRoomDef[defName="BTG_Storeroom"]/prefabs/AncientCratePallet_Cluster</xpath>
+    <value>
+      <BTG_StationSpacerCrate_Block>
+        <countPerHundredCells>1</countPerHundredCells>
+        <minMaxRange>0~1</minMaxRange>
+      </BTG_StationSpacerCrate_Block>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationReplace">
+    <xpath>/Defs/LayoutRoomDef[defName="BTG_Storeroom"]/prefabs/AncientSteelPallet</xpath>
+    <value>
+      <BTG_StationSteelBoxes>
+        <countPerHundredCells>0.5</countPerHundredCells>
+        <minMaxRange>0~1</minMaxRange>
+      </BTG_StationSteelBoxes>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationReplace">
+    <xpath>/Defs/LayoutRoomDef[defName="BTG_Storeroom"]/prefabs/AncientChembarrelPallet_Cluster</xpath>
+    <value>
+      <BTG_StationAstrofuelBarrel_Cluster>
+        <countPerHundredCells>1</countPerHundredCells>
+        <minMaxRange>0~1</minMaxRange>
+      </BTG_StationAstrofuelBarrel_Cluster>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationReplace">
+    <xpath>/Defs/LayoutRoomDef[defName="BTG_Storeroom"]/prefabs/AncientCratesWithComponents</xpath>
+    <value>
+      <BTG_StationCratesWithComponents>
+        <countPerHundredCells>2</countPerHundredCells>
+        <minMaxRange>0~1</minMaxRange>
+      </BTG_StationCratesWithComponents>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationReplace">
+    <xpath>/Defs/LayoutRoomDef[defName="BTG_Storeroom"]/prefabs/AncientSpacerCrate_Cluster</xpath>
+    <value>
+      <BTG_StationSpacerCrate_Cluster>
+        <countPerHundredCells>2</countPerHundredCells>
+        <minMaxRange>2~6</minMaxRange>
+      </BTG_StationSpacerCrate_Cluster>
+    </value>
+  </Operation>
+
+  <!-- BTG_Armory -->
+  <Operation Class="PatchOperationReplace">
+    <xpath>/Defs/LayoutRoomDef[defName="BTG_Armory"]/prefabs/AncientLockerBank_Row</xpath>
+    <value>
+      <BTG_StationLockerBank_Row>
+        <countPerHundredCells>2</countPerHundredCells>
+        <minMaxRange>3~10</minMaxRange>
+      </BTG_StationLockerBank_Row>
+    </value>
+  </Operation>
+
+  <!-- BTG_Workshop -->
+  <Operation Class="PatchOperationReplace">
+    <xpath>/Defs/LayoutRoomDef[defName="BTG_Workshop"]/prefabs/AncientSteelPallet</xpath>
+    <value>
+      <BTG_StationSteelBoxes>
+        <countPerHundredCells>1</countPerHundredCells>
+        <minMaxRange>0~1</minMaxRange>
+      </BTG_StationSteelBoxes>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationReplace">
+    <xpath>/Defs/LayoutRoomDef[defName="BTG_Workshop"]/prefabs/AncientCratesWithComponents</xpath>
+    <value>
+      <BTG_StationCratesWithComponents>
+        <countPerHundredCells>1</countPerHundredCells>
+        <minMaxRange>0~1</minMaxRange>
+      </BTG_StationCratesWithComponents>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationReplace">
+    <xpath>/Defs/LayoutRoomDef[defName="BTG_Workshop"]/prefabs/AncientLockerBank_Row</xpath>
+    <value>
+      <BTG_StationLockerBank_Row>
+        <countPerHundredCells>1</countPerHundredCells>
+        <minMaxRange>1~2</minMaxRange>
+      </BTG_StationLockerBank_Row>
+    </value>
+  </Operation>
+
+  <!-- BTG_ControlCenter -->
+  <Operation Class="PatchOperationReplace">
+    <xpath>/Defs/LayoutRoomDef[defName="BTG_ControlCenter"]/prefabs/AncientDestroyedConsole_VerySmall</xpath>
+    <value>
+      <BTG_StationConsole_VerySmall>
+        <countPerTenEdgeCells>1</countPerTenEdgeCells>
+        <minMaxRange>0~2</minMaxRange>
+      </BTG_StationConsole_VerySmall>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationReplace">
+    <xpath>/Defs/LayoutRoomDef[defName="BTG_ControlCenter"]/prefabs/AncientDestroyedConsole_Small</xpath>
+    <value>
+      <BTG_StationConsole_Small>
+        <countPerTenEdgeCells>1</countPerTenEdgeCells>
+        <minMaxRange>0~1</minMaxRange>
+      </BTG_StationConsole_Small>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationReplace">
+    <xpath>/Defs/LayoutRoomDef[defName="BTG_ControlCenter"]/prefabs/AncientDestroyedConsole_Large</xpath>
+    <value>
+      <BTG_StationConsole_Large>
+        <countPerTenEdgeCells>1</countPerTenEdgeCells>
+        <minMaxRange>0~1</minMaxRange>
+      </BTG_StationConsole_Large>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationReplace">
+    <xpath>/Defs/LayoutRoomDef[defName="BTG_ControlCenter"]/prefabs/AncientDestroyedConsole_Cluster</xpath>
+    <value>
+      <BTG_StationConsole_Cluster>
+        <countPerHundredCells>0.5</countPerHundredCells>
+        <minMaxRange>0~1</minMaxRange>
+      </BTG_StationConsole_Cluster>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationReplace">
+    <xpath>/Defs/LayoutRoomDef[defName="BTG_ControlCenter"]/prefabs/AncientFilingCabinet_Edge</xpath>
+    <value>
+      <BTG_StationFilingCabinet_Edge>
+        <countPerTenEdgeCells>1</countPerTenEdgeCells>
+        <minMaxRange>0~2</minMaxRange>
+      </BTG_StationFilingCabinet_Edge>
+    </value>
+  </Operation>
+
+  <!-- BTG_CrewQuarters -->
+  <Operation Class="PatchOperationReplace">
+    <xpath>/Defs/LayoutRoomDef[defName="BTG_CrewQuarters"]/prefabs/AncientLockerBank_Row</xpath>
+    <value>
+      <BTG_StationLockerBank_Row>
+        <countPerTenEdgeCells>3</countPerTenEdgeCells>
+        <minMaxRange>4~12</minMaxRange>
+      </BTG_StationLockerBank_Row>
+    </value>
+  </Operation>
+
+  <!-- BTG_RecRoom -->
+  <Operation Class="PatchOperationReplace">
+    <xpath>/Defs/LayoutRoomDef[defName="BTG_RecRoom"]/prefabs/AncientLockerBank_Row</xpath>
+    <value>
+      <BTG_StationLockerBank_Row>
+        <countPerTenEdgeCells>2</countPerTenEdgeCells>
+        <minMaxRange>2~8</minMaxRange>
+      </BTG_StationLockerBank_Row>
+    </value>
+  </Operation>
+
+  <!-- BTG_Classroom -->
+  <Operation Class="PatchOperationReplace">
+    <xpath>/Defs/LayoutRoomDef[defName="BTG_Classroom"]/prefabs/AncientLockerBank_Row</xpath>
+    <value>
+      <BTG_StationLockerBank_Row>
+        <countPerTenEdgeCells>2</countPerTenEdgeCells>
+        <minMaxRange>2~8</minMaxRange>
+      </BTG_StationLockerBank_Row>
+    </value>
+  </Operation>
+
+  <!-- BTG_Nursery -->
+  <Operation Class="PatchOperationReplace">
+    <xpath>/Defs/LayoutRoomDef[defName="BTG_Nursery"]/prefabs/AncientLockerBank_Row</xpath>
+    <value>
+      <BTG_StationLockerBank_Row>
+        <countPerTenEdgeCells>2</countPerTenEdgeCells>
+        <minMaxRange>2~8</minMaxRange>
+      </BTG_StationLockerBank_Row>
+    </value>
+  </Operation>
+</Patch>

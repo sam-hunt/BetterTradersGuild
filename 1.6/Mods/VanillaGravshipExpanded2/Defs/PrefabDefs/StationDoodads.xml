@@ -1,0 +1,295 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <!--
+    Clean orbital-station twins of the vanilla "ancient" doodad prefabs that BTG's room
+    defs place directly (storeroom, armory, workshop, control center and the locker rows
+    in the living rooms). Vanilla's prefabs are shared with every ancient site in the
+    game, so they cannot be patched in place: each prefab here is a same-size, same-layout
+    copy that uses VGE2's maintained station art instead, and
+    Patches/LayoutRoomDefs_StationDoodads.xml points BTG's room defs at these.
+
+    Every thing swap keeps the vanilla footprint and rotation, so placement behaves
+    exactly as the vanilla prefab did:
+
+      AncientLockerBank (3x1)            -> VGE2_StationLockerBank (3x1, same drawSize)
+      AncientSpacerCrate (1x1)           -> VGE2_SpacerCrate (1x1)
+      AncientLongCrate (1x1)             -> VGE2_SpacerCrate (1x1)
+      AncientBox_ComponentIndustrial     -> VGE_SpacerBox_ComponentIndustrial (same loot maker)
+      Pallet_SurvivalMeals (2x2)         -> VGE_SpacerPallet_SurvivalMeals (2x2, same loot maker)
+      AncientDestroyedConsole (2x1)      -> VGE2_SmallStationConsole (2x1, same drawSize)
+      AncientDestroyedConsoleLarge (3x1) -> VGE2_StationConsole (3x1, same drawSize)
+      AncientFilingCabinet (1x1)         -> VGE2_StationFilingCabinet (1x1)
+      AncientPlantPot (1x1)              -> PlantPot (sown by BTG_SowPlantGrowers)
+
+    Two have no same-footprint twin and are rebuilt from 1x1 pieces inside the same rect:
+
+      AncientPallet_SteelSlag (2x2, 100~200 steel) -> VGE_SpacerBox_Steel (1x1, 50~70 steel
+                                                      each): two certain plus one at 50%, so
+                                                      the expected yield stays at 150
+      AncientCratePallet (2x2, inert)              -> VGE2_SpacerCrate (1x1, inert) per cell
+
+    One is a deliberate behaviour change, used by the storeroom only:
+
+      AncientChembarrelPallet (2x2, inert)         -> VGE2_AstrofuelBarrel (1x1), which explodes
+                                                      when burned or badly damaged, as the
+                                                      barrels in VGE2's own station do
+
+    This compat root is LoadFolders-gated on VGE2, so nothing here needs a MayRequire.
+  -->
+
+  <!-- ===== Lockers (vanilla AncientLockerBank_Row) ===== -->
+
+  <PrefabDef>
+    <defName>BTG_StationLockerBank_Row</defName>
+    <edgeOnly>true</edgeOnly>
+    <size>(6,1)</size>
+    <things>
+      <VGE2_StationLockerBank>
+        <positions>
+          <li>(1, 0, 0)</li>
+          <li>(4, 0, 0)</li>
+        </positions>
+        <relativeRotation>Opposite</relativeRotation>
+      </VGE2_StationLockerBank>
+    </things>
+  </PrefabDef>
+
+  <!-- ===== Crates and pallets ===== -->
+
+  <!-- vanilla AncientSpacerCrate_Cluster -->
+  <PrefabDef>
+    <defName>BTG_StationSpacerCrate_Cluster</defName>
+    <size>(2,2)</size>
+    <things>
+      <VGE2_SpacerCrate>
+        <chance>0.75</chance>
+        <positions>
+          <li>(0, 0, 0)</li>
+          <li>(1, 0, 0)</li>
+          <li>(0, 0, 1)</li>
+          <li>(1, 0, 1)</li>
+        </positions>
+      </VGE2_SpacerCrate>
+    </things>
+  </PrefabDef>
+
+  <!-- vanilla AncientCratePallet_Cluster (two 2x2 pallets side by side) -->
+  <PrefabDef>
+    <defName>BTG_StationSpacerCrate_Block</defName>
+    <size>(4,2)</size>
+    <things>
+      <VGE2_SpacerCrate>
+        <chance>0.75</chance>
+        <positions>
+          <li>(0, 0, 0)</li>
+          <li>(1, 0, 0)</li>
+          <li>(2, 0, 0)</li>
+          <li>(3, 0, 0)</li>
+          <li>(0, 0, 1)</li>
+          <li>(1, 0, 1)</li>
+          <li>(2, 0, 1)</li>
+          <li>(3, 0, 1)</li>
+        </positions>
+      </VGE2_SpacerCrate>
+    </things>
+  </PrefabDef>
+
+  <!-- vanilla AncientCratesWithComponents -->
+  <PrefabDef>
+    <defName>BTG_StationCratesWithComponents</defName>
+    <size>(2,2)</size>
+    <things>
+      <VGE2_SpacerCrate>
+        <chance>0.5</chance>
+        <positions>
+          <li>(0, 0, 0)</li>
+          <li>(1, 0, 0)</li>
+          <li>(0, 0, 1)</li>
+        </positions>
+      </VGE2_SpacerCrate>
+      <VGE_SpacerBox_ComponentIndustrial>
+        <chance>0.25</chance>
+        <position>(1,0,1)</position>
+      </VGE_SpacerBox_ComponentIndustrial>
+    </things>
+  </PrefabDef>
+
+  <!-- vanilla AncientSteelPallet -->
+  <PrefabDef>
+    <defName>BTG_StationSteelBoxes</defName>
+    <size>(2,2)</size>
+    <things>
+      <VGE_SpacerBox_Steel>
+        <positions>
+          <li>(0, 0, 0)</li>
+          <li>(1, 0, 1)</li>
+        </positions>
+      </VGE_SpacerBox_Steel>
+      <VGE_SpacerBox_Steel>
+        <chance>0.5</chance>
+        <position>(1,0,0)</position>
+      </VGE_SpacerBox_Steel>
+    </things>
+  </PrefabDef>
+
+  <!-- vanilla AncientChembarrelPallet_Cluster. Live astrofuel, not empty drums: each
+       barrel explodes (radius 5.9, astrofire) and sets off its neighbours. 50% per cell
+       averages four barrels, the size of the largest stack in VGE2's own station. -->
+  <PrefabDef>
+    <defName>BTG_StationAstrofuelBarrel_Cluster</defName>
+    <size>(4,2)</size>
+    <things>
+      <VGE2_AstrofuelBarrel>
+        <chance>0.5</chance>
+        <positions>
+          <li>(0, 0, 0)</li>
+          <li>(1, 0, 0)</li>
+          <li>(2, 0, 0)</li>
+          <li>(3, 0, 0)</li>
+          <li>(0, 0, 1)</li>
+          <li>(1, 0, 1)</li>
+          <li>(2, 0, 1)</li>
+          <li>(3, 0, 1)</li>
+        </positions>
+      </VGE2_AstrofuelBarrel>
+    </things>
+  </PrefabDef>
+
+  <!-- vanilla SurvivalMealPallet. JobGiver_BTGForageInStructure's meal-container list
+       already names the VGE pallet, so hungry defenders still crack it. -->
+  <PrefabDef>
+    <defName>BTG_StationSurvivalMealPallet</defName>
+    <size>(2,2)</size>
+    <things>
+      <VGE_SpacerPallet_SurvivalMeals>
+        <chance>0.5</chance>
+      </VGE_SpacerPallet_SurvivalMeals>
+    </things>
+  </PrefabDef>
+
+  <!-- ===== Consoles and filing cabinets ===== -->
+
+  <!-- vanilla AncientDestroyedConsole_VerySmall -->
+  <PrefabDef>
+    <defName>BTG_StationConsole_VerySmall</defName>
+    <edgeOnly>true</edgeOnly>
+    <size>(2,1)</size>
+    <things>
+      <VGE2_SmallStationConsole>
+        <position>(1,0,0)</position>
+        <relativeRotation>Opposite</relativeRotation>
+      </VGE2_SmallStationConsole>
+    </things>
+  </PrefabDef>
+
+  <!-- vanilla AncientDestroyedConsole_Small -->
+  <PrefabDef>
+    <defName>BTG_StationConsole_Small</defName>
+    <edgeOnly>true</edgeOnly>
+    <size>(4,2)</size>
+    <things>
+      <Stool>
+        <chance>0.8</chance>
+        <position>(2,0,0)</position>
+        <stuff>Steel</stuff>
+      </Stool>
+      <VGE2_StationFilingCabinet>
+        <chance>0.5</chance>
+        <position>(0,0,1)</position>
+        <relativeRotation>Opposite</relativeRotation>
+      </VGE2_StationFilingCabinet>
+      <PlantPot>
+        <chance>0.5</chance>
+        <position>(3,0,1)</position>
+        <stuff>Steel</stuff>
+        <quality>Normal</quality>
+      </PlantPot>
+      <VGE2_SmallStationConsole>
+        <position>(2,0,1)</position>
+        <relativeRotation>Opposite</relativeRotation>
+      </VGE2_SmallStationConsole>
+    </things>
+  </PrefabDef>
+
+  <!-- vanilla AncientDestroyedConsole_Large -->
+  <PrefabDef>
+    <defName>BTG_StationConsole_Large</defName>
+    <edgeOnly>true</edgeOnly>
+    <size>(5,5)</size>
+    <things>
+      <AncientFortifiedWall>
+        <positions>
+          <li>(2, 0, 1)</li>
+          <li>(2, 0, 2)</li>
+          <li>(2, 0, 3)</li>
+          <li>(2, 0, 4)</li>
+        </positions>
+      </AncientFortifiedWall>
+      <Stool>
+        <chance>0.75</chance>
+        <positions>
+          <li>(0, 0, 2)</li>
+          <li>(4, 0, 2)</li>
+        </positions>
+        <relativeRotation>Clockwise</relativeRotation>
+        <stuff>Steel</stuff>
+      </Stool>
+      <VGE2_StationFilingCabinet>
+        <chance>0.75</chance>
+        <position>(1,0,4)</position>
+        <relativeRotation>Counterclockwise</relativeRotation>
+      </VGE2_StationFilingCabinet>
+      <PlantPot>
+        <position>(2,0,0)</position>
+        <stuff>Steel</stuff>
+        <quality>Normal</quality>
+      </PlantPot>
+      <VGE2_StationConsole>
+        <position>(1,0,2)</position>
+        <relativeRotation>Counterclockwise</relativeRotation>
+      </VGE2_StationConsole>
+      <VGE2_StationConsole>
+        <position>(3,0,2)</position>
+        <relativeRotation>Clockwise</relativeRotation>
+      </VGE2_StationConsole>
+    </things>
+  </PrefabDef>
+
+  <!-- vanilla AncientDestroyedConsole_Cluster -->
+  <PrefabDef>
+    <defName>BTG_StationConsole_Cluster</defName>
+    <size>(4,2)</size>
+    <things>
+      <VGE2_SmallStationConsole>
+        <positions>
+          <li>(1, 0, 0)</li>
+          <li>(3, 0, 0)</li>
+        </positions>
+        <relativeRotation>Opposite</relativeRotation>
+      </VGE2_SmallStationConsole>
+      <VGE2_SmallStationConsole>
+        <positions>
+          <li>(0, 0, 1)</li>
+          <li>(2, 0, 1)</li>
+        </positions>
+      </VGE2_SmallStationConsole>
+    </things>
+  </PrefabDef>
+
+  <!-- vanilla AncientFilingCabinet_Edge -->
+  <PrefabDef>
+    <defName>BTG_StationFilingCabinet_Edge</defName>
+    <edgeOnly>true</edgeOnly>
+    <size>(3,1)</size>
+    <things>
+      <VGE2_StationFilingCabinet>
+        <positions>
+          <li>(0, 0, 0)</li>
+          <li>(1, 0, 0)</li>
+          <li>(2, 0, 0)</li>
+        </positions>
+        <relativeRotation>Opposite</relativeRotation>
+      </VGE2_StationFilingCabinet>
+    </things>
+  </PrefabDef>
+</Defs>
