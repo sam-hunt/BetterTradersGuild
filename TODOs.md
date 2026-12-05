@@ -1,5 +1,6 @@
 # TODOs
 
+- Before next release: visit a smuggler's den under VGE2 and check the clean station doodads (storeroom, armory, workshop, control center), including the storeroom's explosive astrofuel barrels
 - Re-upload the recompressed gallery images to the Workshop page
 
 ## Feature work
@@ -12,7 +13,6 @@
 - upstream VGE2 fix: GenSpawn_Spawn_Patch.Prefix hands oxygen packs/astrorigs to hostile newborns and children (BTG crib spawns) without checking the apparel's developmentalStageFilter, logging "tried to wear ... but is not allowed to"
 - author/patch BTG side/corner prefabs for nursery/commander/crew-quarters/medbay
 - does VGE need its own a l10n world as it does in shipcracker?
-- smuggler's den storeroom, armory and workshop doodads use ancient vanilla defs instead of cleaner maintained-look VGE variants. control room consoles too?
 - consider mechs/sentries/lords?
 - Enable vault access needn't depend on custom mapgen, disables vault quest rewards on smugglers den quest
 - VGE2 balance reset button (S18): second reset button shown only under VGE2, resets the settings that act on that encounter to VE-tuned defaults (best effort)
